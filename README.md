@@ -17,18 +17,18 @@ A skill stack (skilstak) is a list of things to learn, each scored from 1 to 10:
 
 A dash means not scored yet.
 
-| Score | Meaning                                                                                                                            |
-| ----: | ---------------------------------------------------------------------------------------------------------------------------------- |
-|     1 | I've heard the term but know nothing about it                                                                                      |
-|     2 | I can describe it but can't really perform with it                                                                                 |
-|     3 | I have beginner knowledge and can apply it to produce something                                                                    |
-|     4 | I'm proficient enough to be paid for it                                                                                            |
-|     5 | I'm above regular proficiency, an SME others call on for help, and could present on it at a conference or potentially write a book |
-|     6 | I'm considered a regional or company expert, potentially with a book, blog, or video about it                                      |
-|     7 | I'm known nationally for it                                                                                                        |
-|     8 | I'm on its board, directing the work                                                                                               |
-|     9 | I'm one of its main maintainers                                                                                                    |
-|    10 | I invented it                                                                                                                      |
+| Score | Meaning                                                                                       |
+| ----: | --------------------------------------------------------------------------------------------- |
+|     1 | I've heard the term but know nothing about it                                                 |
+|     2 | I can describe it but can't really perform with it                                            |
+|     3 | I have beginner knowledge and can apply it to produce something                               |
+|     4 | I'm proficient enough to be paid for it                                                       |
+|     5 | I have advanced proficiency and am considered an expert by my team                            |
+|     6 | I'm considered a regional or company expert, potentially with a book, blog, or video about it |
+|     7 | I'm known nationally for it                                                                   |
+|     8 | I'm on its board, directing the work                                                          |
+|     9 | I'm one of its main maintainers                                                               |
+|    10 | I invented it                                                                                 |
 
 | Skill                                            | Now | Goal |
 | ------------------------------------------------ | :-: | :--: |
