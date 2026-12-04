@@ -30,14 +30,17 @@ A dash means not scored yet.
 |     9 | I'm one of its main maintainers                                                                                |
 |    10 | I invented it                                                                                                  |
 
-| Skill                                            | Now | Goal |
-| ------------------------------------------------ | :-: | :--: |
-| `opencode` - open standard framework for agentic |  -  |  -   |
-| `bwrap` - safe wrapper for agentic               |  -  |  -   |
-| `beads` - alternative to `TODO.md` etc.          |  -  |  -   |
-| Computer engineering fundamentals                |  -  |  -   |
-| C for small microcontrollers                     |  -  |  -   |
-| Assembly for small microcontrollers              |  -  |  -   |
+| Skill                                                                            | Now | Goal |
+| -------------------------------------------------------------------------------- | :-: | :--: |
+| `opencode` - open standard framework for agentic                                 |  -  |  -   |
+| `bwrap` - safe wrapper for agentic                                               |  -  |  -   |
+| `beads` - alternative to `TODO.md` etc.                                          |  -  |  -   |
+| Computer engineering fundamentals                                                |  -  |  -   |
+| C for small microcontrollers                                                     |  -  |  -   |
+| Assembly for small microcontrollers                                              |  -  |  -   |
+| Slurm                                                                            |  -  |  -   |
+| Kubernetes                                                                       |  -  |  -   |
+| Building my own assistant from video transcripts, documentation sites, and repos |  -  |  -   |
 
 To build a skill stack aimed at a specific job, see [Targeting a role](target-role.md).
 
