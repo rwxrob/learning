@@ -42,6 +42,15 @@ A goal of `?` means I don't yet know whether the skill is relevant to my plans. 
 | Kubernetes                                                                       |  4  |  4   |
 | Building my own assistant from video transcripts, documentation sites, and repos |  1  |  5   |
 
+### Pick two primary skills
+
+I recommend identifying two primary skills:
+
+1. **The unfun one:** less fun to work on, but it needs to be done.
+2. **The fun one:** super fun to work on.
+
+When you start burning out on the unfun one, fail over to the fun one. You keep working toward your goals instead of failing over to your favorite video game.
+
 To build a skill stack aimed at a specific job, see [Targeting a role](target-role.md).
 
 ## Five-year plan
