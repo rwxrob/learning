@@ -16,6 +16,8 @@ Kinds of organizations that interest me:
 - A communications organization that isn't tainted by an agenda
 - A government science agency, such as [NOAA](https://www.noaa.gov)
 - Potentially a bank or insurance company that hasn't sold out
+- The healthcare industry
+- Bigger companies, such as [NVIDIA](https://www.nvidia.com)
 
 ## 1. Set the direction
 
