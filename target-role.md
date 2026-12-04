@@ -10,6 +10,12 @@ How to pick a specific job at a specific type of company, find someone who could
 
 For starters, I want to work for a company that produces an actual product or service that promotes humanity. Machine learning can support that product indirectly, as it does in my current role.
 
+Kinds of organizations that interest me:
+
+- A research firm
+- A communications organization that isn't tainted by an agenda
+- A government science agency, such as [NOAA](https://www.noaa.gov)
+
 ## 1. Set the direction
 
 - [ ] Write down my professional goals and personal goals
