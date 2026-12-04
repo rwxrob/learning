@@ -43,7 +43,7 @@ To build a skill stack aimed at a specific job, see [Targeting a role](target-ro
 
 ## Five-year plan
 
-- Potentially add an electrical engineering degree.
+- Computer engineering is what I really want to do; potentially add a degree in it.
 - Include a little computer engineering upskilling on Fridays.
 - As a building block, use the Gooligum board to learn C and assembly for small microcontrollers.
 
