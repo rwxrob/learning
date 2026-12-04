@@ -36,7 +36,7 @@ A goal of `?` means I don't yet know whether the skill is relevant to my plans. 
 | `bwrap` - safe wrapper for agentic                                               |  1  |  ?   |
 | `beads` - alternative to `TODO.md` etc.                                          |  1  |  ?   |
 | Computer engineering fundamentals                                                |  1  |  5   |
-| C for small microcontrollers                                                     |  2  |  ?   |
+| C for small microcontrollers                                                     |  2  |  4   |
 | Assembly for small microcontrollers                                              |  1  |  ?   |
 | Slurm administration                                                             |  2  |  5   |
 | Kubernetes                                                                       |  4  |  4   |
