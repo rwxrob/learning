@@ -8,11 +8,20 @@ I generally work on this stuff live on Fridays. See the [schedule](https://bit.l
 
 Sessions are also captured in YouTube videos. The [videos repo](https://github.com/rwxrob/videos) has their descriptions and transcripts as plain text, so you can search them.
 
-## Stuff to learn
+## Skill stack
 
-- `opencode` - open standard framework for agentic
-- `bwrap` - safe wrapper for agentic
-- `beads` - alternative to `TODO.md` etc.
+A skill stack (skilstak) is a list of things to learn, each scored from 1 to 10:
+
+- **Now** is how well I currently know, understand, or have mastered it.
+- **Goal** is where I want to be, based on my professional and personal goals.
+
+A dash means not scored yet.
+
+| Skill                                            | Now | Goal |
+| ------------------------------------------------ | :-: | :--: |
+| `opencode` - open standard framework for agentic |  -  |  -   |
+| `bwrap` - safe wrapper for agentic               |  -  |  -   |
+| `beads` - alternative to `TODO.md` etc.          |  -  |  -   |
 
 ## Support
 
