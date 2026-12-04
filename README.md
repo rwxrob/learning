@@ -15,7 +15,7 @@ A skill stack (skilstak) is a list of things to learn, each scored from 1 to 10:
 - **Now** is how well I currently know, understand, or have mastered it.
 - **Goal** is where I want to be, based on my professional and personal goals.
 
-A goal of `?` means I don't yet know whether the skill is relevant to my plans. I explore it just far enough to decide (usually to level 2), then set a goal, park it, or drop it.
+A dash means not scored yet. A goal of `?` means I don't yet know whether the skill is relevant to my plans. I explore it just far enough to decide (usually to level 2), then set a goal, park it, or drop it.
 
 | Score | Meaning                                                                                                        |
 | ----: | -------------------------------------------------------------------------------------------------------------- |
@@ -36,6 +36,7 @@ A goal of `?` means I don't yet know whether the skill is relevant to my plans. 
 | `bwrap` - safe wrapper for agentic                                               |  1  |  ?   |
 | `beads` - alternative to `TODO.md` etc.                                          |  1  |  ?   |
 | Computer engineering fundamentals                                                |  1  |  5   |
+| C programming in general                                                         |  -  |  -   |
 | C for small microcontrollers                                                     |  2  |  4   |
 | Assembly for small microcontrollers                                              |  1  |  ?   |
 | Slurm administration                                                             |  2  |  5   |
