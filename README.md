@@ -36,6 +36,8 @@ A dash means not scored yet.
 | `bwrap` - safe wrapper for agentic               |  -  |  -   |
 | `beads` - alternative to `TODO.md` etc.          |  -  |  -   |
 
+To build a skill stack aimed at a specific job, see [Targeting a role](target-role.md).
+
 ## Support
 
 If you find this useful, I'd rather you [sponsor me on GitHub](https://github.com/sponsors/rwxrob) than any other way, because GitHub doesn't take a cut of sponsorships. More ways to support are at [linktr.ee/rwxrob](https://linktr.ee/rwxrob).

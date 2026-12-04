@@ -1,0 +1,81 @@
+# Targeting a role
+
+How to pick a specific job at a specific type of company, find someone who could mentor me in it, and turn what I learn into a ranked [skill stack](README.md#skill-stack) aimed at that role.
+
+> This repo is public. Don't record a mentor's name, contact details, or comments here without their permission.
+
+## 1. Set the direction
+
+- [ ] Write down my professional goals and personal goals
+- [ ] List what the job must offer and what rules it out (pay, location, remote, schedule, values)
+- [ ] Set a date to be ready by
+
+## 2. Choose a type of company
+
+- [ ] Describe it: industry, size, stage, culture, and how it uses technology
+- [ ] List a few real companies that fit
+- [ ] Check that they hire people in my location or remotely
+
+## 3. Choose a role and title
+
+- [ ] Collect at least ten current job postings from companies of that type
+- [ ] Note the titles used, since the same job often goes by several
+- [ ] Pick one role and title, including the level
+- [ ] Check pay and demand, using sources such as [bls.gov](https://www.bls.gov/ooh/)
+
+## 4. Find a potential mentor
+
+- [ ] Find people who hold that title at that type of company (network, community, meetups, conferences, professional networking sites)
+- [ ] Make a short list and learn about their work first
+- [ ] Ask one for a short conversation, with a specific question and no pressure to commit further
+- [ ] Ask about mentoring only if the conversation goes well
+
+Questions to ask:
+
+1. What do you actually do in a typical week?
+2. Which skills matter most, and which are overrated in job postings?
+3. What separates someone who gets hired from someone who doesn't?
+4. What would you learn first if you were in my position?
+5. Who else should I talk to?
+
+## 5. Identify the skills
+
+- [ ] List every skill named in the job postings
+- [ ] Count how many postings name each one
+- [ ] Add skills the mentor names that the postings miss
+- [ ] Merge duplicates
+
+## 6. Rank by importance
+
+| Importance | Meaning                                                      |
+| ---------: | ------------------------------------------------------------ |
+|          3 | Essential: the mentor says so, or most postings require it   |
+|          2 | Expected: common in postings or clearly useful in the role   |
+|          1 | Helpful: occasionally mentioned or nice to have              |
+
+When the postings and the mentor disagree, note why, and generally give the mentor's view more weight.
+
+## 7. Generate the skill stack
+
+- [ ] Score each skill **Now** and **Goal** on the [1 to 10 scale](README.md#skill-stack)
+- [ ] Calculate the gap: Goal minus Now (zero if I'm already there)
+- [ ] Calculate priority: importance times gap
+- [ ] Sort by priority, highest first
+- [ ] Ask the mentor to review the result
+
+Copy this for each target role:
+
+**Role and title:**  
+**Type of company:**  
+**Ready by:**
+
+| Skill | Postings | Importance | Now | Goal | Gap | Priority |
+| ----- | -------: | :--------: | :-: | :--: | --: | -------: |
+|       |          |            |     |      |     |          |
+
+## 8. Review
+
+- [ ] Rescore every few months
+- [ ] Collect fresh postings and update importance
+- [ ] Tell the mentor what changed
+- [ ] Decide whether this is still the role I want
