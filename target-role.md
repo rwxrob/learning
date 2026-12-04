@@ -8,13 +8,14 @@ How to pick a specific job at a specific type of company, find someone who could
 
 **Systems Development Engineer (SysDE), HPC ML** (high-performance computing for machine learning) is the role I hold now and want to maintain. I enable software engineers who are almost entirely creating and using applications that submit and consume machine learning models. The steps below still apply: postings and a mentor show what the role expects today and where it's heading.
 
-For starters, I want to work for a company that produces an actual product or service that promotes humanity. Machine learning can support that product indirectly, as it does in my current role.
+For starters, I want to work for a company that produces an actual product or service that promotes humanity. Machine learning can support that product indirectly, as it does in my current role. I also confess that I want the product to be profitable, so that the pay is better.
 
 Kinds of organizations that interest me:
 
 - A research firm
 - A communications organization that isn't tainted by an agenda
 - A government science agency, such as [NOAA](https://www.noaa.gov)
+- Potentially a bank or insurance company that hasn't sold out
 
 ## 1. Set the direction
 
@@ -78,7 +79,7 @@ When the postings and the mentor disagree, note why, and generally give the ment
 This one is started for my current target; copy it for any new one:
 
 **Role and title:** Systems Development Engineer (SysDE), HPC ML  
-**Type of company:** Produces an actual product or service that promotes humanity, with machine learning supporting it directly or indirectly  
+**Type of company:** Produces an actual, profitable product or service that promotes humanity, with machine learning supporting it directly or indirectly  
 **Ready by:**
 
 | Skill | Postings | Importance | Now | Goal | Gap | Priority |
