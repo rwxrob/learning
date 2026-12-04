@@ -35,8 +35,17 @@ A dash means not scored yet.
 | `opencode` - open standard framework for agentic |  -  |  -   |
 | `bwrap` - safe wrapper for agentic               |  -  |  -   |
 | `beads` - alternative to `TODO.md` etc.          |  -  |  -   |
+| Computer engineering fundamentals                |  -  |  -   |
+| C for small microcontrollers                     |  -  |  -   |
+| Assembly for small microcontrollers              |  -  |  -   |
 
 To build a skill stack aimed at a specific job, see [Targeting a role](target-role.md).
+
+## Five-year plan
+
+- Potentially add an electrical engineering degree.
+- Include a little computer engineering upskilling on Fridays.
+- As a building block, use the Gooligum board to learn C and assembly for small microcontrollers.
 
 ## Support
 
