@@ -8,11 +8,61 @@ I generally work on this stuff live on Fridays. See the [schedule](https://bit.l
 
 Sessions are also captured in YouTube videos. The [videos repo](https://github.com/rwxrob/videos) has their descriptions and transcripts as plain text, so you can search them.
 
-## Stuff to learn
+## Skill stack
 
-- `opencode` - open standard framework for agentic
-- `bwrap` - safe wrapper for agentic
-- `beads` - alternative to `TODO.md` etc.
+A skill stack (skilstak) is a list of things to learn, each scored from 1 to 10:
+
+- **Now** is how well I currently know, understand, or have mastered it.
+- **Goal** is where I want to be, based on my professional and personal goals.
+
+A goal of `?` means I don't yet know whether the skill is relevant to my plans. I explore it just far enough to decide (usually to level 2), then set a goal, park it, or drop it.
+
+| Score | Meaning                                                                                                        |
+| ----: | -------------------------------------------------------------------------------------------------------------- |
+|     1 | I've heard the term but know nothing about it                                                                  |
+|     2 | I can describe it but can't really perform with it                                                             |
+|     3 | I have beginner knowledge and can apply it to produce something                                                |
+|     4 | I'm proficient enough to be paid for it                                                                        |
+|     5 | I have advanced proficiency and am considered an expert by my team                                             |
+|     6 | I'm considered a regional or company expert, potentially with a book, blog, video, or conference talk about it |
+|     7 | I'm known nationally for it                                                                                    |
+|     8 | I'm on its board, directing the work                                                                           |
+|     9 | I'm one of its main maintainers                                                                                |
+|    10 | I invented it                                                                                                  |
+
+| Skill                                                                            | Now | Goal |
+| -------------------------------------------------------------------------------- | :-: | :--: |
+| `opencode` - open standard framework for agentic                                 |  4  |  5   |
+| `bwrap` - safe wrapper for agentic                                               |  1  |  ?   |
+| `beads` - alternative to `TODO.md` etc.                                          |  1  |  ?   |
+| Computer engineering fundamentals                                                |  1  |  5   |
+| C for small microcontrollers                                                     |  2  |  4   |
+| Assembly for small microcontrollers                                              |  1  |  ?   |
+| Slurm administration                                                             |  2  |  5   |
+| Kubernetes                                                                       |  4  |  4   |
+| Building my own assistant from video transcripts, documentation sites, and repos |  1  |  5   |
+
+### Pick two primary skills
+
+I recommend identifying two primary skills:
+
+1. **The unfun one:** less fun to work on, but it needs to be done.
+2. **The fun one:** super fun to work on.
+
+When you start burning out on the unfun one, fail over to the fun one. You keep working toward your goals instead of failing over to your favorite video game.
+
+My current pair:
+
+- **Unfun:** Slurm administration
+- **Fun:** C for small microcontrollers, on the Gooligum board
+
+To build a skill stack aimed at a specific job, see [Targeting a role](target-role.md).
+
+## Five-year plan
+
+- Computer engineering is what I really want to do; potentially add a degree in it.
+- Include a little computer engineering upskilling on Fridays.
+- As a building block, use the Gooligum board to learn C and assembly for small microcontrollers.
 
 ## Support
 
