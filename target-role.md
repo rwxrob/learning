@@ -8,6 +8,8 @@ How to pick a specific job at a specific type of company, find someone who could
 
 **Systems Development Engineer (SysDE), HPC ML** (high-performance computing for machine learning) is the role I hold now and want to maintain. I enable software engineers who are almost entirely creating and using applications that submit and consume machine learning models. The steps below still apply: postings and a mentor show what the role expects today and where it's heading.
 
+For starters, I want to work for a company that produces an actual product or service that promotes humanity.
+
 ## 1. Set the direction
 
 - [ ] Write down my professional goals and personal goals
@@ -70,7 +72,7 @@ When the postings and the mentor disagree, note why, and generally give the ment
 This one is started for my current target; copy it for any new one:
 
 **Role and title:** Systems Development Engineer (SysDE), HPC ML  
-**Type of company:**  
+**Type of company:** Produces an actual product or service that promotes humanity  
 **Ready by:**
 
 | Skill | Postings | Importance | Now | Goal | Gap | Priority |
