@@ -62,7 +62,7 @@ To build a skill stack aimed at a specific job, see [Targeting a role](target-ro
 
 - Computer engineering is what I really want to do; potentially add a degree in it.
 - Include a little computer engineering upskilling on Fridays.
-- As a building block, use the Gooligum board to learn C and assembly for small microcontrollers.
+- As a building block, use the Gooligum board to learn C and assembly for small microcontrollers, following the [Gooligum PIC tutorials](https://github.com/gooligumelec/PIC-tutorials).
 
 ## Support
 
