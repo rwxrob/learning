@@ -51,6 +51,11 @@ I recommend identifying two primary skills:
 
 When you start burning out on the unfun one, fail over to the fun one. You keep working toward your goals instead of failing over to your favorite video game.
 
+My current pair:
+
+- **Unfun:** Slurm administration
+- **Fun:** C for small microcontrollers, on the Gooligum board
+
 To build a skill stack aimed at a specific job, see [Targeting a role](target-role.md).
 
 ## Five-year plan
