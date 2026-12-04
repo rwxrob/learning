@@ -70,27 +70,19 @@ Questions to ask:
 
 When the postings and the mentor disagree, note why, and generally give the mentor's view more weight.
 
-## 7. Generate the skill stack
+## 7. Update the skill stack
 
-- [ ] Score each skill **Now** and **Goal** on the [1 to 10 scale](README.md#skill-stack)
-- [ ] Calculate the gap: Goal minus Now (zero if I'm already there)
+The [skill stack](README.md#skill-stack) lives only in the `README`, along with its scoring scale. Don't copy it here.
+
+- [ ] Add each new skill to it and score **Now** and **Goal**
+- [ ] Calculate the gap: Goal minus Now (zero if I'm already there, unranked if Goal is `?`)
 - [ ] Calculate priority: importance times gap
-- [ ] Sort by priority, highest first
+- [ ] Order the skills by priority, highest first, with unranked ones last
 - [ ] Ask the mentor to review the result
-
-This one is started for my current target; copy it for any new one:
-
-**Role and title:** Systems Development Engineer (SysDE), HPC ML  
-**Type of company:** Produces an actual, profitable product or service that promotes humanity, with machine learning supporting it directly or indirectly  
-**Ready by:**
-
-| Skill | Postings | Importance | Now | Goal | Gap | Priority |
-| ----- | -------: | :--------: | :-: | :--: | --: | -------: |
-|       |          |            |     |      |     |          |
 
 ## 8. Review
 
 - [ ] Rescore every few months
-- [ ] Collect fresh postings and update importance
+- [ ] Collect fresh postings, update importance, and reorder the skill stack
 - [ ] Tell the mentor what changed
 - [ ] Decide whether this is still the role I want
