@@ -42,6 +42,7 @@ A goal of `?` means I don't yet know whether the skill is relevant to my plans. 
 | x86-64 and ARM64 assembly for reading traces, syscalls, dumps                    |  1  |  ?   |
 | Rust for writing new low-level tools                                             |  1  |  ?   |
 | Go for tooling and C2-style infrastructure                                       |  1  |  ?   |
+| awk and sed (minimal, POSIX) for portable text processing                        |  1  |  ?   |
 | Perl for command-line text processing (instead of awk and sed)                   |  1  |  ?   |
 | Python and Bash to glue it all together                                          |  1  |  ?   |
 | PowerShell and .NET for Windows targets                                          |  1  |  ?   |
