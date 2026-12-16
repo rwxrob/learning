@@ -39,6 +39,12 @@ A dash means not scored yet. A goal of `?` means I don't yet know whether the sk
 | C programming in general                                                         |  3  |  5   |
 | C for small microcontrollers                                                     |  2  |  4   |
 | Assembly for small microcontrollers                                              |  1  |  ?   |
+| Rust                                                                             |  -  |  -   |
+| Embedded Rust                                                                    |  -  |  ?   |
+| RTOS basics                                                                      |  -  |  ?   |
+| ARM architecture                                                                 |  -  |  ?   |
+| RISC-V architecture                                                              |  -  |  ?   |
+| Running AI models on small chips                                                 |  -  |  ?   |
 | Slurm administration                                                             |  2  |  5   |
 | Kubernetes                                                                       |  4  |  4   |
 | Bash scripting                                                                   |  -  |  4   |
