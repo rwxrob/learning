@@ -39,6 +39,12 @@ A dash means not scored yet. A goal of `?` means I don't yet know whether the sk
 | C programming in general                                                         |  3  |  5   |
 | C for small microcontrollers                                                     |  2  |  4   |
 | Assembly for small microcontrollers                                              |  1  |  ?   |
+| Rust                                                                             |  -  |  -   |
+| Embedded Rust                                                                    |  -  |  ?   |
+| RTOS basics                                                                      |  -  |  ?   |
+| ARM architecture                                                                 |  -  |  ?   |
+| RISC-V architecture                                                              |  -  |  ?   |
+| Running AI models on small chips                                                 |  -  |  ?   |
 | Slurm administration                                                             |  2  |  5   |
 | Kubernetes                                                                       |  4  |  4   |
 | Bash scripting                                                                   |  -  |  4   |
@@ -76,15 +82,17 @@ When you start burning out on the unfun one, fail over to the fun one. You keep 
 My current pair:
 
 - **Unfun:** Slurm administration
-- **Fun:** C for small microcontrollers, on the Gooligum board
+- **Fun:** C for small microcontrollers, practiced in simulators such as Shenzhen I/O
 
 To build a skill stack aimed at a specific job, see [Targeting a role](target-role.md).
 
 ## Five-year plan
 
-- Computer engineering is what I really want to do; potentially add a degree in it.
+**Main goal:** be able to write the embedded code for the coming wave of integrated robotics AI chips.
+
+- Computer engineering is what I really want to do, and it's the path to that goal; potentially add a degree in it.
 - Include a little computer engineering upskilling on Fridays.
-- As a building block, use the Gooligum board to learn C and assembly for small microcontrollers, following the [Gooligum PIC tutorials](https://github.com/gooligumelec/PIC-tutorials).
+- As a building block, learn C and assembly for small microcontrollers in simulators such as Shenzhen I/O, which is more efficient than working with physical boards.
 
 ## Plans
 
