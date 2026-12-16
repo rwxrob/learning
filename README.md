@@ -67,6 +67,10 @@ To build a skill stack aimed at a specific job, see [Targeting a role](target-ro
 - Include a little computer engineering upskilling on Fridays.
 - As a building block, use the Gooligum board to learn C and assembly for small microcontrollers, following the [Gooligum PIC tutorials](https://github.com/gooligumelec/PIC-tutorials).
 
+## Plans
+
+- [Kubernetes cluster installer for WSL2](plans/k8s-cluster-installer.md) (proposal)
+
 ## Support
 
 If you find this useful, I'd rather you [sponsor me on GitHub](https://github.com/sponsors/rwxrob) than any other way, because GitHub doesn't take a cut of sponsorships. More ways to support are at [linktr.ee/rwxrob](https://linktr.ee/rwxrob).
