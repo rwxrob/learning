@@ -20,8 +20,8 @@ This supports the [skill stack](../README.md#skill-stack): Kubernetes is at 4 wi
 | Load balancer | MetalLB in layer 2 mode | Gives `LoadBalancer` services real addresses on bare nodes, which clouds do for you |
 | Ingress and mesh | Istio, as an optional add-on | Common in enterprises; also acts as the Gateway API implementation |
 | Traffic API | The Kubernetes [Gateway API](https://gateway-api.sigs.k8s.io/) | The current standard for routing into a cluster, replacing Ingress |
-| Topology | 1 control plane and 2 workers, set in the config | Fits 15 GB of RAM; an optional 3-control-plane layout is a later stretch |
-| Prompts | None | Parameters come from the config file and environment only |
+| Topology | 1 control plane and 2 workers by default; the number of each is a setting | The default fits 15 GB of RAM; 3 control planes is a setting away |
+| Prompts | None | Every parameter is an environment variable with a documented default |
 | Repeatability | Every step is safe to run again | Matches the habit in my `dot` installers |
 
 ## Where the pieces live
@@ -38,7 +38,7 @@ The script is one file with numbered steps. Each step starts with a comment bloc
 
 ### Per-machine setup (once)
 1. **Check the host:** `/dev/kvm` exists, enough CPU and memory is free, and Incus is installed and initialized.
-2. **Read the config:** one file holds cluster name, node names and counts, vCPUs, memory, disk, Kubernetes version, network plugin, pod and service ranges.
+2. **Read the settings:** environment variables, each with a default (see Configuration below), then validate them all before creating anything.
 
 ### On each node (what a team does on raw machines)
 3. **Create the machines:** VMs from an Ubuntu image, with fixed names and addresses so certificates and joins are stable.
@@ -77,6 +77,45 @@ k8s down     # tear it all down (needs --yes)
 k8s status   # nodes, versions, what's running
 k8s verify   # run the checks below
 ```
+
+## Configuration
+
+All settings are environment variables prefixed with `K8S_`. Anything unset takes the default, so `k8s up` alone builds the default cluster. An optional file named by `K8S_CONFIG` can set several at once; variables already in the environment win over the file. The script prints the final values it will use at the start, so a run is reproducible from its own output.
+
+| Variable | Default | Meaning |
+| --- | --- | --- |
+| `K8S_NAME` | `lab` | Cluster name, used as a prefix for the VMs |
+| `K8S_CPS` | `1` | Number of control-plane nodes; must be odd (1, 3 or 5) so `etcd` keeps a quorum |
+| `K8S_WORKERS` | `2` | Number of worker nodes; `0` makes the control planes run workloads too |
+| `K8S_VERSION` | a pinned minor version | Kubernetes version to install |
+| `K8S_CNI` | `calico` | Network plugin; only `calico` at first, with the name kept as a setting for later |
+| `K8S_POD_CIDR` | `10.244.0.0/16` | Pod range, which must not overlap the VM network |
+| `K8S_SERVICE_CIDR` | `10.96.0.0/12` | Service range |
+| `K8S_API_LB` | `haproxy` | How three or more control planes share one API address: `haproxy` or `kube-vip`; ignored with one |
+| `K8S_METALLB` | `0` | `1` installs MetalLB |
+| `K8S_METALLB_POOL` | a range from the VM network | Addresses MetalLB may hand out |
+| `K8S_GATEWAY_API` | `0` | `1` installs the Gateway API CRDs |
+| `K8S_ISTIO` | `0` | `1` installs Istio; it implies `K8S_GATEWAY_API=1` and `K8S_METALLB=1` |
+| `K8S_ISTIO_MODE` | `sidecar` | `sidecar` or `ambient` |
+| `K8S_VCPUS` | `2` | vCPUs per node |
+| `K8S_MEM_CP` / `K8S_MEM_WORKER` | `2560MiB` / `2560MiB` | Memory per control-plane and worker node |
+| `K8S_DISK` | `20GiB` | Disk per node |
+
+Examples:
+
+```sh
+k8s up                                              # 1 control plane, 2 workers
+K8S_CPS=3 K8S_WORKERS=0 k8s up                      # 3 control planes that run workloads
+K8S_CPS=3 K8S_WORKERS=2 K8S_ISTIO=1 k8s up          # full HA with Istio, MetalLB and the Gateway API
+K8S_NAME=test K8S_WORKERS=1 k8s up                  # a second small cluster alongside the first
+```
+
+Before creating anything the script checks that:
+- Values are valid (an odd control-plane count, known option names, non-overlapping ranges).
+- The total memory the layout needs fits in what WSL has free, and fails with the numbers if not; Istio's extra use is included in that sum.
+- A cluster with the same name doesn't already exist, unless the settings match the existing one, so a rerun is safe.
+
+Teardown reads the same variables, so `K8S_NAME=test k8s down --yes` removes only that cluster.
 
 ## Verification
 
@@ -119,7 +158,7 @@ These overlap with what the CKA exam covers, if I ever want that certification.
 - Which Kubernetes minor version to pin first?
 - Istio in sidecar mode or ambient mode? Ambient has fewer moving parts but has had compatibility caveats with some Calico setups, so check the current docs first.
 - Which address range does MetalLB take, and is it reachable from Windows, or only from inside WSL2?
-- Should the config be one file or one per cluster layout?
+- Should `K8S_CONFIG` files be committed as named presets (for example `ha`, `small`, `full`)?
 - Should `learn-k8s` be public from the start?
 
 ## Limits
