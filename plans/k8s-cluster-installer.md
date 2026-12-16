@@ -24,6 +24,23 @@ This supports the [skill stack](../README.md#skill-stack): Kubernetes is at 4 wi
 | Prompts | None | Every parameter is an environment variable with a documented default |
 | Repeatability | Every step is safe to run again | Matches the habit in my `dot` installers |
 
+## Learning levels
+
+Level 1 is the installer in this plan. Later levels redo the same cluster the way most enterprises deploy bare-node clusters, with Ansible and Kubespray (which runs `kubeadm` underneath) and with infrastructure as code. Each level keeps the same `K8S_*` settings, so a layout such as `K8S_CPS=3` means the same thing at every level.
+
+| Level | What I do | What it teaches |
+| --- | --- | --- |
+| 1 | The bash installer in this plan | Every manual step and why |
+| 2 | My own small Ansible playbook for the same steps | Roles, inventory and idempotence |
+| 3 | [Kubespray](https://github.com/kubernetes-sigs/kubespray) against an inventory of the Incus VMs | How teams deploy bare-node clusters |
+| 4 | OpenTofu (or Terraform) creates the VMs with the [`lxc/incus` provider](https://registry.terraform.io/providers/lxc/incus/latest), then Kubespray builds the cluster | Provisioning as code |
+| 5 | ArgoCD installs the add-ons from a Git repo | GitOps on top of the cluster |
+
+- Do them in order. Kubespray hides the steps behind roles, which is harder to debug without having done them by hand.
+- The Incus provider can't run commands inside an instance after creating it, so at level 4 OpenTofu creates the machines and Ansible configures them.
+- OpenTofu and Terraform use the same configuration language, so I can pick either. I haven't verified every provider on both.
+- These levels line up with the skill stack rows for Ansible, Infrastructure as code, GitOps and ArgoCD.
+
 ## Where the pieces live
 
 | Piece | Home | Why |
