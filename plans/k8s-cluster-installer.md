@@ -299,7 +299,7 @@ These overlap with what the CKA exam covers, if I ever want that certification.
 
 1. **Decide:** review this plan and settle the open questions.
 2. **Incus installer in `dot`:** optional, as a PR.
-3. **`learn-k8s` repo:** the skeleton, in the same style as `learn-c` and `learn-pic`.
+3. **`learn-k8s` repo:** the skeleton, in the same style as `learn-c`.
 4. **The installer:** built one step at a time, tested after each step.
 5. **Labs:** one per Friday session, recorded where it helps.
 6. **Stretch:** a 3-control-plane layout, a Talos track, and a separate Slurm cluster on the same tool.
