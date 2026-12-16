@@ -41,6 +41,25 @@ A dash means not scored yet. A goal of `?` means I don't yet know whether the sk
 | Assembly for small microcontrollers                                              |  1  |  ?   |
 | Slurm administration                                                             |  2  |  5   |
 | Kubernetes                                                                       |  4  |  4   |
+| Bash scripting                                                                   |  -  |  4   |
+| Python scripting                                                                 |  -  |  4   |
+| Go                                                                               |  -  |  4   |
+| Perl                                                                             |  -  |  4   |
+| Infrastructure as code                                                           |  -  |  4   |
+| CI/CD pipelines in general                                                       |  -  |  4   |
+| GitHub Actions                                                                   |  -  |  4   |
+| ArgoCD                                                                           |  -  |  4   |
+| GitOps                                                                           |  -  |  4   |
+| Ansible                                                                          |  -  |  4   |
+| HA application and architecture design                                           |  -  |  4   |
+| Kubernetes application design (k8sapps)                                          |  -  |  4   |
+| REST API creation and consumption                                                |  -  |  4   |
+| Monitoring                                                                       |  -  |  4   |
+| Alerting                                                                         |  -  |  4   |
+| Metrics                                                                          |  -  |  4   |
+| Grafana                                                                          |  -  |  4   |
+| Dynatrace                                                                        |  -  |  4   |
+| ServiceNow                                                                       |  -  |  4   |
 | `sed` - translating my Perl one-liner skills                                     |  -  |  -   |
 | `awk` - translating my Perl one-liner skills                                     |  -  |  -   |
 | Building my own assistant from video transcripts, documentation sites, and repos |  1  |  5   |
