@@ -36,6 +36,7 @@ Level 1 is the installer in this plan. Later levels redo the same cluster the wa
 | 4 | OpenTofu (Terraform) creates the VMs with the [`lxc/incus` provider](https://registry.terraform.io/providers/lxc/incus/latest), then Kubespray builds the cluster | Provisioning as code |
 | 5 | ArgoCD installs the add-ons from a Git repo | GitOps on top of the cluster |
 
+- Level 3 is where the enterprise identity setup becomes the focus, but the namespace templates work from level 1.
 - Do them in order. Kubespray hides the steps behind roles, which is harder to debug without having done them by hand.
 - The Incus provider can't run commands inside an instance after creating it, so at level 4 OpenTofu (Terraform) creates the machines and Ansible configures them.
 - I always use OpenTofu, the open-source fork of Terraform, and whenever it's mentioned I note that it is Terraform. The two share a configuration language, and job postings and most documentation just say "Terraform". I haven't verified every provider on OpenTofu.
@@ -117,6 +118,15 @@ All settings are environment variables prefixed with `K8S_`. Anything unset take
 | `K8S_VCPUS` | `2` | vCPUs per node |
 | `K8S_MEM_CP` / `K8S_MEM_WORKER` | `2560MiB` / `2560MiB` | Memory per control-plane and worker node |
 | `K8S_DISK` | `20GiB` | Disk per node |
+| `K8S_IAM` | `none` | `none` keeps the admin certificate only; `entra` adds the simulated enterprise setup described below |
+| `K8S_AUTHZ_MODES` | `Node,RBAC` | The API server's authorization modes, in order |
+| `K8S_ENTRA_TENANT_ID` | none | Directory (tenant) ID of my Entra tenant; required when `K8S_IAM=entra`; kept in my environment, not committed |
+| `K8S_ENTRA_CLIENT_ID` | none | Application (client) ID of the app registration that `kubectl` logs in with |
+| `K8S_OIDC_USERNAME_CLAIM` | `preferred_username` | Token claim used as the Kubernetes user name |
+| `K8S_OIDC_GROUPS_CLAIM` | `groups` | Token claim used for Kubernetes groups |
+| `K8S_OIDC_USERNAME_PREFIX` / `K8S_OIDC_GROUPS_PREFIX` | `oidc:` / `oidc-group:` | Prefixes that keep cluster identities from colliding with built-in ones |
+| `K8S_NS_ROLE` | `namespace-developer` | The one ClusterRole bound inside every personal and application namespace |
+| `K8S_NS_FILE` | `namespaces.yaml` | File listing personal and application namespaces (see below) |
 
 Examples:
 
@@ -144,6 +154,130 @@ The script ends by proving the cluster works instead of assuming it:
 - A default-deny network policy blocks traffic, then an allow rule restores it.
 - With add-ons: a `LoadBalancer` service gets an address from MetalLB; a Gateway and `HTTPRoute` send traffic to a service through Istio; a mesh policy that requires mutual TLS rejects plain traffic.
 
+## Enterprise identity (optional)
+
+With `K8S_IAM=entra` the cluster is set up the way a company with Microsoft Entra ID usually does it, so several named people and teams can share it safely. I assume my own Entra tenant, created for free homelab use, with a few test users and groups. The installer doesn't create the tenant; that's a one-time manual step listed below.
+
+### How people log in
+
+- Humans log in through Entra using OpenID Connect (OIDC) and `kubectl`'s `oidc-login` plugin ([kubelogin](https://github.com/int128/kubelogin)). The device-code flow should suit WSL2 best, since it doesn't need a browser redirect back to the machine. I haven't tried it there.
+- The API server reads the **user name** from the `preferred_username` claim and the **groups** from the `groups` claim, both configurable.
+- The issuer is `https://login.microsoftonline.com/<tenant-id>/v2.0`. The cluster needs outbound access to it, and the nodes' clocks must be right.
+- Users and groups get prefixes (`oidc:` and `oidc-group:`), so a token can never claim to be `system:masters`.
+- Authorization modes default to `Node,RBAC` and come from `K8S_AUTHZ_MODES`.
+
+### The admin certificate stays
+
+The cluster-wide admin certificate is still used for two things: building the cluster, and applying the namespace templates below. It's break-glass access, kept on the first control plane and my machine, and never handed to anyone else. Humans use their own identities. I need to check which kubeconfig Kubespray leaves behind and which group its certificate belongs to, since newer `kubeadm` versions separate a day-to-day admin from a `system:masters` super-admin.
+
+### Namespaces and the single ClusterRole
+
+There is **one ClusterRole**, `namespace-developer` by default. It is never bound cluster-wide. It is bound only inside a namespace, through a **namespaced RoleBinding**, so its permissions stop at that namespace's edge.
+
+| Namespace kind | Who is bound | Subjects in the RoleBinding |
+| --- | --- | --- |
+| **Personal** | One named user | The `User`, plus the namespace's service accounts |
+| **Application** | A team | The team's `Group`, plus the namespace's service accounts |
+
+In both kinds the RoleBinding also names the group `system:serviceaccounts:<namespace>`, which means every service account in that namespace gets the same role. Each namespace also gets a `ResourceQuota` and a `LimitRange`.
+
+Sketch of a personal namespace:
+
+```yaml
+apiVersion: v1
+kind: Namespace
+metadata:
+  name: u-alice
+---
+apiVersion: rbac.authorization.k8s.io/v1
+kind: RoleBinding
+metadata:
+  name: owner
+  namespace: u-alice
+roleRef:
+  apiGroup: rbac.authorization.k8s.io
+  kind: ClusterRole
+  name: namespace-developer
+subjects:
+  - apiGroup: rbac.authorization.k8s.io
+    kind: User
+    name: "oidc:alice@example.onmicrosoft.com"
+  - apiGroup: rbac.authorization.k8s.io
+    kind: Group
+    name: "system:serviceaccounts:u-alice"
+---
+apiVersion: v1
+kind: ResourceQuota
+metadata:
+  name: quota
+  namespace: u-alice
+spec:
+  hard:
+    requests.cpu: "1"
+    requests.memory: 2Gi
+    limits.cpu: "2"
+    limits.memory: 4Gi
+    pods: "20"
+    services.loadbalancers: "0"
+---
+apiVersion: v1
+kind: LimitRange
+metadata:
+  name: defaults
+  namespace: u-alice
+spec:
+  limits:
+    - type: Container
+      defaultRequest: {cpu: 100m, memory: 128Mi}
+      default: {cpu: 500m, memory: 512Mi}
+```
+
+An application namespace is identical, except the first subject is `kind: Group` with the team's group, for example `oidc-group:<group-object-id>`, and its quota is larger.
+
+`K8S_NS_FILE` lists them, so a layout can be changed without touching templates:
+
+```yaml
+personal:
+  - {key: alice, user: alice@example.onmicrosoft.com}
+  - {key: bob, user: bob@example.onmicrosoft.com}
+applications:
+  - {name: shop, group: 00000000-0000-0000-0000-000000000000}
+```
+
+Namespace names can't contain `@` or dots, so personal ones are built from a short `key` (`u-alice`). The quota size for each kind is a variable.
+
+### Kubespray and the templates
+
+- Kubespray's OIDC and authorization variables carry the API server settings (for example `kube_oidc_auth`, `kube_oidc_url`, `kube_oidc_client_id`, the username and groups claims and prefixes, and `authorization_modes`). I'll confirm the exact names against the Kubespray version I pin.
+- The namespace objects come from Jinja2 **templates in a small Ansible role of my own**, run after Kubespray. It renders them from `K8S_NS_FILE` and applies them with the admin certificate. Kubespray doesn't need to be modified.
+- Applying them again changes nothing, and removing an entry doesn't delete a namespace unless I ask for it, since that would delete its contents.
+- Levels 1 and 2 can use the same templates with `kubectl apply`, since the objects don't depend on Kubespray.
+
+### One-time Entra setup (manual)
+
+1. Create the free tenant and a test domain.
+2. Create test users such as `alice` and `bob`, and a security group per team.
+3. Register an application for `kubectl` as a public client with no secret, enable the device-code flow, and add a redirect for localhost.
+4. In the app's manifest, set it to emit security groups in the token (`groupMembershipClaims`).
+5. Note the tenant ID, client ID and each group's object ID, and keep them out of the repo.
+
+### Things to know
+
+- **`preferred_username` is mutable.** Microsoft says it can change and shouldn't be used alone for authorization decisions, so a renamed or recycled account could inherit access. I'll use it as asked, but list the stable `oid` claim as the safer alternative to try.
+- **Groups arrive as object IDs, not names.** The templates bind GUIDs, so `K8S_NS_FILE` maps each team to its group ID.
+- **Group overage:** tokens carry a limited number of groups, and a user in too many gets a link to fetch them instead. A homelab won't hit it, but a real tenant can.
+- **Free tier limits:** some group features are paid. I expect "emit all security groups" to work free, and "only groups assigned to the app" to need a paid tier, but I haven't verified that.
+- **Token lifetime:** tokens last about an hour, and the plugin refreshes them.
+
+### Verification
+
+- With the admin certificate, `kubectl auth can-i ... --as=oidc:alice@... --as-group=...` confirms the bindings before any real login.
+- A real login as `alice` succeeds in `u-alice` and is denied in `u-bob` and cluster-wide.
+- A member of the team group works in the application namespace, and a non-member is denied.
+- A pod's service account can act inside its own namespace and nowhere else.
+- A pod over the quota is rejected, and a pod with no limits receives the `LimitRange` defaults.
+- With `services.loadbalancers` set to `0`, a `LoadBalancer` service in a personal namespace is refused, which also protects the MetalLB pool.
+
 ## Labs after it works
 
 These are the enterprise tasks that need real nodes:
@@ -154,6 +288,8 @@ These are the enterprise tasks that need real nodes:
 - Rotate certificates and expire a join token.
 - Add a node, then remove one.
 - Write a Calico policy that denies by default, then allow one path.
+- Add a user to a team group in Entra and watch access appear after the next login; remove them and watch it disappear.
+- Break the OIDC settings and read what the API server logs.
 - Exhaust the MetalLB pool and see what happens to a new service.
 - Route a percentage of traffic to a second version with an `HTTPRoute`.
 
@@ -177,6 +313,11 @@ These overlap with what the CKA exam covers, if I ever want that certification.
 - Which address range does MetalLB take, and is it reachable from Windows, or only from inside WSL2?
 - Should `K8S_CONFIG` files be committed as named presets (for example `ha`, `small`, `full`)?
 - Should `learn-k8s` be public from the start?
+- Should the ClusterRole be the built-in `edit` role, or a custom `namespace-developer` with chosen verbs?
+- Should the templates also add a default-deny network policy to each namespace?
+- Use `preferred_username` only, or switch to `oid` for the stable user identity?
+- Is a quota of 1 CPU and 2 GiB per personal namespace sensible for a lab with 12 threads and about 15 GB?
+- Which Kubespray version, and does its OIDC support cover everything above, or does the newer structured authentication configuration need to be used instead?
 
 ## Limits
 
