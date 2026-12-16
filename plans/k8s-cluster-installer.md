@@ -33,12 +33,12 @@ Level 1 is the installer in this plan. Later levels redo the same cluster the wa
 | 1 | The bash installer in this plan | Every manual step and why |
 | 2 | My own small Ansible playbook for the same steps | Roles, inventory and idempotence |
 | 3 | [Kubespray](https://github.com/kubernetes-sigs/kubespray) against an inventory of the Incus VMs | How teams deploy bare-node clusters |
-| 4 | OpenTofu (or Terraform) creates the VMs with the [`lxc/incus` provider](https://registry.terraform.io/providers/lxc/incus/latest), then Kubespray builds the cluster | Provisioning as code |
+| 4 | OpenTofu (Terraform) creates the VMs with the [`lxc/incus` provider](https://registry.terraform.io/providers/lxc/incus/latest), then Kubespray builds the cluster | Provisioning as code |
 | 5 | ArgoCD installs the add-ons from a Git repo | GitOps on top of the cluster |
 
 - Do them in order. Kubespray hides the steps behind roles, which is harder to debug without having done them by hand.
-- The Incus provider can't run commands inside an instance after creating it, so at level 4 OpenTofu creates the machines and Ansible configures them.
-- OpenTofu and Terraform use the same configuration language, so I can pick either. I haven't verified every provider on both.
+- The Incus provider can't run commands inside an instance after creating it, so at level 4 OpenTofu (Terraform) creates the machines and Ansible configures them.
+- I always use OpenTofu, the open-source fork of Terraform, and whenever it's mentioned I note that it is Terraform. The two share a configuration language, and job postings and most documentation just say "Terraform". I haven't verified every provider on OpenTofu.
 - These levels line up with the skill stack rows for Ansible, Infrastructure as code, GitOps and ArgoCD.
 
 ## Where the pieces live
