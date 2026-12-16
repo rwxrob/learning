@@ -43,8 +43,8 @@ A dash means not scored yet. A goal of `?` means I don't yet know whether the sk
 | Kubernetes                                                                       |  4  |  4   |
 | Bash scripting                                                                   |  -  |  4   |
 | Python scripting                                                                 |  -  |  4   |
-| Go (a plus)                                                                      |  -  |  4   |
-| Perl (a plus)                                                                    |  -  |  4   |
+| Go                                                                               |  -  |  4   |
+| Perl                                                                             |  -  |  4   |
 | Infrastructure as code                                                           |  -  |  4   |
 | CI/CD (ArgoCD, GitHub Actions, etc.)                                             |  -  |  4   |
 | GitOps                                                                           |  -  |  4   |
