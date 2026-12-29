@@ -72,7 +72,7 @@ A progressive path for people who want to do what I do: operate Linux systems, b
 ## Getting hired along the way
 
 - **First roles:** help desk, NOC or junior sysadmin are normal starting points, not failures.
-- **Next roles:** sysadmin, then SysDE, SRE or platform engineer.
+- **Next roles:** junior sysadmin, then SysDE, then HPC / AI infrastructure engineer.
 - **Ask in interviews:** about on-call rotations, staffing and how incidents are handled. Sustainable means asking.
 
 See also: [modern high-demand tech careers](high-demand-careers.md) and [Targeting a role](../target-role.md).
