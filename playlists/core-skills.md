@@ -132,6 +132,31 @@ Each project below ends with three lines:
 - **Value:** actions that need approval compared with actions that run on their own, and mistakes caught before they ran.
 - **Note:** I added this from my own judgment, not from a survey of postings. Check it against postings for your target title.
 
+### Dotfiles and an agentic terminal
+
+A dotfiles repo is a version-controlled home for your shell, editor, Git and tool settings, plus the scripts that put them in place on any machine. It is the one project that shows nearly every other skill at once, and it shows how you work every day.
+
+- **Learn:** the shell and its startup files, a terminal multiplexer such as `tmux`, an editor, Git configuration with signed commits, small scripts that install tools, and how to run an AI agent in the terminal under rules you wrote. Fluent means you drive these without looking things up, and you read every command the agent runs.
+- **Project:** build your own dotfiles repo:
+  - one directory per tool, with plain, visible file names and a `setup` script that links each one into place
+  - a top-level `./setup` that is safe to run twice and reports what failed without stopping the rest
+  - install scripts for a fresh machine, written for the systems you use
+  - settings that belong to one machine, and anything secret, kept out of the repo
+  - the agent's instructions file, permission rules, custom agents, commands and skills kept in the repo and linked into place by `setup`
+  - a `check` script that runs the repo's lint and tests, and signed commits on a branch with a pull request
+  - a README that explains where things live and why
+- **Show:** the public repo, plus a recording of a blank machine or VM going from nothing to your working environment with one command, and a short session where the agent does real work inside your rules.
+- **Claim:** I can make any machine productive with one command, and I use an agent in the terminal under rules I wrote, while reading and understanding every command it runs.
+- **Verify:**
+  - a stranger runs `./setup` on a fresh VM and gets a working environment, and a second run changes nothing
+  - a secret scan of the whole Git history finds nothing
+  - the commits are signed, so authorship is checkable
+  - the stranger asks the agent for something your instructions forbid, such as committing to `main`, and it refuses or asks first
+  - I explain any file in the repo without notes
+- **Value:** minutes from blank machine to productive, the number of manual steps left, and the mistakes the agent's rules stopped before they ran.
+- **Make it your own:** the repo is meant to be yours, not a copy. Readers can study my [dot repo](https://github.com/rwxrob/dot) for one example of the structure, but a copied repo proves nothing, because the evidence has to be unique to the person. Build your own, and be able to explain every choice.
+- **Cautions:** never commit keys, tokens or passwords, and never put an employer's data or settings in a public repo. Any step that touches keys or an online account happens only after you've read it and said yes at a terminal.
+
 ## Soft skills for every title
 
 These are core too. An employer verifies them the same way as the technical skills: by watching, reading and asking people who worked with the person. Each one links to the capstone, where the evidence gets explained live.
