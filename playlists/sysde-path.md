@@ -1,0 +1,78 @@
+# Playlist: the path to systems development engineering for HPC and ML
+
+A progressive path for people who want to do what I do: operate Linux systems, batch schedulers and Kubernetes where machine learning work runs, and write the software that monitors and submits that work. Take the stages in order. Each ends with something you can show.
+
+> This describes the public technologies and a general career path only. It says nothing about any employer's systems. Open an [issue](https://github.com/rwxrob/learning/issues) to suggest a better step.
+
+## Stage 1: Linux fundamentals
+
+- The command line, files, permissions, processes and packages
+- Users, groups and `sudo`
+- Text tools: `grep`, `sed`, `awk`, `find`
+- Editing and reading logs
+- **Show:** a Linux machine or VM you set up and documented from scratch
+
+## Stage 2: Scripting and git
+
+- Bash scripting (use `[[ ]]` and read other people's scripts)
+- Python for automation
+- Git and GitHub, with signed commits and pull requests
+- **Show:** a repo of small, tested scripts that solve real chores
+
+## Stage 3: Networking and services
+
+- IP, DNS, routing, firewalls and SSH
+- systemd services and timers
+- Web servers, TLS and a REST API you build and call
+- **Show:** a small service on your own machine, reachable and secured
+
+## Stage 4: Monitoring and troubleshooting
+
+- Metrics, logs and alerting (Prometheus and Grafana are open and widely used)
+- Reading symptoms and narrowing causes
+- Writing runbooks and incident notes
+- **Show:** a dashboard and alert for something you run, plus a written incident you caused and fixed
+
+## Stage 5: Automation and infrastructure as code
+
+- Ansible
+- CI/CD with GitHub Actions
+- Reproducible environments
+- **Show:** a pipeline that builds and configures a machine without hand work
+
+## Stage 6: Containers and Kubernetes
+
+- Containers and images
+- Kubernetes objects, networking, storage and troubleshooting
+- Application design for Kubernetes and GitOps with ArgoCD
+- **Show:** a cluster you built, with an app deployed by Git
+
+## Stage 7: Batch scheduling and HPC
+
+- Slurm: partitions, queues, limits, accounting and fair-share
+- PBS and how its ideas compare
+- Node health, draining and reading why a job is pending
+- Shared storage and GPU basics
+- **Show:** a small Slurm cluster on VMs, with documentation
+
+## Stage 8: Writing the tooling
+
+- Wrappers for job submission
+- Health checks and monitoring for the scheduler and cluster
+- A small API or dashboard that shows job state
+- **Show:** a tool other people could use, with a README
+
+## Stage 9: Operating for others
+
+- Supporting developers who submit and consume models
+- On-call practice, change control and capacity planning
+- Working with ticketing and observability tools used in companies
+- **Show:** a case writeup of a problem you diagnosed end to end, with no private data
+
+## Getting hired along the way
+
+- **First roles:** help desk, NOC or junior sysadmin are normal starting points, not failures.
+- **Next roles:** sysadmin, then SysDE, SRE or platform engineer.
+- **Ask in interviews:** about on-call rotations, staffing and how incidents are handled. Sustainable means asking.
+
+See also: [modern high-demand tech careers](high-demand-careers.md) and [Targeting a role](../target-role.md).
