@@ -8,7 +8,7 @@ An ordered tour of the tech careers I think are in demand now and likely to stay
 
 - **The work:** builds and maintains the systems other engineers depend on, and writes the software that operates them: automation, monitoring, deployment and tooling. It covers what other companies split into SRE and DevOps roles.
 - **Why it's in demand:** reliable systems and the people who can both run and code them are scarce, and every product, including every AI model, runs on such systems.
-- **Entry path:** help desk or junior sysadmin first, then SysDE. Show systems you built, automated and monitored. See the [path](sysde-path.md).
+- **Entry path:** help desk or computer support first, then SysDE. Show systems you built, automated and monitored. See the [path](sysde-path.md).
 
 ## 2. HPC / AI infrastructure engineer
 
