@@ -122,6 +122,65 @@ Each project below ends with three lines:
 - **Verify:** the record shows the model's mistakes and how I found each one.
 - **Value:** defects caught before they reached the running system.
 
+## Soft skills for every title
+
+These are core too. An employer verifies them the same way as the technical skills: by watching, reading and asking people who worked with the person. Each one links to the capstone, where the evidence gets explained live.
+
+### Autodidactic
+
+- **Learn:** teaching yourself. Set a goal, pick sources, practice, test yourself, and write down what you learned. Score yourself honestly on the skill stack scale in the [README](../README.md#skill-stack).
+- **Project:** pick a skill you don't have, learn it in 30 days and keep a public log of what you read, tried, got wrong and fixed.
+- **Show:** the learning log with a before and after score.
+- **Claim:** I can learn what the job demands without a teacher.
+- **Verify:** a stranger picks a topic from the log and asks questions, or hands over a tool I haven't seen and watches how I learn it.
+- **Value:** time from zero to productive on a new tool.
+
+### Knowing oneself
+
+- **Learn:** your strengths and gaps, what energizes you and what burns you out, what you value and what you won't do. The "unfun and fun" skill pair in the README is one example of using this.
+- **Project:** write a personal operating manual: where I'm reliable, where I'm not, how I work best, what I need from a team, and what rules a job out.
+- **Show:** a one-page manual. Publish only what you're comfortable with an employer reading. Private details stay private.
+- **Claim:** I know where I'm reliable and where I'm not, and I say so.
+- **Verify:** people who worked with me say it matches, and my record agrees with what I wrote.
+- **Value:** better estimates and fewer mismatched jobs.
+
+### English, reading and writing
+
+- **Learn:** plain, clear English, the vocabulary of technical work, and how to read documentation, man pages and source code. The documentation, postings and tools in this series are in English. This is for everyone, not only people learning English as a second language. For technical documents such as runbooks, see [Writing](#writing).
+- **Project:** read a man page or a project's documentation and write a one-page summary a newcomer could act on. Then rewrite an unclear explanation of your own in plain English.
+- **Show:** the summary and the before and after of the rewrite.
+- **Claim:** I can learn from written English and communicate in it clearly.
+- **Verify:** a stranger acts on the summary with no help from me, and a reader marks which sentences were unclear.
+- **Value:** fewer clarifying questions and fewer mistakes from misread instructions.
+
+### Video conferencing
+
+- **Learn:** audio before video, a stable connection, lighting and background, screen sharing, using chat, joining on time, recovering when something fails, and recording.
+- **Project:** run a 30-minute mock meeting with a stranger, share your screen, explain your system and recover from a failure that someone else causes on purpose, such as a dropped screen share.
+- **Show:** the recording.
+- **Claim:** I can work with a remote team on video without wasting their time.
+- **Verify:** an observer checks audio and video quality and watches how I recover from the failure.
+- **Value:** meeting minutes not lost to setup problems.
+
+### Presenting
+
+- **Learn:** knowing your audience, structuring a talk, demonstrating instead of describing, keeping to time and taking questions.
+- **Project:** a 10-minute presentation of your system, then 10 minutes of questions from people who haven't seen it.
+- **Show:** the recording.
+- **Claim:** I can explain my work to technical and non-technical people.
+- **Verify:** I answer unscripted questions on camera, and the audience can repeat back what the system does.
+- **Value:** decisions made from my explanation, or an audience that can use what I built.
+
+### Staying professional
+
+- **Learn:** reliability, answering messages, being honest about mistakes, keeping confidences, respecting others, disagreeing without drama, and keeping a clean public record online.
+- **Project:** write down your own standards and test them with three scenarios: you broke something in production, you disagree with a decision, and you received unfair feedback. Then review your public profiles with an employer's eyes.
+- **Show:** the standards and your written answers to the scenarios. Make no private details public.
+- **Claim:** I can be trusted with access and responsibility.
+- **Verify:** references, and a record that shows follow-through: pull requests answered, issues closed, commitments kept.
+- **Value:** trust is what an employer pays to extend. Access follows it.
+- **Rule for the series:** never use an employer's data, code or names in public work.
+
 ## Add these for infrastructure and HPC titles
 
 ### Containers and Kubernetes
