@@ -122,6 +122,16 @@ Each project below ends with three lines:
 - **Verify:** the record shows the model's mistakes and how I found each one.
 - **Value:** defects caught before they reached the running system.
 
+### Configuring AI agents
+
+- **Learn:** the files that shape what an agent can see, do and ask you about, and how they combine. An instructions file such as `AGENTS.md`, custom agents, commands, skills, permission rules, MCP servers and plugins. Use an open agent such as OpenCode to learn on, and read the official documentation for the version you run, because this changes fast. Several of these ideas carry across tools: `AGENTS.md`, skills and MCP are read by more than one agent, so what you learn transfers.
+- **Project:** write the agent setup for one of your earlier projects. Include an instructions file, a custom agent with narrow permissions that asks before anything changes or deletes, one command and one skill. Run it on a real task, then try to break its rules and fix what you find.
+- **Show:** the setup in a repo, a one-page note saying what each file controls, and a log of a test where a rule asked about or blocked something.
+- **Claim:** I can control what an AI agent can see, do and ask me about, and explain why each setting is there.
+- **Verify:** a stranger gives the agent a task that should hit a rule, such as deleting files. The agent asks or refuses as configured, and I explain each setting without notes.
+- **Value:** actions that need approval compared with actions that run on their own, and mistakes caught before they ran.
+- **Note:** I added this from my own judgment, not from a survey of postings. Check it against postings for your target title.
+
 ## Soft skills for every title
 
 These are core too. An employer verifies them the same way as the technical skills: by watching, reading and asking people who worked with the person. Each one links to the capstone, where the evidence gets explained live.
