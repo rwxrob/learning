@@ -41,6 +41,7 @@ A dash means not scored yet. A goal of `?` means I don't yet know whether the sk
 | Assembly for small microcontrollers                                              |  1  |  ?   |
 | Rust                                                                             |  -  |  -   |
 | Embedded Rust                                                                    |  -  |  ?   |
+| `rattle` - Anthropic's Rust-like language with proofs down to machine code       |  1  |  ?   |
 | RTOS basics                                                                      |  -  |  ?   |
 | ARM architecture                                                                 |  -  |  ?   |
 | RISC-V architecture                                                              |  -  |  ?   |
