@@ -181,6 +181,46 @@ These are core too. An employer verifies them the same way as the technical skil
 - **Value:** trust is what an employer pays to extend. Access follows it.
 - **Rule for the series:** never use an employer's data, code or names in public work.
 
+### Professional networking
+
+The aim is to get in through people instead of cold applications. Referrals are a small share of applications but a much larger share of hires. Ashby's data (about 250,000 hires) puts referrals at roughly 1% of applications and 18% of hires, and Gem reports they convert at about 11 times the rate of inbound applications. These are vendor datasets and definitions vary, so treat them as directional. In-person meetups are smaller and more local than they were, so the plan below works mostly through public work and direct contact, with events as an extra.
+
+- **Learn:** the sequence below, and how to write a short, specific message to one person.
+- **The sequence:**
+  1. Pick about 10 people or teams who do the work you want, not 100 postings. Use their public work, such as repos, talks, mailing lists and docs.
+  2. Become useful to them in public first: fix a bug, improve documentation, answer a question or write up a problem you solved.
+  3. Write one direct message per person with a specific reason. Reference something they did and something you did.
+  4. Ask for advice, not a job: a 20-minute conversation about how their team works and what to learn next.
+  5. Show the evidence page after they've seen your work, so they can vouch for you with something checkable.
+  6. Follow up, say what you did with their advice and keep in touch. Referrals often come months later.
+  7. When a role opens, ask plainly: "I'd like to apply to X. Would you be willing to refer me, or point me to the hiring manager?"
+- **Where to be useful, by role** (from my general knowledge, not checked here; confirm each community is active before you rely on it):
+
+  | Role                             | Where to be useful in public                                                                                                          | Who to meet there                                                                |
+  | -------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------- |
+  | SysDE                            | Linux distribution projects (Debian, Ubuntu, Fedora), Ansible, Prometheus and Grafana, open-source tools big employers publish         | Maintainers and contributors. Ask what they run and what breaks.                 |
+  | SRE                              | Prometheus, Grafana, and the SRE community around SREcon                                                                              | Speakers and authors of incident write-ups. Respond to a post-mortem with a question. |
+  | HPC / AI infrastructure engineer | Slurm (mailing list, bug tracker, user group meeting), Kubernetes batch and scheduling projects, HPC conferences such as ISC and SC    | Cluster admins at universities and national labs. Research computing groups are often open about their setups. |
+  | Network engineer                 | NANOG, the IETF, RIPE meetings, local network operator groups                                                                         | Operators who post configs and outage reviews.                                   |
+  | SDE and senior software engineer | The open-source projects a target company uses or publishes, including issue trackers and design discussions                          | The engineers who review pull requests. A reviewed contribution is an introduction. |
+
+- **Moves that work for every role:**
+  - Fix documentation first. It's low-risk and maintainers notice it.
+  - Report bugs well, with a minimal reproduction.
+  - Join one small community and be useful for a few months before asking for anything.
+  - Give a short talk, virtual or in person, about something you built.
+  - Attend one conference a year on purpose: pick a talk, then thank the speaker with a specific question.
+- **Project:** build a small network of real working relationships in 90 days: contribute to one project, join two communities, have six conversations and follow up on each.
+- **Show:** the contributions, the threads where you helped, and a log of your conversations with anything private removed.
+- **Claim:** people outside my circle know my work and will say so.
+- **Verify:** merged contributions under a maintainer's name, public threads where I helped, and references willing to be named.
+- **Value:** introductions, referrals and interviews that came from the work, counted honestly.
+- **Cautions:**
+  - Never ask anyone to share their employer's confidential information.
+  - Don't send identical mass messages. Fewer, more specific contacts work better.
+  - Be honest about your level. Overstating gets found out in a screen.
+  - This improves the odds. It does not promise a job.
+
 ## Add these for infrastructure and HPC titles
 
 ### Containers and Kubernetes
