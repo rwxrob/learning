@@ -70,9 +70,8 @@ Titles collected from the public career sites of NVIDIA and Amazon on 2026-12-29
 | Product Manager                          |      208 |
 | Solutions Architect                      |      199 |
 | Software Dev Engineer                    |      140 |
-| System Development Engineer              |       97 |
+| System / Systems Development Engineer    |      183 |
 | Software Engineer                        |       86 |
-| Systems Development Engineer             |       86 |
 | Technical Account Manager                |       85 |
 | Security Engineer                        |       74 |
 | Forward Deployed Engineer                |       61 |
@@ -91,11 +90,9 @@ Titles collected from the public career sites of NVIDIA and Amazon on 2026-12-29
 
 | Title                                              | Postings |
 | -------------------------------------------------- | -------: |
-| System Development Engineer                        |       97 |
-| Systems Development Engineer                       |       86 |
+| System / Systems Development Engineer             |      183 |
 | Network Development Engineer                       |       27 |
-| Systems Development Engineer II                    |       14 |
-| System Development Engineer II                     |       12 |
+| System / Systems Development Engineer II           |       26 |
 | Systems Development Manager                        |        6 |
 | Infrastructure Reliability Engineer                |        6 |
 | Hardware Reliability Engineer                      |        5 |
@@ -106,7 +103,8 @@ Titles collected from the public career sites of NVIDIA and Amazon on 2026-12-29
 
 ## What I notice
 
-- **Amazon's SysDE is everywhere.** The "System" and "Systems" spellings together are over 180 postings before counting the level variants, which supports treating it as Amazon's operations-plus-development title.
+- **Amazon's SysDE is everywhere.** "System Development Engineer" and "Systems Development Engineer" are the same role, so I combined them: 183 postings at the base title and 26 more at level II, about 220 with other level variants. See the note below on how I checked that they match.
+- **System and Systems are one role at Amazon.** I compared the job family and category of every Amazon posting with either spelling. Amazon's own job family for them is "System Development Engineering" (all 126 "System" postings and 115 of 116 "Systems" postings; the one exception is filed under Software Development). The categories are nearly the same (mostly "Systems, Quality, & Security Engineering", then software development and operations/IT/support). I read the qualifications of only the first three postings of each spelling, and they overlap (automation, a modern programming language, Linux and infrastructure) but are not identical. That's strong evidence for one role, not proof for every posting.
 - **NVIDIA uses plain titles for the work you do:** Site Reliability Engineer, HPC Cluster Engineer, AI Infrastructure Engineer and DevOps Engineer, not SysDE.
 - **The ops titles are a small share at both.** Software engineer titles dominate. The titles for your path are a niche, not the main hiring volume.
 - **No "systems administrator" shows up in the top lists at either company,** which fits what you suspected, but I didn't search for it directly here.
