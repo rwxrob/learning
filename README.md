@@ -33,6 +33,7 @@ A dash means not scored yet. A goal of `?` means I don't yet know whether the sk
 | Skill                                                                            | Now | Goal |
 | -------------------------------------------------------------------------------- | :-: | :--: |
 | `opencode` - open standard framework for agentic                                 |  4  |  5   |
+| Configuring AI agents: instructions, agents, commands, skills, permissions, MCP  |  -  |  -   |
 | `bwrap` - safe wrapper for agentic                                               |  1  |  ?   |
 | `beads` - alternative to `TODO.md` etc.                                          |  1  |  ?   |
 | Computer engineering fundamentals                                                |  1  |  5   |
