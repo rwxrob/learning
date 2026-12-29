@@ -122,6 +122,113 @@ Each project below ends with three lines:
 - **Verify:** the record shows the model's mistakes and how I found each one.
 - **Value:** defects caught before they reached the running system.
 
+## Soft skills for every title
+
+These are core too. An employer verifies them the same way as the technical skills: by watching, reading and asking people who worked with the person. Each one links to the capstone, where the evidence gets explained live.
+
+### Autodidactic
+
+- **Learn:** teaching yourself. Set a goal, pick sources, practice, test yourself, and write down what you learned. Score yourself honestly on the skill stack scale in the [README](../README.md#skill-stack).
+- **Project:** pick a skill you don't have, learn it in 30 days and keep a public log of what you read, tried, got wrong and fixed.
+- **Show:** the learning log with a before and after score.
+- **Claim:** I can learn what the job demands without a teacher.
+- **Verify:** a stranger picks a topic from the log and asks questions, or hands over a tool I haven't seen and watches how I learn it.
+- **Value:** time from zero to productive on a new tool.
+
+### Knowing oneself
+
+- **Learn:** your strengths and gaps, what energizes you and what burns you out, what you value and what you won't do. The "unfun and fun" skill pair in the README is one example of using this.
+- **Project:** write a personal operating manual: where I'm reliable, where I'm not, how I work best, what I need from a team, and what rules a job out.
+- **Show:** a one-page manual. Publish only what you're comfortable with an employer reading. Private details stay private.
+- **Claim:** I know where I'm reliable and where I'm not, and I say so.
+- **Verify:** people who worked with me say it matches, and my record agrees with what I wrote.
+- **Value:** better estimates and fewer mismatched jobs.
+
+### English, reading and writing
+
+- **Learn:** plain, clear English, the vocabulary of technical work, and how to read documentation, man pages and source code. The documentation, postings and tools in this series are in English. This is for everyone, not only people learning English as a second language. For technical documents such as runbooks, see [Writing](#writing).
+- **Project:** read a man page or a project's documentation and write a one-page summary a newcomer could act on. Then rewrite an unclear explanation of your own in plain English.
+- **Show:** the summary and the before and after of the rewrite.
+- **Claim:** I can learn from written English and communicate in it clearly.
+- **Verify:** a stranger acts on the summary with no help from me, and a reader marks which sentences were unclear.
+- **Value:** fewer clarifying questions and fewer mistakes from misread instructions.
+
+### Video conferencing
+
+- **Learn:** audio before video, a stable connection, lighting and background, screen sharing, using chat, joining on time, recovering when something fails, and recording.
+- **Project:** run a 30-minute mock meeting with a stranger, share your screen, explain your system and recover from a failure that someone else causes on purpose, such as a dropped screen share.
+- **Show:** the recording.
+- **Claim:** I can work with a remote team on video without wasting their time.
+- **Verify:** an observer checks audio and video quality and watches how I recover from the failure.
+- **Value:** meeting minutes not lost to setup problems.
+
+### Presenting
+
+- **Learn:** knowing your audience, structuring a talk, demonstrating instead of describing, keeping to time and taking questions.
+- **Project:** a 10-minute presentation of your system, then 10 minutes of questions from people who haven't seen it.
+- **Show:** the recording.
+- **Claim:** I can explain my work to technical and non-technical people.
+- **Verify:** I answer unscripted questions on camera, and the audience can repeat back what the system does.
+- **Value:** decisions made from my explanation, or an audience that can use what I built.
+
+### Staying professional
+
+- **Learn:** reliability, answering messages, being honest about mistakes, keeping confidences, respecting others, disagreeing without drama, and keeping a clean public record online.
+- **Project:** write down your own standards and test them with three scenarios: you broke something in production, you disagree with a decision, and you received unfair feedback. Then review your public profiles with an employer's eyes.
+- **Show:** the standards and your written answers to the scenarios. Make no private details public.
+- **Claim:** I can be trusted with access and responsibility.
+- **Verify:** references, and a record that shows follow-through: pull requests answered, issues closed, commitments kept.
+- **Value:** trust is what an employer pays to extend. Access follows it.
+- **Rule for the series:** never use an employer's data, code or names in public work.
+
+### Professional networking
+
+The aim is to get in through people instead of cold applications. Referrals are a small share of applications but a much larger share of hires. Ashby's data (about 250,000 hires) puts referrals at roughly 1% of applications and 18% of hires, and Gem reports they convert at about 11 times the rate of inbound applications. These are vendor datasets and definitions vary, so treat them as directional. In-person meetups are smaller and more local than they were, so the plan below works mostly through public work and direct contact, with events as an extra.
+
+- **Learn:** the sequence below, and how to write a short, specific message to one person.
+
+- **The sequence:**
+  1. Pick about 10 people or teams who do the work you want, not 100 postings. Use their public work, such as repos, talks, mailing lists and docs.
+  2. Become useful to them in public first: fix a bug, improve documentation, answer a question or write up a problem you solved.
+  3. Write one direct message per person with a specific reason. Reference something they did and something you did.
+  4. Ask for advice, not a job: a 20-minute conversation about how their team works and what to learn next.
+  5. Show the evidence page after they've seen your work, so they can vouch for you with something checkable.
+  6. Follow up, say what you did with their advice and keep in touch. Referrals often come months later.
+  7. When a role opens, ask plainly: "I'd like to apply to X. Would you be willing to refer me, or point me to the hiring manager?"
+
+- **Where to be useful, by role** (from my general knowledge, not checked here; confirm each community is active before you rely on it):
+
+  | Role                             | Where to be useful in public                                                                                                          | Who to meet there                                                                |
+  | -------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------- |
+  | SysDE                            | Linux distribution projects (Debian, Ubuntu, Fedora), Ansible, Prometheus and Grafana, open-source tools big employers publish         | Maintainers and contributors. Ask what they run and what breaks.                 |
+  | SRE                              | Prometheus, Grafana, and the SRE community around SREcon                                                                              | Speakers and authors of incident write-ups. Respond to a post-mortem with a question. |
+  | HPC / AI infrastructure engineer | Slurm (mailing list, bug tracker, user group meeting), Kubernetes batch and scheduling projects, HPC conferences such as ISC and SC    | Cluster admins at universities and national labs. Research computing groups are often open about their setups. |
+  | Network engineer                 | NANOG, the IETF, RIPE meetings, local network operator groups                                                                         | Operators who post configs and outage reviews.                                   |
+  | SDE and senior software engineer | The open-source projects a target company uses or publishes, including issue trackers and design discussions                          | The engineers who review pull requests. A reviewed contribution is an introduction. |
+
+- **Moves that work for every role:**
+  - Fix documentation first. It's low-risk and maintainers notice it.
+  - Report bugs well, with a minimal reproduction.
+  - Join one small community and be useful for a few months before asking for anything.
+  - Give a short talk, virtual or in person, about something you built.
+  - Attend one conference a year on purpose: pick a talk, then thank the speaker with a specific question.
+
+- **Project:** build a small network of real working relationships in 90 days: contribute to one project, join two communities, have six conversations and follow up on each.
+
+- **Show:** the contributions, the threads where you helped, and a log of your conversations with anything private removed.
+
+- **Claim:** people outside my circle know my work and will say so.
+
+- **Verify:** merged contributions under a maintainer's name, public threads where I helped, and references willing to be named.
+
+- **Value:** introductions, referrals and interviews that came from the work, counted honestly.
+
+- **Cautions:**
+  - Never ask anyone to share their employer's confidential information.
+  - Don't send identical mass messages. Fewer, more specific contacts work better.
+  - Be honest about your level. Overstating gets found out in a screen.
+  - This improves the odds. It does not promise a job.
+
 ## Add these for infrastructure and HPC titles
 
 ### Containers and Kubernetes
