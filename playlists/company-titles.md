@@ -1,4 +1,4 @@
-# Job titles at NVIDIA and amazon
+# Job titles at NVIDIA and Amazon
 
 Titles collected from the public career sites of NVIDIA and Amazon on 2026-12-29, with how many current postings use each. More companies will be added. See [current job titles](titles.md) for what the main titles mean.
 
