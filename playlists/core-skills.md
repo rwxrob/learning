@@ -1,8 +1,31 @@
 # Core skills
 
-The skills every engineer on the [titles list](titles.md) should learn, each paired with a project for the video series. Every project ends with something the viewer can show, because the early rungs of the career ladder are scarce and shown work substitutes for experience. See the [path](sysde-path.md).
+The skills every engineer on the [titles list](titles.md) should learn, each paired with a project for the video series. See the [path](sysde-path.md).
 
 > This is built from a few postings and my own judgment, not a survey. Check it against postings for your target title. Open an [issue](https://github.com/rwxrob/learning/issues) if I've got something wrong. Projects use open tools only and nothing from any employer.
+
+## The goal: evidence an employer can verify
+
+The early rungs of the career ladder are scarce, so the end result of the series is unique evidence that the person can be trusted to make money and add value for a company, and that any company can verify.
+
+Evidence has to be:
+
+- **Unique to the person.** Their own system, problem and write-ups, not a copy of mine. Identical output proves nothing about any one person.
+- **Verifiable by a stranger.** Public repos with signed commits so authorship is checkable, a system the employer can run or inspect, reproducible builds, and merged work in projects the viewer doesn't control.
+- **Tied to value.** An outcome a business cares about, with a number: time saved, errors prevented, cost reduced, uptime kept, faster recovery. "I built a cluster" is weaker than "this cluster recovers a failed node in two minutes, and here is the incident log showing it."
+- **Evidence of trust, not only skill.** Honest incident write-ups, documented mistakes and runbooks someone else can follow show judgment and accountability.
+
+Each project below ends with three lines:
+
+- **Claim:** what the evidence says the person can do.
+- **Verify:** how a stranger checks it without taking their word for it.
+- **Value:** the business problem it addresses and the number to measure.
+
+## Limits to state plainly in the series
+
+- Evidence improves the odds. It does not guarantee a job, and the series must not promise one.
+- Evidence can be faked: copied repos, or AI-written work the person doesn't understand. The live check is explaining their own work on video or in an interview, and the [reviewing AI output](#reviewing-ai-output) skill.
+- Employer data stays out of everything. Evidence comes from open tools and the viewer's own systems.
 
 ## How the series works
 
@@ -17,42 +40,63 @@ The skills every engineer on the [titles list](titles.md) should learn, each pai
 - **Learn:** files, permissions, processes, packages, `systemd`, logs, `grep`, `sed`, `awk`.
 - **Project:** set up a Linux machine or VM from scratch and document every step so someone else can repeat it.
 - **Show:** the setup notes in a repo.
+- **Claim:** I can bring up and secure a Linux machine, and explain each choice.
+- **Verify:** a stranger follows the notes on a fresh VM and gets the same result.
+- **Value:** hours to a working machine, and the number of steps that need judgment.
 
 ### One language, used well
 
 - **Learn:** Python first, then compare with Go or C. Read other people's code, not only write your own.
 - **Project:** a command-line tool that solves a real chore, with tests.
 - **Show:** a repo with a README, tests and a release.
+- **Claim:** I can write, test and ship working software that other people can use.
+- **Verify:** the tests run and pass from a clean checkout, and the release installs.
+- **Value:** the chore's time saved per run, multiplied by how often it runs.
 
 ### Automation
 
 - **Learn:** if you do something twice by hand, script it. Idempotent scripts, then a configuration tool such as Ansible.
 - **Project:** turn the Linux setup project into a script that builds the same machine with no hand steps.
 - **Show:** one command that goes from a blank machine to a working one.
+- **Claim:** I can make a result repeatable, so it doesn't depend on my memory.
+- **Verify:** run the command twice on a blank machine. The second run changes nothing.
+- **Value:** build time before and after, and the errors that can no longer happen.
 
 ### Git and code review
 
 - **Learn:** branches, signed commits, pull requests, reading a diff, writing a good description.
 - **Project:** review an open-source change, then make a small contribution of your own.
 - **Show:** a merged or reviewed pull request.
+- **Claim:** I can work in a team's process and my changes are accepted by people who don't know me.
+- **Verify:** the pull request is public, under the maintainers' name, with signed commits.
+- **Value:** a maintainer chose to merge it. Note what problem it fixed.
 
 ### Networking
 
 - **Learn:** IP, DNS, routing, TLS, firewalls, SSH.
 - **Project:** put two machines on a network you design, serve a small service over TLS and restrict it with a firewall.
 - **Show:** a network diagram and the config that builds it.
+- **Claim:** I can design a small network and secure the path to a service.
+- **Verify:** a scan from outside shows only the intended ports and a valid certificate.
+- **Value:** the attack surface removed, shown as ports closed.
 
 ### Troubleshooting
 
 - **Learn:** form a hypothesis, test it, narrow the cause, write down what you found.
 - **Project:** break your own system on purpose in five ways and diagnose each one cold, without looking at what you changed.
 - **Show:** five short incident writeups.
+- **Claim:** I can find the cause of a failure I didn't create, and say how I found it.
+- **Verify:** someone else breaks the system in a way I haven't seen, on camera or in an interview, and I diagnose it.
+- **Value:** time to diagnose, recorded for each incident.
 
 ### Monitoring and observability
 
 - **Learn:** metrics, logs, alerts, and service-level objectives. Prometheus and Grafana are open and widely used.
 - **Project:** monitor the system from the earlier projects and set one alert that fires before a user would notice.
 - **Show:** a dashboard and an alert rule, plus a note on why you chose its threshold.
+- **Claim:** I can see a problem coming and tell the right person.
+- **Verify:** trigger the fault. The alert fires, and the record shows when.
+- **Value:** minutes of warning before impact.
 
 ### Writing
 
@@ -65,40 +109,71 @@ The skills every engineer on the [titles list](titles.md) should learn, each pai
 - **How it differs from the others:** a runbook says *what to do*. An incident note records *what happened* after the fact. A design document explains *why it was built this way*.
 - **Project:** write the runbook for the whole system so a stranger could operate it.
 - **Show:** the runbook in the repo.
+- **Claim:** I can make my work operable by other people.
+- **Verify:** a stranger follows the runbook and recovers the system, with no help from me.
+- **Value:** time for a new person to operate the system without the author.
 
 ### Reviewing AI output
 
 - **Learn:** read what a model produced, test it, and say why it is right or wrong.
 - **Project:** have a model write a script or config for an earlier project, then find and fix what is wrong with it.
 - **Show:** the original output, your corrections and what each correction caught.
+- **Claim:** I can use AI to move faster and still be accountable for what ships.
+- **Verify:** the record shows the model's mistakes and how I found each one.
+- **Value:** defects caught before they reached the running system.
 
 ## Add these for infrastructure and HPC titles
 
 ### Containers and Kubernetes
 
 - **Project:** build a cluster, deploy an app to it from Git and recover it after you delete a node.
+- **Claim:** I can run an application on Kubernetes and recover it from a failure.
+- **Verify:** delete a node while watching. The application comes back, and the log shows it.
+- **Value:** recovery time, in minutes.
 
 ### A batch scheduler
 
 - **Project:** stand up a small Slurm cluster on VMs, submit jobs, set limits and read why a job is pending. Compare PBS and LSF ideas afterward.
+- **Claim:** I can run a shared compute cluster fairly and explain where jobs wait.
+- **Verify:** submit competing jobs. The accounting output shows the limits working.
+- **Value:** utilization of the nodes and the wait time for jobs.
 
 ### Infrastructure as code and CI/CD
 
 - **Project:** a pipeline that builds and configures the cluster from a pull request.
+- **Claim:** I can change infrastructure safely, through review.
+- **Verify:** open a pull request. The pipeline runs in public, and a failing change is blocked.
+- **Value:** time from change to running, and failures stopped before deployment.
 
 ### Storage and GPU basics
 
 - **Project:** shared storage for the cluster, and a job that reports what accelerator it sees. Without hardware, learn the concepts and the tooling and say so.
+- **Claim:** I understand the storage and accelerator layers jobs depend on.
+- **Verify:** the job's output on real or simulated hardware, clearly labeled as one or the other.
+- **Value:** read and write speed, with the method used to measure it.
 
 ## Add this for software engineer titles
 
 ### Data structures, algorithms and system design
 
 - **Project:** design and build a small service, then explain the tradeoffs.
+- **Claim:** I can design a system and justify its choices.
+- **Verify:** a design document and a live explanation of the tradeoffs.
+- **Value:** a load it handles, with the test that shows it.
 - **Note:** Amazon's software development hiring is known for testing these, but I haven't verified that in my searches.
+
+## Capstone: the evidence page
+
+The series ends with one public page that an employer can read in minutes:
+
+- one paragraph per project saying the claim, linked to the verify step and the value number
+- links to every repo, pull request, dashboard and write-up
+- the signed-commit history showing who did the work and when
+- a short video where the person explains their own system, unscripted, and answers a stranger's question about it
 
 ## Open questions for the series
 
 - What order do the parts go in, and which projects can be skipped by viewers who already know a skill?
 - How much of the infrastructure path can be done on WSL2 or a laptop without cloud costs?
 - Which projects should share one repo so viewers can follow a single system from start to finish?
+- How do we keep each viewer's evidence unique when they follow the same videos?
