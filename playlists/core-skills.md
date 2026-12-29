@@ -57,6 +57,12 @@ The skills every engineer on the [titles list](titles.md) should learn, each pai
 ### Writing
 
 - **Learn:** runbooks, incident notes, design documents.
+- **Runbook:** a written, step-by-step guide for operating a system or handling a known task or failure, written so someone who didn't build it can follow it, even tired at 3 a.m. A good runbook says:
+  - what the system is and when to use the runbook
+  - the exact commands to run, in order
+  - how to check that each step worked
+  - what to do if it didn't work, and who to contact next
+- **How it differs from the others:** a runbook says *what to do*. An incident note records *what happened* after the fact. A design document explains *why it was built this way*.
 - **Project:** write the runbook for the whole system so a stranger could operate it.
 - **Show:** the runbook in the repo.
 
