@@ -9,7 +9,7 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 792 612] /Contents 4 0 R /Resources << /Font << /F1 5 0 R /F2 6 0 R /F3 7 0 R >> >> >>
 endobj
 4 0 obj
-<< /Length 3736 >>
+<< /Length 3784 >>
 stream
 0.07 0.09 0.13 rg 0 0 792 612 re f
 0.62 0.68 0.76 RG 1.5 w
@@ -55,9 +55,9 @@ BT /F1 11 Tf 1 0 0 1 517.80 441.00 Tm (deploy, scale, and recover) Tj ET
 0.94 0.95 0.97 rg
 BT /F2 15 Tf 1 0 0 1 359.75 312.00 Tm (Home Lab) Tj ET
 0.94 0.95 0.97 rg
-BT /F1 11 Tf 1 0 0 1 271.89 290.00 Tm (A practice cluster you build, break, and fix yourself,) Tj ET
+BT /F1 11 Tf 1 0 0 1 175.30 290.00 Tm (Home Lab init: start on the machine you have, WSL2 preferred for GPU access \(or a Mac\).) Tj ET
 0.94 0.95 0.97 rg
-BT /F1 11 Tf 1 0 0 1 245.30 274.00 Tm (on VMs or WSL2, where the Slurm and Kubernetes series run) Tj ET
+BT /F1 11 Tf 1 0 0 1 220.84 274.00 Tm (Then a garage lab of refurbished PCs for real hardware and networking.) Tj ET
 0.94 0.95 0.97 rg
 BT /F2 15 Tf 1 0 0 1 118.31 163.00 Tm (Agentic Terminal Velocity) Tj ET
 0.94 0.95 0.97 rg
@@ -99,12 +99,12 @@ xref
 0000000058 00000 n 
 0000000115 00000 n 
 0000000261 00000 n 
-0000004049 00000 n 
-0000004146 00000 n 
-0000004248 00000 n 
-0000004353 00000 n 
+0000004097 00000 n 
+0000004194 00000 n 
+0000004296 00000 n 
+0000004401 00000 n 
 trailer
 << /Size 9 /Root 1 0 R /Info 8 0 R >>
 startxref
-4411
+4459
 %%EOF

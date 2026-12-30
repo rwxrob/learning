@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 792 612" width="792" height="612" role="img" font-family="Liberation Sans, Helvetica, Arial, DejaVu Sans, sans-serif">
 <title>How the series fit together</title>
-<desc>Diagram of four layers. At the bottom, Agentic Terminal Velocity and the Linux Command Line Field Guide are paired. Above them is Home Lab. On top of Home Lab are Slurm and Kubernetes, as two separate series.</desc>
+<desc>Diagram of four layers. At the bottom, Agentic Terminal Velocity and the Linux Command Line Field Guide are paired. Above them is Home Lab, which starts on the machine you have (WSL2 preferred) and extends to a garage lab of refurbished PCs. On top of Home Lab are Slurm and Kubernetes, as two separate series.</desc>
 <rect width="792" height="612" fill="rgb(18,23,33)"/>
 <rect x="60" y="95" width="300" height="110" rx="10" ry="10" fill="rgb(97,66,26)" stroke="rgb(158,173,194)" stroke-width="1.5"/>
 <rect x="432" y="95" width="300" height="110" rx="10" ry="10" fill="rgb(97,66,26)" stroke="rgb(158,173,194)" stroke-width="1.5"/>
@@ -25,8 +25,8 @@
 <text x="582.00" y="155" font-size="11" text-anchor="middle" textLength="118.60" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)">Containers and clusters:</text>
 <text x="582.00" y="171" font-size="11" text-anchor="middle" textLength="128.39" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)">deploy, scale, and recover</text>
 <text x="396.00" y="300" font-size="15" text-anchor="middle" textLength="72.51" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)" font-weight="bold">Home Lab</text>
-<text x="396.00" y="322" font-size="11" text-anchor="middle" textLength="248.22" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)">A practice cluster you build, break, and fix yourself,</text>
-<text x="396.00" y="338" font-size="11" text-anchor="middle" textLength="301.40" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)">on VMs or WSL2, where the Slurm and Kubernetes series run</text>
+<text x="396.00" y="322" font-size="11" text-anchor="middle" textLength="441.40" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)">Home Lab init: start on the machine you have, WSL2 preferred for GPU access (or a Mac).</text>
+<text x="396.00" y="338" font-size="11" text-anchor="middle" textLength="350.33" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)">Then a garage lab of refurbished PCs for real hardware and networking.</text>
 <text x="210.00" y="449" font-size="15" text-anchor="middle" textLength="183.39" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)" font-weight="bold">Agentic Terminal Velocity</text>
 <text x="210.00" y="475" font-size="11" text-anchor="middle" textLength="140.02" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)">AI agents teach the terminal;</text>
 <text x="210.00" y="491" font-size="11" text-anchor="middle" textLength="196.27" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)">read each pipeline before you approve it</text>

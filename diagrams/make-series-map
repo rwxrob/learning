@@ -33,8 +33,8 @@ BOXES = [
     (432, 95, 300, 110, SERIES, "Kubernetes",
      ["Containers and clusters:", "deploy, scale, and recover"]),
     (60, 270, 672, 80, LAB, "Home Lab",
-     ["A practice cluster you build, break, and fix yourself,",
-      "on VMs or WSL2, where the Slurm and Kubernetes series run"]),
+     ["Home Lab init: start on the machine you have, WSL2 preferred for GPU access (or a Mac).",
+      "Then a garage lab of refurbished PCs for real hardware and networking."]),
     (60, 415, 300, 110, FOUNDATION, "Agentic Terminal Velocity",
      ["AI agents teach the terminal;", "read each pipeline before you approve it"]),
     (432, 415, 300, 110, FOUNDATION, "Linux Command Line Field Guide",
@@ -55,8 +55,10 @@ SUBTITLE = "Start at the bottom and work up. Each box is its own series."
 PAIR_LABEL = "used together"
 FOOTER = "An arrow means: this series builds on the one below it."
 ALT = ("Diagram of four layers. At the bottom, Agentic Terminal Velocity and the "
-       "Linux Command Line Field Guide are paired. Above them is Home Lab. On top "
-       "of Home Lab are Slurm and Kubernetes, as two separate series.")
+       "Linux Command Line Field Guide are paired. Above them is Home Lab, which starts "
+       "on the machine you have (WSL2 preferred) and extends to a garage lab of "
+       "refurbished PCs. On top of Home Lab are Slurm and Kubernetes, as two separate "
+       "series.")
 
 # Helvetica character widths in 1/1000 of the font size, for ASCII 32 to 126.
 HELV = [278, 278, 355, 556, 556, 889, 667, 191, 333, 333, 389, 584, 278, 333, 278, 278,
