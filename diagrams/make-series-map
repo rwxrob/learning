@@ -15,12 +15,16 @@ import os
 W, H = 792, 612  # US Letter, landscape, in points. y below counts from the top.
 HERE = os.path.dirname(os.path.abspath(__file__))
 
-# Colors (red, green, blue from 0 to 1).
-FOUNDATION = (0.86, 0.92, 0.98)
-LAB = (0.87, 0.95, 0.87)
-SERIES = (1.00, 0.92, 0.80)
-INK = (0.10, 0.10, 0.10)
-LINE = (0.20, 0.20, 0.20)
+# Colors (red, green, blue from 0 to 1). A dark theme: dark background, dark tinted
+# boxes and light text, all with strong contrast.
+BG = (0.07, 0.09, 0.13)
+FOUNDATION = (0.14, 0.25, 0.38)
+LAB = (0.14, 0.31, 0.22)
+SERIES = (0.38, 0.26, 0.10)
+INK = (0.94, 0.95, 0.97)
+MUTED = (0.72, 0.76, 0.82)
+LINE = (0.62, 0.68, 0.76)
+ARROW = (0.82, 0.86, 0.92)
 
 # Each box: x, y, width, height, fill, title, description lines.
 BOXES = [
@@ -139,13 +143,14 @@ def make_pdf():
         c.append(f"BT /{font} {size} Tf 1 0 0 1 {cx - width / 2:.2f} {H - baseline:.2f} Tm "
                  f"({pdf_text(s)}) Tj ET")
 
+    c.append(f"{BG[0]} {BG[1]} {BG[2]} rg 0 0 {W} {H} re f")
     c.append(f"{LINE[0]} {LINE[1]} {LINE[2]} RG 1.5 w")
     for box in BOXES:
         x, y, w, h, fill = box[:5]
         c.append(f"{fill[0]} {fill[1]} {fill[2]} rg")
         rrect(x, y, w, h)
         c.append("B")
-    c.append(f"{LINE[0]} {LINE[1]} {LINE[2]} RG {LINE[0]} {LINE[1]} {LINE[2]} rg 2 w")
+    c.append(f"{ARROW[0]} {ARROW[1]} {ARROW[2]} RG {ARROW[0]} {ARROW[1]} {ARROW[2]} rg 2 w")
     for x1, y1, x2, y2, both in ARROWS:
         (lx1, ly1, lx2, ly2), heads = arrow_parts(x1, y1, x2, y2, both)
         c.append(f"{lx1:.2f} {H - ly1:.2f} m {lx2:.2f} {H - ly2:.2f} l S")
@@ -156,9 +161,9 @@ def make_pdf():
         for s, size, bold, cx, base in layout_text(box):
             put_text(s, size, bold, cx, base)
     put_text(TITLE, 24, True, W / 2, 42)
-    put_text(SUBTITLE, 12, False, W / 2, 64)
-    put_text(PAIR_LABEL, 10, False, 396, 460, italic=True)
-    put_text(FOOTER, 10, False, W / 2, 570, italic=True)
+    put_text(SUBTITLE, 12, False, W / 2, 64, color=MUTED)
+    put_text(PAIR_LABEL, 10, False, 396, 460, color=MUTED, italic=True)
+    put_text(FOOTER, 10, False, W / 2, 570, color=MUTED, italic=True)
 
     stream = "\n".join(c).encode("ascii")
     objs = [
@@ -191,33 +196,38 @@ def make_svg():
         return "rgb(%d,%d,%d)" % tuple(round(v * 255) for v in col)
 
     s = [f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" '
-         f'width="{W}" height="{H}" font-family="Helvetica, Arial, sans-serif" role="img">',
+         f'width="{W}" height="{H}" role="img" '
+         f'font-family="Liberation Sans, Helvetica, Arial, DejaVu Sans, sans-serif">',
          f"<title>{svg_text(TITLE)}</title>", f"<desc>{svg_text(ALT)}</desc>",
-         f'<rect width="{W}" height="{H}" fill="white"/>']
+         f'<rect width="{W}" height="{H}" fill="{rgb(BG)}"/>']
     for x, y, w, h, fill, *_ in BOXES:
         s.append(f'<rect x="{x}" y="{y}" width="{w}" height="{h}" rx="10" ry="10" '
                  f'fill="{rgb(fill)}" stroke="{rgb(LINE)}" stroke-width="1.5"/>')
     for x1, y1, x2, y2, both in ARROWS:
         (lx1, ly1, lx2, ly2), heads = arrow_parts(x1, y1, x2, y2, both)
         s.append(f'<line x1="{lx1:.2f}" y1="{ly1:.2f}" x2="{lx2:.2f}" y2="{ly2:.2f}" '
-                 f'stroke="{rgb(LINE)}" stroke-width="2"/>')
+                 f'stroke="{rgb(ARROW)}" stroke-width="2"/>')
         for tri in heads:
             pts = " ".join(f"{px:.2f},{py:.2f}" for px, py in tri)
-            s.append(f'<polygon points="{pts}" fill="{rgb(LINE)}"/>')
+            s.append(f'<polygon points="{pts}" fill="{rgb(ARROW)}"/>')
 
-    def put(text, size, bold, cx, base, italic=False):
+    def put(text, size, bold, cx, base, color=INK, italic=False):
+        # textLength pins each line to the width it has in Helvetica, so the text still
+        # fits its box when the viewer falls back to a wider font.
+        width = text_width(text, size, bold)
         weight = ' font-weight="bold"' if bold else ""
         style = ' font-style="italic"' if italic else ""
         s.append(f'<text x="{cx:.2f}" y="{base}" font-size="{size}" text-anchor="middle" '
-                 f'fill="{rgb(INK)}"{weight}{style}>{svg_text(text)}</text>')
+                 f'textLength="{width:.2f}" lengthAdjust="spacingAndGlyphs" '
+                 f'fill="{rgb(color)}"{weight}{style}>{svg_text(text)}</text>')
 
     for box in BOXES:
         for text, size, bold, cx, base in layout_text(box):
             put(text, size, bold, cx, base)
     put(TITLE, 24, True, W / 2, 42)
-    put(SUBTITLE, 12, False, W / 2, 64)
-    put(PAIR_LABEL, 10, False, 396, 460, italic=True)
-    put(FOOTER, 10, False, W / 2, 570, italic=True)
+    put(SUBTITLE, 12, False, W / 2, 64, color=MUTED)
+    put(PAIR_LABEL, 10, False, 396, 460, color=MUTED, italic=True)
+    put(FOOTER, 10, False, W / 2, 570, color=MUTED, italic=True)
     s.append("</svg>")
     return "\n".join(s) + "\n"
 
