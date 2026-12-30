@@ -48,7 +48,7 @@ The times are my estimates and have not been tested with real learners. Plan to 
 
 These come to roughly 450 to 650 hours. At ten hours a week, that is about a year or more. That figure is only arithmetic on my estimates, so treat it as a guess to test.
 
-### Course 0: Using a computer
+### Course 0: using a computer
 
 - Typing is practiced a little every day, with a measured result, not left to chance. I haven't chosen a target speed. A common target for office work is somewhere around 40 words a minute, but I haven't checked a source, so test what employers need.
 - Files and folders, saving and finding things, copy and paste, keyboard shortcuts, and using more than one window.
@@ -56,7 +56,7 @@ These come to roughly 450 to 650 hours. At ten hours a week, that is about a yea
 - Updates and backups, and what to do when something goes wrong.
 - Learning how to learn: how to search for an answer, read an error message and ask a good question.
 
-### Course 1: How computers and the internet work
+### Course 1: how computers and the internet work
 
 - Parts of a computer, what an operating system does and what a program is.
 - What a network is, what a server is, what "the cloud" means in practice, and how a web page reaches you.
@@ -66,12 +66,12 @@ These come to roughly 450 to 650 hours. At ten hours a week, that is about a yea
 
 These map directly to the [core skills](../playlists/core-skills.md): Linux and the command line, one language, Git, automation, networking, troubleshooting, monitoring, writing, reviewing AI output, configuring AI agents, and dotfiles. Course 2 splits "Linux and the command line" from the heavier scripting, so a beginner isn't asked to program in the same month they first open a terminal.
 
-### Course 7: Infrastructure and HPC
+### Course 7: infrastructure and HPC
 
 - Containers, Kubernetes, a batch scheduler such as Slurm, infrastructure as code and CI/CD, and storage and GPU basics.
 - This is the course that reaches the HPC and AI infrastructure titles. See the [Kubernetes installer plan](k8s-cluster-installer.md) for one lab that fits here.
 
-### Course 8: Getting hired
+### Course 8: getting hired
 
 - The evidence page, professional networking, interviews and presenting. See the networking and soft skills sections of the core skills.
 
