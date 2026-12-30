@@ -28,10 +28,34 @@ Each level ends with something to show. Do them in order.
 
 ## Fit with the rest of the series
 
-- **Home Lab stays first, in WSL2 or virtual machines,** where it's cheap to break things. The garage lab is the physical extension, for the parts WSL2 can't teach.
+- **Home Lab starts with "Home Lab init": use whatever machine you already have,** a Windows PC with WSL2 or a Mac, and prefer WSL2. It's cheap to break things there. The garage lab is the physical extension, for the parts that machine can't teach. See "Home Lab init" below.
 - **Slurm and Kubernetes** can run on the physical nodes at level 5, which adds real hardware faults and real networking to those series.
 - **It helps the entry routes:** data center technician, network technician, and the CCNA route (real switches and cabling next to Packet Tracer).
 - The series map doesn't show this layer yet. Decide whether it becomes a box under Home Lab or part of Home Lab.
+
+## Home Lab init: start with what you have
+
+The first stage of the Home Lab series uses the learner's own computer, with no purchase. Windows with WSL2 is the preferred start. A Mac also works for most of it.
+
+**Why WSL2 is preferred: it's the most likely to give you the GPU**
+
+- WSL2 shares the Windows host's GPU with the Linux environment through GPU paravirtualization. With an NVIDIA GPU and a current Windows driver, CUDA works inside WSL2 and `nvidia-smi` runs there. Don't install a separate Linux NVIDIA driver inside WSL2, because it conflicts with this.
+- AMD and Intel GPUs work through DirectML and OpenGL or Vulkan translation. CUDA is NVIDIA-only. One guide says AMD's ROCm in WSL2 is less mature, with a narrower list of supported cards.
+- Overhead is modest. One guide puts it at around 5% for compute-bound work and says it's the Windows host that shares the card, so a busy game or browser can take GPU time.
+- Docker Desktop and the NVIDIA container toolkit can pass the GPU into containers inside WSL2.
+
+**Mac: most of the course works, but GPU work is native**
+
+- macOS is Unix, so the shell, scripting, Git, networking tools and editing carry over. Linux itself runs in a virtual machine or a container.
+- Linux containers on a Mac generally can't use the Apple GPU. A project document that quotes Docker from February 2026 says there is no GPU passthrough for Metal in containers. GPU work on a Mac runs natively on macOS instead (for example Metal and MLX) and isn't the same as GPU work on NVIDIA and Linux.
+- A third-party tool, Kiri, announced a beta GPU passthrough for Macs on December 22, 2026. I haven't tested it or checked its claims.
+
+**What this means for the series**
+
+- The init stage covers Linux, scripting, networking basics, Git, containers and Kubernetes on one machine. Slurm and Kubernetes GPU examples assume an NVIDIA card with WSL2.
+- A learner without a discrete GPU, or on a Mac, does everything except real GPU jobs. Use CPU jobs to learn scheduling, and say plainly that the GPU part is simulated or skipped.
+- The limits I found earlier still apply. WSL2's GPU belongs to the WSL2 environment, so I believe it isn't passed into virtual machines you start inside it. The `/dev/nvidiaX` device files that a typical Slurm GPU setup points at don't exist in WSL2, so GPU scheduling there needs a workaround. I haven't verified either point. There's also no second machine or real network, which is what the garage lab adds.
+- Check each learner's machine first: a GPU that the Windows driver supports for WSL, and enough memory. WSL2 limits memory by default, and it can be raised in `.wslconfig`.
 
 ## The OPNsense router
 
@@ -100,5 +124,6 @@ A learn-together series, matching the informal YouTube plan:
 - How many machines, and what budget for a switch, cabling, a shelf and a UPS?
 - Which distributions (Ubuntu or Mint, plus Rocky or AlmaLinux for the Red Hat family)? Linux Mint 27 was reported released on December 18, 2026 (one secondary source), so check what the current releases support on old hardware.
 - What are the garage's limits: power, temperature, noise, security and space?
-- Where does the lab show up in the series map and the course plan?
+- Where does the lab show up in the series map and the course plan? The map's Home Lab box says "on VMs or WSL2" and should be updated to "Home Lab init" with the garage lab as its physical extension.
+- Is a Mac supported fully, or only for the command-line parts? What does a learner with no GPU do for the GPU examples?
 - Which hardware sources and volunteering programs are open to individuals near me?
