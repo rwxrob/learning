@@ -12,7 +12,7 @@ To change the diagram, edit BOXES and ARROWS below and run it again.
 
 import os
 
-W, H = 792, 730  # points, a little taller than US Letter landscape. y below counts from the top.
+W, H = 792, 706  # points, a little taller than US Letter landscape. y below counts from the top.
 HERE = os.path.dirname(os.path.abspath(__file__))
 
 # Colors (red, green, blue from 0 to 1). A dark theme: dark background, dark tinted
@@ -52,17 +52,17 @@ BOXES = [
     (60, 456, 672, 60, LAB, "Automation",
      ["Ansible, OpenTofu (Terraform) and Helm: build and rebuild the lab from code.",
       "Do each step by hand first, then automate it."]),
-    (60, 540, 672, 60, LAB, "Home Lab",
-     ["Home Lab init: start on the machine you have, WSL2 preferred for GPU access (or a Mac).",
-      "Then a garage lab of refurbished PCs for real hardware and networking."]),
-    (60, 624, 672, 64, FOUNDATION, "Agentic Terminal Velocity and the Linux Command Line Field Guide",
+    # Home Lab is a panel that holds the terminal course: you need a terminal in WSL2 (or on a
+    # Mac) before the course can start, and the lab keeps growing around it afterward.
+    (60, 540, 672, 124, LAB, "Home Lab",
+     ["Starts as a terminal on the machine you have (WSL2 preferred for GPU access, or a Mac), then grows into a garage lab."]),
+    (76, 588, 640, 64, FOUNDATION, "Agentic Terminal Velocity and the Linux Command Line Field Guide",
      ["Course: AI agents teach the terminal, and you read each pipeline before you approve it.",
       "Reference: the field guide explains each command, so you can follow the agent and write better prompts."]),
 ]
 
 # Each arrow: x1, y1, x2, y2, heads at both ends. The head is at (x2, y2).
 ARROWS = [
-    (396, 622, 396, 602, False),  # terminal skills -> Home Lab
     (396, 538, 396, 518, False),  # Home Lab -> Automation
     (164, 454, 164, 434, False),  # Automation -> Slurm and Kubernetes
     (512, 454, 512, 434, False),
@@ -75,16 +75,17 @@ ARROWS = [
     (628, 274, 628, 254, False),
     (396, 190, 396, 170, False),  # AI assistance -> Capstone
 ]
-FOOTER_Y = 712  # baseline of the footer line
+FOOTER_Y = 692  # baseline of the footer line
 
 TITLE = "How the series fit together"
 SUBTITLE = "Start at the bottom and work up. Each box is its own series."
 FOOTER = "An arrow means: this series builds on the one below it."
-ALT = ("Diagram of seven layers. At the bottom, Agentic Terminal Velocity (a course where "
+ALT = ("Diagram of layers. At the bottom is Home Lab, which starts as a terminal on the "
+       "machine you have (WSL2 preferred, or a Mac) and grows into a garage lab of "
+       "refurbished PCs. Inside it sits one box: Agentic Terminal Velocity (a course where "
        "AI agents teach the terminal) and the Linux Command Line Field Guide (the reference "
-       "that explains each command an agent runs) are one box. Above it is Home Lab, which starts "
-       "on the machine you have (WSL2 preferred) and extends to a garage lab of "
-       "refurbished PCs. Above that is Automation (Ansible, OpenTofu and Helm). On top "
+       "that explains each command an agent runs), because the course needs a terminal "
+       "to start. Above Home Lab is Automation (Ansible, OpenTofu and Helm). On top "
        "of Automation are Slurm and Kubernetes (built by hand with kubeadm, then with "
        "Kubespray). Above them are three series: Observability (OpenTelemetry, "
        "Prometheus, Grafana, Elasticsearch and ServiceNow, watching both Slurm and "
