@@ -99,6 +99,7 @@ To build a skill stack aimed at a specific job, see [Targeting a role](target-ro
 ## Plans
 
 - [Kubernetes cluster installer for WSL2](plans/k8s-cluster-installer.md) (proposal)
+- [From barely using a computer to working in tech](plans/zero-to-tech-courses.md) (proposal)
 
 ## Support
 
