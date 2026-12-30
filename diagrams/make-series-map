@@ -42,7 +42,8 @@ BOXES = [
     (60, 258, 208, 60, SERIES, "Slurm",
      ["Queues, limits, GPUs,", "and why a job waits"]),
     (292, 258, 440, 60, SERIES, "Kubernetes",
-     ["Containers and clusters:", "deploy, scale, and recover"]),
+     ["Containers and clusters: deploy, scale, and recover.",
+      "Build clusters by hand with kubeadm, then with Kubespray."]),
     (60, 342, 672, 60, LAB, "Automation",
      ["Ansible, OpenTofu (Terraform) and Helm: build and rebuild the lab from code.",
       "Do each step by hand first, then automate it."]),
@@ -82,7 +83,8 @@ ALT = ("Diagram of six layers. At the bottom, Agentic Terminal Velocity and the 
        "Linux Command Line Field Guide are paired. Above them is Home Lab, which starts "
        "on the machine you have (WSL2 preferred) and extends to a garage lab of "
        "refurbished PCs. Above that is Automation (Ansible, OpenTofu and Helm). On top "
-       "of Automation are Slurm and Kubernetes. Above them are three series: Observability "
+       "of Automation are Slurm and Kubernetes (built by hand with kubeadm, then with "
+       "Kubespray). Above them are three series: Observability "
        "(Prometheus, Grafana, Elasticsearch and ServiceNow, watching both Slurm and "
        "Kubernetes), CI/CD and GitOps (GitHub Actions, Harbor and Argo CD) and Queues and "
        "workflows (RabbitMQ, Kafka, Redis, Argo Workflows, Airflow and Temporal), the "

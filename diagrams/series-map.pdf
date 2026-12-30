@@ -9,7 +9,7 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 792 612] /Contents 4 0 R /Resources << /Font << /F1 5 0 R /F2 6 0 R /F3 7 0 R >> >> >>
 endobj
 4 0 obj
-<< /Length 7587 >>
+<< /Length 7646 >>
 stream
 0.07 0.09 0.13 rg 0 0 792 612 re f
 0.62 0.68 0.76 RG 1.5 w
@@ -110,9 +110,9 @@ BT /F1 11 Tf 1 0 0 1 116.01 302.50 Tm (and why a job waits) Tj ET
 0.94 0.95 0.97 rg
 BT /F2 15 Tf 1 0 0 1 470.74 333.00 Tm (Kubernetes) Tj ET
 0.94 0.95 0.97 rg
-BT /F1 11 Tf 1 0 0 1 452.70 316.00 Tm (Containers and clusters:) Tj ET
+BT /F1 11 Tf 1 0 0 1 385.44 316.00 Tm (Containers and clusters: deploy, scale, and recover.) Tj ET
 0.94 0.95 0.97 rg
-BT /F1 11 Tf 1 0 0 1 447.80 302.50 Tm (deploy, scale, and recover) Tj ET
+BT /F1 11 Tf 1 0 0 1 368.32 302.50 Tm (Build clusters by hand with kubeadm, then with Kubespray.) Tj ET
 0.94 0.95 0.97 rg
 BT /F2 15 Tf 1 0 0 1 354.34 249.00 Tm (Automation) Tj ET
 0.94 0.95 0.97 rg
@@ -166,12 +166,12 @@ xref
 0000000058 00000 n 
 0000000115 00000 n 
 0000000261 00000 n 
-0000007900 00000 n 
-0000007997 00000 n 
-0000008099 00000 n 
-0000008204 00000 n 
+0000007959 00000 n 
+0000008056 00000 n 
+0000008158 00000 n 
+0000008263 00000 n 
 trailer
 << /Size 9 /Root 1 0 R /Info 8 0 R >>
 startxref
-8262
+8321
 %%EOF
