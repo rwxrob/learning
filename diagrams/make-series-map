@@ -26,55 +26,62 @@ MUTED = (0.72, 0.76, 0.82)
 LINE = (0.62, 0.68, 0.76)
 ARROW = (0.82, 0.86, 0.92)
 
-# Five layers, top to bottom. Each box: x, y, width, height, fill, title, description lines.
+# Six layers, top to bottom. Each box: x, y, width, height, fill, title, description lines.
+# Slurm has an empty space above it, so its arrow goes straight up to the capstone.
 CAPSTONE = LAB  # the capstone reuses the lab's green so the top layer stands apart from the series
 BOXES = [
-    (60, 78, 672, 62, CAPSTONE, "Capstone: an automation platform",
+    (60, 78, 672, 60, CAPSTONE, "Capstone: an automation platform",
      ["An API service that submits work to Slurm and Kubernetes, with a queue, workflows,",
-      "monitoring and failure recovery, modeled on a senior automation infrastructure job."]),
-    (60, 168, 208, 72, SERIES, "Slurm",
-     ["Queues, limits, GPUs,", "and why a job waits"]),
-    (292, 168, 208, 72, SERIES, "Kubernetes",
-     ["Containers and clusters:", "deploy, scale, and recover"]),
-    (524, 168, 208, 72, SERIES, "Queues and workflows",
+      "CI/CD, monitoring and failure recovery, modeled on a senior automation infrastructure job."]),
+    (292, 162, 208, 72, SERIES, "CI/CD and GitOps",
+     ["GitHub Actions builds and tests,", "Argo CD deploys from Git", "to the cluster."]),
+    (524, 162, 208, 72, SERIES, "Queues and workflows",
      ["Built on Kubernetes: RabbitMQ,", "Kafka, Redis, Argo Workflows,", "Airflow, Temporal"]),
-    (60, 268, 672, 62, LAB, "Automation",
+    (60, 258, 208, 60, SERIES, "Slurm",
+     ["Queues, limits, GPUs,", "and why a job waits"]),
+    (292, 258, 440, 60, SERIES, "Kubernetes",
+     ["Containers and clusters:", "deploy, scale, and recover"]),
+    (60, 342, 672, 60, LAB, "Automation",
      ["Ansible, OpenTofu (Terraform) and Helm: build and rebuild the lab from code.",
       "Do each step by hand first, then automate it."]),
-    (60, 358, 672, 62, LAB, "Home Lab",
+    (60, 426, 672, 60, LAB, "Home Lab",
      ["Home Lab init: start on the machine you have, WSL2 preferred for GPU access (or a Mac).",
       "Then a garage lab of refurbished PCs for real hardware and networking."]),
-    (60, 448, 300, 66, FOUNDATION, "Agentic Terminal Velocity",
+    (60, 510, 300, 64, FOUNDATION, "Agentic Terminal Velocity",
      ["AI agents teach the terminal;", "read each pipeline before you approve it"]),
-    (432, 448, 300, 66, FOUNDATION, "Linux Command Line Field Guide",
+    (432, 510, 300, 64, FOUNDATION, "Linux Command Line Field Guide",
      ["Command reference and cheat sheet,", "built live on stream"]),
 ]
 
 # Each arrow: x1, y1, x2, y2, heads at both ends. The head is at (x2, y2).
 ARROWS = [
-    (210, 446, 210, 422, False),  # terminal skills -> Home Lab
-    (582, 446, 582, 422, False),
-    (396, 356, 396, 332, False),  # Home Lab -> Automation
-    (164, 266, 164, 242, False),  # Automation -> Slurm, Kubernetes, Queues and workflows
-    (396, 266, 396, 242, False),
-    (628, 266, 628, 242, False),
-    (164, 166, 164, 142, False),  # the three series -> Capstone
-    (396, 166, 396, 142, False),
-    (628, 166, 628, 142, False),
-    (362, 481, 430, 481, True),   # the pair, used together
+    (210, 508, 210, 488, False),  # terminal skills -> Home Lab
+    (582, 508, 582, 488, False),
+    (396, 424, 396, 404, False),  # Home Lab -> Automation
+    (164, 340, 164, 320, False),  # Automation -> Slurm and Kubernetes
+    (512, 340, 512, 320, False),
+    (396, 256, 396, 236, False),  # Kubernetes -> CI/CD and GitOps, Queues and workflows
+    (628, 256, 628, 236, False),
+    (164, 256, 164, 140, False),  # Slurm -> Capstone (straight up through the empty space)
+    (396, 160, 396, 140, False),  # CI/CD and GitOps, Queues and workflows -> Capstone
+    (628, 160, 628, 140, False),
+    (362, 542, 430, 542, True),   # the pair, used together
 ]
-PAIR_Y = 471  # baseline of the "used together" label
+PAIR_Y = 532  # baseline of the "used together" label
+FOOTER_Y = 596  # baseline of the footer line
 
 TITLE = "How the series fit together"
 SUBTITLE = "Start at the bottom and work up. Each box is its own series."
 PAIR_LABEL = "used together"
 FOOTER = "An arrow means: this series builds on the one below it."
-ALT = ("Diagram of five layers. At the bottom, Agentic Terminal Velocity and the "
+ALT = ("Diagram of six layers. At the bottom, Agentic Terminal Velocity and the "
        "Linux Command Line Field Guide are paired. Above them is Home Lab, which starts "
        "on the machine you have (WSL2 preferred) and extends to a garage lab of "
        "refurbished PCs. Above that is Automation (Ansible, OpenTofu and Helm). On top "
-       "of Automation are three series side by side: Slurm, Kubernetes, and Queues and "
-       "workflows. The top layer is a capstone, an automation platform.")
+       "of Automation are Slurm and Kubernetes. Built on Kubernetes are CI/CD and GitOps "
+       "(GitHub Actions and Argo CD) and Queues and workflows (RabbitMQ, Kafka, Redis, "
+       "Argo Workflows, Airflow and Temporal). The top layer is a capstone, an "
+       "automation platform, built on Slurm and those two series.")
 
 # Helvetica character widths in 1/1000 of the font size, for ASCII 32 to 126.
 HELV = [278, 278, 355, 556, 556, 889, 667, 191, 333, 333, 389, 584, 278, 333, 278, 278,
@@ -180,7 +187,7 @@ def make_pdf():
     put_text(TITLE, 24, True, W / 2, 42)
     put_text(SUBTITLE, 12, False, W / 2, 64, color=MUTED)
     put_text(PAIR_LABEL, 10, False, 396, PAIR_Y, color=MUTED, italic=True)
-    put_text(FOOTER, 10, False, W / 2, 570, color=MUTED, italic=True)
+    put_text(FOOTER, 10, False, W / 2, FOOTER_Y, color=MUTED, italic=True)
 
     stream = "\n".join(c).encode("ascii")
     objs = [
@@ -244,7 +251,7 @@ def make_svg():
     put(TITLE, 24, True, W / 2, 42)
     put(SUBTITLE, 12, False, W / 2, 64, color=MUTED)
     put(PAIR_LABEL, 10, False, 396, PAIR_Y, color=MUTED, italic=True)
-    put(FOOTER, 10, False, W / 2, 570, color=MUTED, italic=True)
+    put(FOOTER, 10, False, W / 2, FOOTER_Y, color=MUTED, italic=True)
     s.append("</svg>")
     return "\n".join(s) + "\n"
 
