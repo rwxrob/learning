@@ -12,7 +12,7 @@ To change the diagram, edit BOXES and ARROWS below and run it again.
 
 import os
 
-W, H = 792, 612  # US Letter, landscape, in points. y below counts from the top.
+W, H = 792, 700  # points, a little taller than US Letter landscape. y below counts from the top.
 HERE = os.path.dirname(os.path.abspath(__file__))
 
 # Colors (red, green, blue from 0 to 1). A dark theme: dark background, dark tinted
@@ -26,69 +26,74 @@ MUTED = (0.72, 0.76, 0.82)
 LINE = (0.62, 0.68, 0.76)
 ARROW = (0.82, 0.86, 0.92)
 
-# Six layers, top to bottom. Each box: x, y, width, height, fill, title, description lines.
-# Slurm has an empty space above it, so its arrow goes straight up to the capstone.
+# Seven layers, top to bottom. Each box: x, y, width, height, fill, title, description lines.
 CAPSTONE = LAB  # the capstone reuses the lab's green so the top layer stands apart from the series
+AI = (0.27, 0.20, 0.40)  # purple: AI assistance cuts across everything below it
 BOXES = [
     (60, 78, 672, 60, CAPSTONE, "Capstone: an automation platform",
      ["An API service that submits work to Slurm and Kubernetes, with a queue, workflows,",
       "CI/CD, monitoring and failure recovery, modeled on a senior automation infrastructure job."]),
-    (60, 162, 208, 72, SERIES, "Observability",
+    (60, 162, 672, 60, AI, "AI assistance: skills, MCP servers and local LLMs",
+     ["Agent skills and MCP servers for Kubernetes, Slurm, Prometheus and Git, with ask-first rules.",
+      "Host local LLMs (Ollama, llama.cpp, vLLM) on your own GPU for the agents to use."]),
+    (60, 246, 208, 72, SERIES, "Observability",
      ["OpenTelemetry, Prometheus and", "Grafana metrics; Elasticsearch", "logs; ServiceNow tickets."]),
-    (292, 162, 208, 72, SERIES, "CI/CD and GitOps",
+    (292, 246, 208, 72, SERIES, "CI/CD and GitOps",
      ["GitHub Actions builds and tests,", "Harbor registry stores images,", "Argo CD deploys from Git."]),
-    (524, 162, 208, 72, SERIES, "Queues and workflows",
+    (524, 246, 208, 72, SERIES, "Queues and workflows",
      ["Built on Kubernetes: RabbitMQ,", "Kafka, Redis, Argo Workflows,", "Airflow, Temporal"]),
-    (60, 258, 208, 60, SERIES, "Slurm",
+    (60, 342, 208, 60, SERIES, "Slurm",
      ["Queues, limits, GPUs,", "and why a job waits"]),
-    (292, 258, 440, 60, SERIES, "Kubernetes",
+    (292, 342, 440, 60, SERIES, "Kubernetes",
      ["Containers and clusters: deploy, scale, and recover.",
       "Build clusters by hand with kubeadm, then with Kubespray."]),
-    (60, 342, 672, 60, LAB, "Automation",
+    (60, 426, 672, 60, LAB, "Automation",
      ["Ansible, OpenTofu (Terraform) and Helm: build and rebuild the lab from code.",
       "Do each step by hand first, then automate it."]),
-    (60, 426, 672, 60, LAB, "Home Lab",
+    (60, 510, 672, 60, LAB, "Home Lab",
      ["Home Lab init: start on the machine you have, WSL2 preferred for GPU access (or a Mac).",
       "Then a garage lab of refurbished PCs for real hardware and networking."]),
-    (60, 510, 300, 64, FOUNDATION, "Agentic Terminal Velocity",
+    (60, 594, 300, 64, FOUNDATION, "Agentic Terminal Velocity",
      ["AI agents teach the terminal;", "read each pipeline before you approve it"]),
-    (432, 510, 300, 64, FOUNDATION, "Linux Command Line Field Guide",
+    (432, 594, 300, 64, FOUNDATION, "Linux Command Line Field Guide",
      ["Command reference and cheat sheet,", "built live on stream"]),
 ]
 
 # Each arrow: x1, y1, x2, y2, heads at both ends. The head is at (x2, y2).
 ARROWS = [
-    (210, 508, 210, 488, False),  # terminal skills -> Home Lab
-    (582, 508, 582, 488, False),
-    (396, 424, 396, 404, False),  # Home Lab -> Automation
-    (164, 340, 164, 320, False),  # Automation -> Slurm and Kubernetes
-    (512, 340, 512, 320, False),
-    (164, 256, 164, 236, False),  # Slurm -> Observability
-    (302, 257, 270, 238, False),  # Kubernetes -> Observability (it watches both)
-    (396, 256, 396, 236, False),  # Kubernetes -> CI/CD and GitOps, Queues and workflows
-    (628, 256, 628, 236, False),
-    (164, 160, 164, 140, False),  # Observability, CI/CD and GitOps, Queues and workflows -> Capstone
-    (396, 160, 396, 140, False),
-    (628, 160, 628, 140, False),
-    (362, 542, 430, 542, True),   # the pair, used together
+    (210, 592, 210, 572, False),  # terminal skills -> Home Lab
+    (582, 592, 582, 572, False),
+    (396, 508, 396, 488, False),  # Home Lab -> Automation
+    (164, 424, 164, 404, False),  # Automation -> Slurm and Kubernetes
+    (512, 424, 512, 404, False),
+    (164, 340, 164, 320, False),  # Slurm -> Observability
+    (302, 341, 270, 322, False),  # Kubernetes -> Observability (it watches both)
+    (396, 340, 396, 320, False),  # Kubernetes -> CI/CD and GitOps, Queues and workflows
+    (628, 340, 628, 320, False),
+    (164, 244, 164, 224, False),  # Observability, CI/CD and GitOps, Queues and workflows -> AI assistance
+    (396, 244, 396, 224, False),
+    (628, 244, 628, 224, False),
+    (396, 160, 396, 140, False),  # AI assistance -> Capstone
+    (362, 626, 430, 626, True),   # the pair, used together
 ]
-PAIR_Y = 532  # baseline of the "used together" label
-FOOTER_Y = 596  # baseline of the footer line
+PAIR_Y = 616  # baseline of the "used together" label
+FOOTER_Y = 682  # baseline of the footer line
 
 TITLE = "How the series fit together"
 SUBTITLE = "Start at the bottom and work up. Each box is its own series."
 PAIR_LABEL = "used together"
 FOOTER = "An arrow means: this series builds on the one below it."
-ALT = ("Diagram of six layers. At the bottom, Agentic Terminal Velocity and the "
+ALT = ("Diagram of seven layers. At the bottom, Agentic Terminal Velocity and the "
        "Linux Command Line Field Guide are paired. Above them is Home Lab, which starts "
        "on the machine you have (WSL2 preferred) and extends to a garage lab of "
        "refurbished PCs. Above that is Automation (Ansible, OpenTofu and Helm). On top "
        "of Automation are Slurm and Kubernetes (built by hand with kubeadm, then with "
-       "Kubespray). Above them are three series: Observability "
-       "(OpenTelemetry, Prometheus, Grafana, Elasticsearch and ServiceNow, watching both Slurm and "
+       "Kubespray). Above them are three series: Observability (OpenTelemetry, "
+       "Prometheus, Grafana, Elasticsearch and ServiceNow, watching both Slurm and "
        "Kubernetes), CI/CD and GitOps (GitHub Actions, Harbor and Argo CD) and Queues and "
        "workflows (RabbitMQ, Kafka, Redis, Argo Workflows, Airflow and Temporal), the "
-       "last two built on Kubernetes. The top layer is a capstone, an automation platform.")
+       "last two built on Kubernetes. Above those is AI assistance: agent skills, MCP "
+       "servers and local LLMs. The top layer is a capstone, an automation platform.")
 
 # Helvetica character widths in 1/1000 of the font size, for ASCII 32 to 126.
 HELV = [278, 278, 355, 556, 556, 889, 667, 191, 333, 333, 389, 584, 278, 333, 278, 278,

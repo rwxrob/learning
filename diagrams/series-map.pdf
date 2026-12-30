@@ -6,145 +6,156 @@ endobj
 << /Type /Pages /Kids [3 0 R] /Count 1 >>
 endobj
 3 0 obj
-<< /Type /Page /Parent 2 0 R /MediaBox [0 0 792 612] /Contents 4 0 R /Resources << /Font << /F1 5 0 R /F2 6 0 R /F3 7 0 R >> >> >>
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 792 700] /Contents 4 0 R /Resources << /Font << /F1 5 0 R /F2 6 0 R /F3 7 0 R >> >> >>
 endobj
 4 0 obj
-<< /Length 7647 >>
+<< /Length 8423 >>
 stream
-0.07 0.09 0.13 rg 0 0 792 612 re f
+0.07 0.09 0.13 rg 0 0 792 700 re f
 0.62 0.68 0.76 RG 1.5 w
 0.14 0.31 0.22 rg
-70.00 474.00 m 722.00 474.00 l 727.52 474.00 732.00 478.48 732.00 484.00 c 732.00 524.00 l 732.00 529.52 727.52 534.00 722.00 534.00 c 70.00 534.00 l 64.48 534.00 60.00 529.52 60.00 524.00 c 60.00 484.00 l 60.00 478.48 64.48 474.00 70.00 474.00 c h
+70.00 562.00 m 722.00 562.00 l 727.52 562.00 732.00 566.48 732.00 572.00 c 732.00 612.00 l 732.00 617.52 727.52 622.00 722.00 622.00 c 70.00 622.00 l 64.48 622.00 60.00 617.52 60.00 612.00 c 60.00 572.00 l 60.00 566.48 64.48 562.00 70.00 562.00 c h
+B
+0.27 0.2 0.4 rg
+70.00 478.00 m 722.00 478.00 l 727.52 478.00 732.00 482.48 732.00 488.00 c 732.00 528.00 l 732.00 533.52 727.52 538.00 722.00 538.00 c 70.00 538.00 l 64.48 538.00 60.00 533.52 60.00 528.00 c 60.00 488.00 l 60.00 482.48 64.48 478.00 70.00 478.00 c h
 B
 0.38 0.26 0.1 rg
-70.00 378.00 m 258.00 378.00 l 263.52 378.00 268.00 382.48 268.00 388.00 c 268.00 440.00 l 268.00 445.52 263.52 450.00 258.00 450.00 c 70.00 450.00 l 64.48 450.00 60.00 445.52 60.00 440.00 c 60.00 388.00 l 60.00 382.48 64.48 378.00 70.00 378.00 c h
+70.00 382.00 m 258.00 382.00 l 263.52 382.00 268.00 386.48 268.00 392.00 c 268.00 444.00 l 268.00 449.52 263.52 454.00 258.00 454.00 c 70.00 454.00 l 64.48 454.00 60.00 449.52 60.00 444.00 c 60.00 392.00 l 60.00 386.48 64.48 382.00 70.00 382.00 c h
 B
 0.38 0.26 0.1 rg
-302.00 378.00 m 490.00 378.00 l 495.52 378.00 500.00 382.48 500.00 388.00 c 500.00 440.00 l 500.00 445.52 495.52 450.00 490.00 450.00 c 302.00 450.00 l 296.48 450.00 292.00 445.52 292.00 440.00 c 292.00 388.00 l 292.00 382.48 296.48 378.00 302.00 378.00 c h
+302.00 382.00 m 490.00 382.00 l 495.52 382.00 500.00 386.48 500.00 392.00 c 500.00 444.00 l 500.00 449.52 495.52 454.00 490.00 454.00 c 302.00 454.00 l 296.48 454.00 292.00 449.52 292.00 444.00 c 292.00 392.00 l 292.00 386.48 296.48 382.00 302.00 382.00 c h
 B
 0.38 0.26 0.1 rg
-534.00 378.00 m 722.00 378.00 l 727.52 378.00 732.00 382.48 732.00 388.00 c 732.00 440.00 l 732.00 445.52 727.52 450.00 722.00 450.00 c 534.00 450.00 l 528.48 450.00 524.00 445.52 524.00 440.00 c 524.00 388.00 l 524.00 382.48 528.48 378.00 534.00 378.00 c h
+534.00 382.00 m 722.00 382.00 l 727.52 382.00 732.00 386.48 732.00 392.00 c 732.00 444.00 l 732.00 449.52 727.52 454.00 722.00 454.00 c 534.00 454.00 l 528.48 454.00 524.00 449.52 524.00 444.00 c 524.00 392.00 l 524.00 386.48 528.48 382.00 534.00 382.00 c h
 B
 0.38 0.26 0.1 rg
-70.00 294.00 m 258.00 294.00 l 263.52 294.00 268.00 298.48 268.00 304.00 c 268.00 344.00 l 268.00 349.52 263.52 354.00 258.00 354.00 c 70.00 354.00 l 64.48 354.00 60.00 349.52 60.00 344.00 c 60.00 304.00 l 60.00 298.48 64.48 294.00 70.00 294.00 c h
+70.00 298.00 m 258.00 298.00 l 263.52 298.00 268.00 302.48 268.00 308.00 c 268.00 348.00 l 268.00 353.52 263.52 358.00 258.00 358.00 c 70.00 358.00 l 64.48 358.00 60.00 353.52 60.00 348.00 c 60.00 308.00 l 60.00 302.48 64.48 298.00 70.00 298.00 c h
 B
 0.38 0.26 0.1 rg
-302.00 294.00 m 722.00 294.00 l 727.52 294.00 732.00 298.48 732.00 304.00 c 732.00 344.00 l 732.00 349.52 727.52 354.00 722.00 354.00 c 302.00 354.00 l 296.48 354.00 292.00 349.52 292.00 344.00 c 292.00 304.00 l 292.00 298.48 296.48 294.00 302.00 294.00 c h
+302.00 298.00 m 722.00 298.00 l 727.52 298.00 732.00 302.48 732.00 308.00 c 732.00 348.00 l 732.00 353.52 727.52 358.00 722.00 358.00 c 302.00 358.00 l 296.48 358.00 292.00 353.52 292.00 348.00 c 292.00 308.00 l 292.00 302.48 296.48 298.00 302.00 298.00 c h
 B
 0.14 0.31 0.22 rg
-70.00 210.00 m 722.00 210.00 l 727.52 210.00 732.00 214.48 732.00 220.00 c 732.00 260.00 l 732.00 265.52 727.52 270.00 722.00 270.00 c 70.00 270.00 l 64.48 270.00 60.00 265.52 60.00 260.00 c 60.00 220.00 l 60.00 214.48 64.48 210.00 70.00 210.00 c h
+70.00 214.00 m 722.00 214.00 l 727.52 214.00 732.00 218.48 732.00 224.00 c 732.00 264.00 l 732.00 269.52 727.52 274.00 722.00 274.00 c 70.00 274.00 l 64.48 274.00 60.00 269.52 60.00 264.00 c 60.00 224.00 l 60.00 218.48 64.48 214.00 70.00 214.00 c h
 B
 0.14 0.31 0.22 rg
-70.00 126.00 m 722.00 126.00 l 727.52 126.00 732.00 130.48 732.00 136.00 c 732.00 176.00 l 732.00 181.52 727.52 186.00 722.00 186.00 c 70.00 186.00 l 64.48 186.00 60.00 181.52 60.00 176.00 c 60.00 136.00 l 60.00 130.48 64.48 126.00 70.00 126.00 c h
+70.00 130.00 m 722.00 130.00 l 727.52 130.00 732.00 134.48 732.00 140.00 c 732.00 180.00 l 732.00 185.52 727.52 190.00 722.00 190.00 c 70.00 190.00 l 64.48 190.00 60.00 185.52 60.00 180.00 c 60.00 140.00 l 60.00 134.48 64.48 130.00 70.00 130.00 c h
 B
 0.14 0.25 0.38 rg
-70.00 38.00 m 350.00 38.00 l 355.52 38.00 360.00 42.48 360.00 48.00 c 360.00 92.00 l 360.00 97.52 355.52 102.00 350.00 102.00 c 70.00 102.00 l 64.48 102.00 60.00 97.52 60.00 92.00 c 60.00 48.00 l 60.00 42.48 64.48 38.00 70.00 38.00 c h
+70.00 42.00 m 350.00 42.00 l 355.52 42.00 360.00 46.48 360.00 52.00 c 360.00 96.00 l 360.00 101.52 355.52 106.00 350.00 106.00 c 70.00 106.00 l 64.48 106.00 60.00 101.52 60.00 96.00 c 60.00 52.00 l 60.00 46.48 64.48 42.00 70.00 42.00 c h
 B
 0.14 0.25 0.38 rg
-442.00 38.00 m 722.00 38.00 l 727.52 38.00 732.00 42.48 732.00 48.00 c 732.00 92.00 l 732.00 97.52 727.52 102.00 722.00 102.00 c 442.00 102.00 l 436.48 102.00 432.00 97.52 432.00 92.00 c 432.00 48.00 l 432.00 42.48 436.48 38.00 442.00 38.00 c h
+442.00 42.00 m 722.00 42.00 l 727.52 42.00 732.00 46.48 732.00 52.00 c 732.00 96.00 l 732.00 101.52 727.52 106.00 722.00 106.00 c 442.00 106.00 l 436.48 106.00 432.00 101.52 432.00 96.00 c 432.00 52.00 l 432.00 46.48 436.48 42.00 442.00 42.00 c h
 B
 0.82 0.86 0.92 RG 0.82 0.86 0.92 rg 2 w
-210.00 104.00 m 210.00 115.00 l S
-210.00 124.00 m 215.50 115.00 l 204.50 115.00 l h f
-582.00 104.00 m 582.00 115.00 l S
-582.00 124.00 m 587.50 115.00 l 576.50 115.00 l h f
-396.00 188.00 m 396.00 199.00 l S
-396.00 208.00 m 401.50 199.00 l 390.50 199.00 l h f
-164.00 272.00 m 164.00 283.00 l S
-164.00 292.00 m 169.50 283.00 l 158.50 283.00 l h f
-512.00 272.00 m 512.00 283.00 l S
-512.00 292.00 m 517.50 283.00 l 506.50 283.00 l h f
-164.00 356.00 m 164.00 367.00 l S
-164.00 376.00 m 169.50 367.00 l 158.50 367.00 l h f
-302.00 355.00 m 277.74 369.41 l S
-270.00 374.00 m 280.55 374.13 l 274.93 364.68 l h f
-396.00 356.00 m 396.00 367.00 l S
-396.00 376.00 m 401.50 367.00 l 390.50 367.00 l h f
-628.00 356.00 m 628.00 367.00 l S
-628.00 376.00 m 633.50 367.00 l 622.50 367.00 l h f
-164.00 452.00 m 164.00 463.00 l S
-164.00 472.00 m 169.50 463.00 l 158.50 463.00 l h f
-396.00 452.00 m 396.00 463.00 l S
-396.00 472.00 m 401.50 463.00 l 390.50 463.00 l h f
-628.00 452.00 m 628.00 463.00 l S
-628.00 472.00 m 633.50 463.00 l 622.50 463.00 l h f
-371.00 70.00 m 421.00 70.00 l S
-430.00 70.00 m 421.00 64.50 l 421.00 75.50 l h f
-362.00 70.00 m 371.00 75.50 l 371.00 64.50 l h f
+210.00 108.00 m 210.00 119.00 l S
+210.00 128.00 m 215.50 119.00 l 204.50 119.00 l h f
+582.00 108.00 m 582.00 119.00 l S
+582.00 128.00 m 587.50 119.00 l 576.50 119.00 l h f
+396.00 192.00 m 396.00 203.00 l S
+396.00 212.00 m 401.50 203.00 l 390.50 203.00 l h f
+164.00 276.00 m 164.00 287.00 l S
+164.00 296.00 m 169.50 287.00 l 158.50 287.00 l h f
+512.00 276.00 m 512.00 287.00 l S
+512.00 296.00 m 517.50 287.00 l 506.50 287.00 l h f
+164.00 360.00 m 164.00 371.00 l S
+164.00 380.00 m 169.50 371.00 l 158.50 371.00 l h f
+302.00 359.00 m 277.74 373.41 l S
+270.00 378.00 m 280.55 378.13 l 274.93 368.68 l h f
+396.00 360.00 m 396.00 371.00 l S
+396.00 380.00 m 401.50 371.00 l 390.50 371.00 l h f
+628.00 360.00 m 628.00 371.00 l S
+628.00 380.00 m 633.50 371.00 l 622.50 371.00 l h f
+164.00 456.00 m 164.00 467.00 l S
+164.00 476.00 m 169.50 467.00 l 158.50 467.00 l h f
+396.00 456.00 m 396.00 467.00 l S
+396.00 476.00 m 401.50 467.00 l 390.50 467.00 l h f
+628.00 456.00 m 628.00 467.00 l S
+628.00 476.00 m 633.50 467.00 l 622.50 467.00 l h f
+396.00 540.00 m 396.00 551.00 l S
+396.00 560.00 m 401.50 551.00 l 390.50 551.00 l h f
+371.00 74.00 m 421.00 74.00 l S
+430.00 74.00 m 421.00 68.50 l 421.00 79.50 l h f
+362.00 74.00 m 371.00 79.50 l 371.00 68.50 l h f
 0.94 0.95 0.97 rg
-BT /F2 15 Tf 1 0 0 1 273.91 513.00 Tm (Capstone: an automation platform) Tj ET
+BT /F2 15 Tf 1 0 0 1 273.91 601.00 Tm (Capstone: an automation platform) Tj ET
 0.94 0.95 0.97 rg
-BT /F1 11 Tf 1 0 0 1 190.28 496.00 Tm (An API service that submits work to Slurm and Kubernetes, with a queue, workflows,) Tj ET
+BT /F1 11 Tf 1 0 0 1 190.28 584.00 Tm (An API service that submits work to Slurm and Kubernetes, with a queue, workflows,) Tj ET
 0.94 0.95 0.97 rg
-BT /F1 11 Tf 1 0 0 1 176.83 482.50 Tm (CI/CD, monitoring and failure recovery, modeled on a senior automation infrastructure job.) Tj ET
+BT /F1 11 Tf 1 0 0 1 176.83 570.50 Tm (CI/CD, monitoring and failure recovery, modeled on a senior automation infrastructure job.) Tj ET
 0.94 0.95 0.97 rg
-BT /F2 15 Tf 1 0 0 1 116.48 429.00 Tm (Observability) Tj ET
+BT /F2 15 Tf 1 0 0 1 218.84 517.00 Tm (AI assistance: skills, MCP servers and local LLMs) Tj ET
 0.94 0.95 0.97 rg
-BT /F1 11 Tf 1 0 0 1 82.69 412.00 Tm (OpenTelemetry, Prometheus and) Tj ET
+BT /F1 11 Tf 1 0 0 1 168.59 500.00 Tm (Agent skills and MCP servers for Kubernetes, Slurm, Prometheus and Git, with ask-first rules.) Tj ET
 0.94 0.95 0.97 rg
-BT /F1 11 Tf 1 0 0 1 89.12 398.50 Tm (Grafana metrics; Elasticsearch) Tj ET
+BT /F1 11 Tf 1 0 0 1 193.03 486.50 Tm (Host local LLMs \(Ollama, llama.cpp, vLLM\) on your own GPU for the agents to use.) Tj ET
 0.94 0.95 0.97 rg
-BT /F1 11 Tf 1 0 0 1 102.87 385.00 Tm (logs; ServiceNow tickets.) Tj ET
+BT /F2 15 Tf 1 0 0 1 116.48 433.00 Tm (Observability) Tj ET
 0.94 0.95 0.97 rg
-BT /F2 15 Tf 1 0 0 1 333.07 429.00 Tm (CI/CD and GitOps) Tj ET
+BT /F1 11 Tf 1 0 0 1 82.69 416.00 Tm (OpenTelemetry, Prometheus and) Tj ET
 0.94 0.95 0.97 rg
-BT /F1 11 Tf 1 0 0 1 318.05 412.00 Tm (GitHub Actions builds and tests,) Tj ET
+BT /F1 11 Tf 1 0 0 1 89.12 402.50 Tm (Grafana metrics; Elasticsearch) Tj ET
 0.94 0.95 0.97 rg
-BT /F1 11 Tf 1 0 0 1 322.34 398.50 Tm (Harbor registry stores images,) Tj ET
+BT /F1 11 Tf 1 0 0 1 102.87 389.00 Tm (logs; ServiceNow tickets.) Tj ET
 0.94 0.95 0.97 rg
-BT /F1 11 Tf 1 0 0 1 331.81 385.00 Tm (Argo CD deploys from Git.) Tj ET
+BT /F2 15 Tf 1 0 0 1 333.07 433.00 Tm (CI/CD and GitOps) Tj ET
 0.94 0.95 0.97 rg
-BT /F2 15 Tf 1 0 0 1 546.31 429.00 Tm (Queues and workflows) Tj ET
+BT /F1 11 Tf 1 0 0 1 318.05 416.00 Tm (GitHub Actions builds and tests,) Tj ET
 0.94 0.95 0.97 rg
-BT /F1 11 Tf 1 0 0 1 550.66 412.00 Tm (Built on Kubernetes: RabbitMQ,) Tj ET
+BT /F1 11 Tf 1 0 0 1 322.34 402.50 Tm (Harbor registry stores images,) Tj ET
 0.94 0.95 0.97 rg
-BT /F1 11 Tf 1 0 0 1 553.73 398.50 Tm (Kafka, Redis, Argo Workflows,) Tj ET
+BT /F1 11 Tf 1 0 0 1 331.81 389.00 Tm (Argo CD deploys from Git.) Tj ET
 0.94 0.95 0.97 rg
-BT /F1 11 Tf 1 0 0 1 585.22 385.00 Tm (Airflow, Temporal) Tj ET
+BT /F2 15 Tf 1 0 0 1 546.31 433.00 Tm (Queues and workflows) Tj ET
 0.94 0.95 0.97 rg
-BT /F2 15 Tf 1 0 0 1 142.75 333.00 Tm (Slurm) Tj ET
+BT /F1 11 Tf 1 0 0 1 550.66 416.00 Tm (Built on Kubernetes: RabbitMQ,) Tj ET
 0.94 0.95 0.97 rg
-BT /F1 11 Tf 1 0 0 1 109.90 316.00 Tm (Queues, limits, GPUs,) Tj ET
+BT /F1 11 Tf 1 0 0 1 553.73 402.50 Tm (Kafka, Redis, Argo Workflows,) Tj ET
 0.94 0.95 0.97 rg
-BT /F1 11 Tf 1 0 0 1 116.01 302.50 Tm (and why a job waits) Tj ET
+BT /F1 11 Tf 1 0 0 1 585.22 389.00 Tm (Airflow, Temporal) Tj ET
 0.94 0.95 0.97 rg
-BT /F2 15 Tf 1 0 0 1 470.74 333.00 Tm (Kubernetes) Tj ET
+BT /F2 15 Tf 1 0 0 1 142.75 337.00 Tm (Slurm) Tj ET
 0.94 0.95 0.97 rg
-BT /F1 11 Tf 1 0 0 1 385.44 316.00 Tm (Containers and clusters: deploy, scale, and recover.) Tj ET
+BT /F1 11 Tf 1 0 0 1 109.90 320.00 Tm (Queues, limits, GPUs,) Tj ET
 0.94 0.95 0.97 rg
-BT /F1 11 Tf 1 0 0 1 368.32 302.50 Tm (Build clusters by hand with kubeadm, then with Kubespray.) Tj ET
+BT /F1 11 Tf 1 0 0 1 116.01 306.50 Tm (and why a job waits) Tj ET
 0.94 0.95 0.97 rg
-BT /F2 15 Tf 1 0 0 1 354.34 249.00 Tm (Automation) Tj ET
+BT /F2 15 Tf 1 0 0 1 470.74 337.00 Tm (Kubernetes) Tj ET
 0.94 0.95 0.97 rg
-BT /F1 11 Tf 1 0 0 1 207.09 232.00 Tm (Ansible, OpenTofu \(Terraform\) and Helm: build and rebuild the lab from code.) Tj ET
+BT /F1 11 Tf 1 0 0 1 385.44 320.00 Tm (Containers and clusters: deploy, scale, and recover.) Tj ET
 0.94 0.95 0.97 rg
-BT /F1 11 Tf 1 0 0 1 288.08 218.50 Tm (Do each step by hand first, then automate it.) Tj ET
+BT /F1 11 Tf 1 0 0 1 368.32 306.50 Tm (Build clusters by hand with kubeadm, then with Kubespray.) Tj ET
 0.94 0.95 0.97 rg
-BT /F2 15 Tf 1 0 0 1 359.75 165.00 Tm (Home Lab) Tj ET
+BT /F2 15 Tf 1 0 0 1 354.34 253.00 Tm (Automation) Tj ET
 0.94 0.95 0.97 rg
-BT /F1 11 Tf 1 0 0 1 175.30 148.00 Tm (Home Lab init: start on the machine you have, WSL2 preferred for GPU access \(or a Mac\).) Tj ET
+BT /F1 11 Tf 1 0 0 1 207.09 236.00 Tm (Ansible, OpenTofu \(Terraform\) and Helm: build and rebuild the lab from code.) Tj ET
 0.94 0.95 0.97 rg
-BT /F1 11 Tf 1 0 0 1 220.84 134.50 Tm (Then a garage lab of refurbished PCs for real hardware and networking.) Tj ET
+BT /F1 11 Tf 1 0 0 1 288.08 222.50 Tm (Do each step by hand first, then automate it.) Tj ET
 0.94 0.95 0.97 rg
-BT /F2 15 Tf 1 0 0 1 118.31 81.00 Tm (Agentic Terminal Velocity) Tj ET
+BT /F2 15 Tf 1 0 0 1 359.75 169.00 Tm (Home Lab) Tj ET
 0.94 0.95 0.97 rg
-BT /F1 11 Tf 1 0 0 1 139.99 64.00 Tm (AI agents teach the terminal;) Tj ET
+BT /F1 11 Tf 1 0 0 1 175.30 152.00 Tm (Home Lab init: start on the machine you have, WSL2 preferred for GPU access \(or a Mac\).) Tj ET
 0.94 0.95 0.97 rg
-BT /F1 11 Tf 1 0 0 1 111.86 50.50 Tm (read each pipeline before you approve it) Tj ET
+BT /F1 11 Tf 1 0 0 1 220.84 138.50 Tm (Then a garage lab of refurbished PCs for real hardware and networking.) Tj ET
 0.94 0.95 0.97 rg
-BT /F2 15 Tf 1 0 0 1 462.81 81.00 Tm (Linux Command Line Field Guide) Tj ET
+BT /F2 15 Tf 1 0 0 1 118.31 85.00 Tm (Agentic Terminal Velocity) Tj ET
 0.94 0.95 0.97 rg
-BT /F1 11 Tf 1 0 0 1 489.68 64.00 Tm (Command reference and cheat sheet,) Tj ET
+BT /F1 11 Tf 1 0 0 1 139.99 68.00 Tm (AI agents teach the terminal;) Tj ET
 0.94 0.95 0.97 rg
-BT /F1 11 Tf 1 0 0 1 536.15 50.50 Tm (built live on stream) Tj ET
+BT /F1 11 Tf 1 0 0 1 111.86 54.50 Tm (read each pipeline before you approve it) Tj ET
 0.94 0.95 0.97 rg
-BT /F2 24 Tf 1 0 0 1 245.30 570.00 Tm (How the series fit together) Tj ET
+BT /F2 15 Tf 1 0 0 1 462.81 85.00 Tm (Linux Command Line Field Guide) Tj ET
+0.94 0.95 0.97 rg
+BT /F1 11 Tf 1 0 0 1 489.68 68.00 Tm (Command reference and cheat sheet,) Tj ET
+0.94 0.95 0.97 rg
+BT /F1 11 Tf 1 0 0 1 536.15 54.50 Tm (built live on stream) Tj ET
+0.94 0.95 0.97 rg
+BT /F2 24 Tf 1 0 0 1 245.30 658.00 Tm (How the series fit together) Tj ET
 0.72 0.76 0.82 rg
-BT /F1 12 Tf 1 0 0 1 238.26 548.00 Tm (Start at the bottom and work up. Each box is its own series.) Tj ET
+BT /F1 12 Tf 1 0 0 1 238.26 636.00 Tm (Start at the bottom and work up. Each box is its own series.) Tj ET
 0.72 0.76 0.82 rg
-BT /F3 10 Tf 1 0 0 1 365.43 80.00 Tm (used together) Tj ET
+BT /F3 10 Tf 1 0 0 1 365.43 84.00 Tm (used together) Tj ET
 0.72 0.76 0.82 rg
-BT /F3 10 Tf 1 0 0 1 275.12 16.00 Tm (An arrow means: this series builds on the one below it.) Tj ET
+BT /F3 10 Tf 1 0 0 1 275.12 18.00 Tm (An arrow means: this series builds on the one below it.) Tj ET
 endstream
 endobj
 5 0 obj
@@ -166,12 +177,12 @@ xref
 0000000058 00000 n 
 0000000115 00000 n 
 0000000261 00000 n 
-0000007960 00000 n 
-0000008057 00000 n 
-0000008159 00000 n 
-0000008264 00000 n 
+0000008736 00000 n 
+0000008833 00000 n 
+0000008935 00000 n 
+0000009040 00000 n 
 trailer
 << /Size 9 /Root 1 0 R /Info 8 0 R >>
 startxref
-8322
+9098
 %%EOF

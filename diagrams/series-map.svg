@@ -1,79 +1,85 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 792 612" width="792" height="612" role="img" font-family="Liberation Sans, Helvetica, Arial, DejaVu Sans, sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 792 700" width="792" height="700" role="img" font-family="Liberation Sans, Helvetica, Arial, DejaVu Sans, sans-serif">
 <title>How the series fit together</title>
-<desc>Diagram of six layers. At the bottom, Agentic Terminal Velocity and the Linux Command Line Field Guide are paired. Above them is Home Lab, which starts on the machine you have (WSL2 preferred) and extends to a garage lab of refurbished PCs. Above that is Automation (Ansible, OpenTofu and Helm). On top of Automation are Slurm and Kubernetes (built by hand with kubeadm, then with Kubespray). Above them are three series: Observability (OpenTelemetry, Prometheus, Grafana, Elasticsearch and ServiceNow, watching both Slurm and Kubernetes), CI/CD and GitOps (GitHub Actions, Harbor and Argo CD) and Queues and workflows (RabbitMQ, Kafka, Redis, Argo Workflows, Airflow and Temporal), the last two built on Kubernetes. The top layer is a capstone, an automation platform.</desc>
-<rect width="792" height="612" fill="rgb(18,23,33)"/>
+<desc>Diagram of seven layers. At the bottom, Agentic Terminal Velocity and the Linux Command Line Field Guide are paired. Above them is Home Lab, which starts on the machine you have (WSL2 preferred) and extends to a garage lab of refurbished PCs. Above that is Automation (Ansible, OpenTofu and Helm). On top of Automation are Slurm and Kubernetes (built by hand with kubeadm, then with Kubespray). Above them are three series: Observability (OpenTelemetry, Prometheus, Grafana, Elasticsearch and ServiceNow, watching both Slurm and Kubernetes), CI/CD and GitOps (GitHub Actions, Harbor and Argo CD) and Queues and workflows (RabbitMQ, Kafka, Redis, Argo Workflows, Airflow and Temporal), the last two built on Kubernetes. Above those is AI assistance: agent skills, MCP servers and local LLMs. The top layer is a capstone, an automation platform.</desc>
+<rect width="792" height="700" fill="rgb(18,23,33)"/>
 <rect x="60" y="78" width="672" height="60" rx="10" ry="10" fill="rgb(36,79,56)" stroke="rgb(158,173,194)" stroke-width="1.5"/>
-<rect x="60" y="162" width="208" height="72" rx="10" ry="10" fill="rgb(97,66,26)" stroke="rgb(158,173,194)" stroke-width="1.5"/>
-<rect x="292" y="162" width="208" height="72" rx="10" ry="10" fill="rgb(97,66,26)" stroke="rgb(158,173,194)" stroke-width="1.5"/>
-<rect x="524" y="162" width="208" height="72" rx="10" ry="10" fill="rgb(97,66,26)" stroke="rgb(158,173,194)" stroke-width="1.5"/>
-<rect x="60" y="258" width="208" height="60" rx="10" ry="10" fill="rgb(97,66,26)" stroke="rgb(158,173,194)" stroke-width="1.5"/>
-<rect x="292" y="258" width="440" height="60" rx="10" ry="10" fill="rgb(97,66,26)" stroke="rgb(158,173,194)" stroke-width="1.5"/>
-<rect x="60" y="342" width="672" height="60" rx="10" ry="10" fill="rgb(36,79,56)" stroke="rgb(158,173,194)" stroke-width="1.5"/>
+<rect x="60" y="162" width="672" height="60" rx="10" ry="10" fill="rgb(69,51,102)" stroke="rgb(158,173,194)" stroke-width="1.5"/>
+<rect x="60" y="246" width="208" height="72" rx="10" ry="10" fill="rgb(97,66,26)" stroke="rgb(158,173,194)" stroke-width="1.5"/>
+<rect x="292" y="246" width="208" height="72" rx="10" ry="10" fill="rgb(97,66,26)" stroke="rgb(158,173,194)" stroke-width="1.5"/>
+<rect x="524" y="246" width="208" height="72" rx="10" ry="10" fill="rgb(97,66,26)" stroke="rgb(158,173,194)" stroke-width="1.5"/>
+<rect x="60" y="342" width="208" height="60" rx="10" ry="10" fill="rgb(97,66,26)" stroke="rgb(158,173,194)" stroke-width="1.5"/>
+<rect x="292" y="342" width="440" height="60" rx="10" ry="10" fill="rgb(97,66,26)" stroke="rgb(158,173,194)" stroke-width="1.5"/>
 <rect x="60" y="426" width="672" height="60" rx="10" ry="10" fill="rgb(36,79,56)" stroke="rgb(158,173,194)" stroke-width="1.5"/>
-<rect x="60" y="510" width="300" height="64" rx="10" ry="10" fill="rgb(36,64,97)" stroke="rgb(158,173,194)" stroke-width="1.5"/>
-<rect x="432" y="510" width="300" height="64" rx="10" ry="10" fill="rgb(36,64,97)" stroke="rgb(158,173,194)" stroke-width="1.5"/>
-<line x1="210.00" y1="508.00" x2="210.00" y2="497.00" stroke="rgb(209,219,235)" stroke-width="2"/>
-<polygon points="210.00,488.00 215.50,497.00 204.50,497.00" fill="rgb(209,219,235)"/>
-<line x1="582.00" y1="508.00" x2="582.00" y2="497.00" stroke="rgb(209,219,235)" stroke-width="2"/>
-<polygon points="582.00,488.00 587.50,497.00 576.50,497.00" fill="rgb(209,219,235)"/>
-<line x1="396.00" y1="424.00" x2="396.00" y2="413.00" stroke="rgb(209,219,235)" stroke-width="2"/>
-<polygon points="396.00,404.00 401.50,413.00 390.50,413.00" fill="rgb(209,219,235)"/>
+<rect x="60" y="510" width="672" height="60" rx="10" ry="10" fill="rgb(36,79,56)" stroke="rgb(158,173,194)" stroke-width="1.5"/>
+<rect x="60" y="594" width="300" height="64" rx="10" ry="10" fill="rgb(36,64,97)" stroke="rgb(158,173,194)" stroke-width="1.5"/>
+<rect x="432" y="594" width="300" height="64" rx="10" ry="10" fill="rgb(36,64,97)" stroke="rgb(158,173,194)" stroke-width="1.5"/>
+<line x1="210.00" y1="592.00" x2="210.00" y2="581.00" stroke="rgb(209,219,235)" stroke-width="2"/>
+<polygon points="210.00,572.00 215.50,581.00 204.50,581.00" fill="rgb(209,219,235)"/>
+<line x1="582.00" y1="592.00" x2="582.00" y2="581.00" stroke="rgb(209,219,235)" stroke-width="2"/>
+<polygon points="582.00,572.00 587.50,581.00 576.50,581.00" fill="rgb(209,219,235)"/>
+<line x1="396.00" y1="508.00" x2="396.00" y2="497.00" stroke="rgb(209,219,235)" stroke-width="2"/>
+<polygon points="396.00,488.00 401.50,497.00 390.50,497.00" fill="rgb(209,219,235)"/>
+<line x1="164.00" y1="424.00" x2="164.00" y2="413.00" stroke="rgb(209,219,235)" stroke-width="2"/>
+<polygon points="164.00,404.00 169.50,413.00 158.50,413.00" fill="rgb(209,219,235)"/>
+<line x1="512.00" y1="424.00" x2="512.00" y2="413.00" stroke="rgb(209,219,235)" stroke-width="2"/>
+<polygon points="512.00,404.00 517.50,413.00 506.50,413.00" fill="rgb(209,219,235)"/>
 <line x1="164.00" y1="340.00" x2="164.00" y2="329.00" stroke="rgb(209,219,235)" stroke-width="2"/>
 <polygon points="164.00,320.00 169.50,329.00 158.50,329.00" fill="rgb(209,219,235)"/>
-<line x1="512.00" y1="340.00" x2="512.00" y2="329.00" stroke="rgb(209,219,235)" stroke-width="2"/>
-<polygon points="512.00,320.00 517.50,329.00 506.50,329.00" fill="rgb(209,219,235)"/>
-<line x1="164.00" y1="256.00" x2="164.00" y2="245.00" stroke="rgb(209,219,235)" stroke-width="2"/>
-<polygon points="164.00,236.00 169.50,245.00 158.50,245.00" fill="rgb(209,219,235)"/>
-<line x1="302.00" y1="257.00" x2="277.74" y2="242.59" stroke="rgb(209,219,235)" stroke-width="2"/>
-<polygon points="270.00,238.00 280.55,237.87 274.93,247.32" fill="rgb(209,219,235)"/>
-<line x1="396.00" y1="256.00" x2="396.00" y2="245.00" stroke="rgb(209,219,235)" stroke-width="2"/>
-<polygon points="396.00,236.00 401.50,245.00 390.50,245.00" fill="rgb(209,219,235)"/>
-<line x1="628.00" y1="256.00" x2="628.00" y2="245.00" stroke="rgb(209,219,235)" stroke-width="2"/>
-<polygon points="628.00,236.00 633.50,245.00 622.50,245.00" fill="rgb(209,219,235)"/>
-<line x1="164.00" y1="160.00" x2="164.00" y2="149.00" stroke="rgb(209,219,235)" stroke-width="2"/>
-<polygon points="164.00,140.00 169.50,149.00 158.50,149.00" fill="rgb(209,219,235)"/>
+<line x1="302.00" y1="341.00" x2="277.74" y2="326.59" stroke="rgb(209,219,235)" stroke-width="2"/>
+<polygon points="270.00,322.00 280.55,321.87 274.93,331.32" fill="rgb(209,219,235)"/>
+<line x1="396.00" y1="340.00" x2="396.00" y2="329.00" stroke="rgb(209,219,235)" stroke-width="2"/>
+<polygon points="396.00,320.00 401.50,329.00 390.50,329.00" fill="rgb(209,219,235)"/>
+<line x1="628.00" y1="340.00" x2="628.00" y2="329.00" stroke="rgb(209,219,235)" stroke-width="2"/>
+<polygon points="628.00,320.00 633.50,329.00 622.50,329.00" fill="rgb(209,219,235)"/>
+<line x1="164.00" y1="244.00" x2="164.00" y2="233.00" stroke="rgb(209,219,235)" stroke-width="2"/>
+<polygon points="164.00,224.00 169.50,233.00 158.50,233.00" fill="rgb(209,219,235)"/>
+<line x1="396.00" y1="244.00" x2="396.00" y2="233.00" stroke="rgb(209,219,235)" stroke-width="2"/>
+<polygon points="396.00,224.00 401.50,233.00 390.50,233.00" fill="rgb(209,219,235)"/>
+<line x1="628.00" y1="244.00" x2="628.00" y2="233.00" stroke="rgb(209,219,235)" stroke-width="2"/>
+<polygon points="628.00,224.00 633.50,233.00 622.50,233.00" fill="rgb(209,219,235)"/>
 <line x1="396.00" y1="160.00" x2="396.00" y2="149.00" stroke="rgb(209,219,235)" stroke-width="2"/>
 <polygon points="396.00,140.00 401.50,149.00 390.50,149.00" fill="rgb(209,219,235)"/>
-<line x1="628.00" y1="160.00" x2="628.00" y2="149.00" stroke="rgb(209,219,235)" stroke-width="2"/>
-<polygon points="628.00,140.00 633.50,149.00 622.50,149.00" fill="rgb(209,219,235)"/>
-<line x1="371.00" y1="542.00" x2="421.00" y2="542.00" stroke="rgb(209,219,235)" stroke-width="2"/>
-<polygon points="430.00,542.00 421.00,547.50 421.00,536.50" fill="rgb(209,219,235)"/>
-<polygon points="362.00,542.00 371.00,536.50 371.00,547.50" fill="rgb(209,219,235)"/>
+<line x1="371.00" y1="626.00" x2="421.00" y2="626.00" stroke="rgb(209,219,235)" stroke-width="2"/>
+<polygon points="430.00,626.00 421.00,631.50 421.00,620.50" fill="rgb(209,219,235)"/>
+<polygon points="362.00,626.00 371.00,620.50 371.00,631.50" fill="rgb(209,219,235)"/>
 <text x="396.00" y="99" font-size="15" text-anchor="middle" textLength="244.19" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)" font-weight="bold">Capstone: an automation platform</text>
 <text x="396.00" y="116.0" font-size="11" text-anchor="middle" textLength="411.44" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)">An API service that submits work to Slurm and Kubernetes, with a queue, workflows,</text>
 <text x="396.00" y="129.5" font-size="11" text-anchor="middle" textLength="438.34" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)">CI/CD, monitoring and failure recovery, modeled on a senior automation infrastructure job.</text>
-<text x="164.00" y="183" font-size="15" text-anchor="middle" textLength="95.04" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)" font-weight="bold">Observability</text>
-<text x="164.00" y="200.0" font-size="11" text-anchor="middle" textLength="162.62" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)">OpenTelemetry, Prometheus and</text>
-<text x="164.00" y="213.5" font-size="11" text-anchor="middle" textLength="149.76" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)">Grafana metrics; Elasticsearch</text>
-<text x="164.00" y="227.0" font-size="11" text-anchor="middle" textLength="122.25" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)">logs; ServiceNow tickets.</text>
-<text x="396.00" y="183" font-size="15" text-anchor="middle" textLength="125.85" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)" font-weight="bold">CI/CD and GitOps</text>
-<text x="396.00" y="200.0" font-size="11" text-anchor="middle" textLength="155.90" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)">GitHub Actions builds and tests,</text>
-<text x="396.00" y="213.5" font-size="11" text-anchor="middle" textLength="147.31" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)">Harbor registry stores images,</text>
-<text x="396.00" y="227.0" font-size="11" text-anchor="middle" textLength="128.37" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)">Argo CD deploys from Git.</text>
-<text x="628.00" y="183" font-size="15" text-anchor="middle" textLength="163.38" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)" font-weight="bold">Queues and workflows</text>
-<text x="628.00" y="200.0" font-size="11" text-anchor="middle" textLength="154.68" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)">Built on Kubernetes: RabbitMQ,</text>
-<text x="628.00" y="213.5" font-size="11" text-anchor="middle" textLength="148.54" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)">Kafka, Redis, Argo Workflows,</text>
-<text x="628.00" y="227.0" font-size="11" text-anchor="middle" textLength="85.57" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)">Airflow, Temporal</text>
-<text x="164.00" y="279" font-size="15" text-anchor="middle" textLength="42.51" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)" font-weight="bold">Slurm</text>
-<text x="164.00" y="296.0" font-size="11" text-anchor="middle" textLength="108.20" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)">Queues, limits, GPUs,</text>
-<text x="164.00" y="309.5" font-size="11" text-anchor="middle" textLength="95.99" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)">and why a job waits</text>
-<text x="512.00" y="279" font-size="15" text-anchor="middle" textLength="82.52" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)" font-weight="bold">Kubernetes</text>
-<text x="512.00" y="296.0" font-size="11" text-anchor="middle" textLength="253.11" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)">Containers and clusters: deploy, scale, and recover.</text>
-<text x="512.00" y="309.5" font-size="11" text-anchor="middle" textLength="287.35" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)">Build clusters by hand with kubeadm, then with Kubespray.</text>
-<text x="396.00" y="363" font-size="15" text-anchor="middle" textLength="83.33" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)" font-weight="bold">Automation</text>
-<text x="396.00" y="380.0" font-size="11" text-anchor="middle" textLength="377.82" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)">Ansible, OpenTofu (Terraform) and Helm: build and rebuild the lab from code.</text>
-<text x="396.00" y="393.5" font-size="11" text-anchor="middle" textLength="215.84" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)">Do each step by hand first, then automate it.</text>
-<text x="396.00" y="447" font-size="15" text-anchor="middle" textLength="72.51" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)" font-weight="bold">Home Lab</text>
-<text x="396.00" y="464.0" font-size="11" text-anchor="middle" textLength="441.40" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)">Home Lab init: start on the machine you have, WSL2 preferred for GPU access (or a Mac).</text>
-<text x="396.00" y="477.5" font-size="11" text-anchor="middle" textLength="350.33" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)">Then a garage lab of refurbished PCs for real hardware and networking.</text>
-<text x="210.00" y="531" font-size="15" text-anchor="middle" textLength="183.39" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)" font-weight="bold">Agentic Terminal Velocity</text>
-<text x="210.00" y="548.0" font-size="11" text-anchor="middle" textLength="140.02" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)">AI agents teach the terminal;</text>
-<text x="210.00" y="561.5" font-size="11" text-anchor="middle" textLength="196.27" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)">read each pipeline before you approve it</text>
-<text x="582.00" y="531" font-size="15" text-anchor="middle" textLength="238.38" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)" font-weight="bold">Linux Command Line Field Guide</text>
-<text x="582.00" y="548.0" font-size="11" text-anchor="middle" textLength="184.65" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)">Command reference and cheat sheet,</text>
-<text x="582.00" y="561.5" font-size="11" text-anchor="middle" textLength="91.70" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)">built live on stream</text>
+<text x="396.00" y="183" font-size="15" text-anchor="middle" textLength="354.31" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)" font-weight="bold">AI assistance: skills, MCP servers and local LLMs</text>
+<text x="396.00" y="200.0" font-size="11" text-anchor="middle" textLength="454.82" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)">Agent skills and MCP servers for Kubernetes, Slurm, Prometheus and Git, with ask-first rules.</text>
+<text x="396.00" y="213.5" font-size="11" text-anchor="middle" textLength="405.93" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)">Host local LLMs (Ollama, llama.cpp, vLLM) on your own GPU for the agents to use.</text>
+<text x="164.00" y="267" font-size="15" text-anchor="middle" textLength="95.04" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)" font-weight="bold">Observability</text>
+<text x="164.00" y="284.0" font-size="11" text-anchor="middle" textLength="162.62" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)">OpenTelemetry, Prometheus and</text>
+<text x="164.00" y="297.5" font-size="11" text-anchor="middle" textLength="149.76" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)">Grafana metrics; Elasticsearch</text>
+<text x="164.00" y="311.0" font-size="11" text-anchor="middle" textLength="122.25" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)">logs; ServiceNow tickets.</text>
+<text x="396.00" y="267" font-size="15" text-anchor="middle" textLength="125.85" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)" font-weight="bold">CI/CD and GitOps</text>
+<text x="396.00" y="284.0" font-size="11" text-anchor="middle" textLength="155.90" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)">GitHub Actions builds and tests,</text>
+<text x="396.00" y="297.5" font-size="11" text-anchor="middle" textLength="147.31" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)">Harbor registry stores images,</text>
+<text x="396.00" y="311.0" font-size="11" text-anchor="middle" textLength="128.37" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)">Argo CD deploys from Git.</text>
+<text x="628.00" y="267" font-size="15" text-anchor="middle" textLength="163.38" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)" font-weight="bold">Queues and workflows</text>
+<text x="628.00" y="284.0" font-size="11" text-anchor="middle" textLength="154.68" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)">Built on Kubernetes: RabbitMQ,</text>
+<text x="628.00" y="297.5" font-size="11" text-anchor="middle" textLength="148.54" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)">Kafka, Redis, Argo Workflows,</text>
+<text x="628.00" y="311.0" font-size="11" text-anchor="middle" textLength="85.57" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)">Airflow, Temporal</text>
+<text x="164.00" y="363" font-size="15" text-anchor="middle" textLength="42.51" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)" font-weight="bold">Slurm</text>
+<text x="164.00" y="380.0" font-size="11" text-anchor="middle" textLength="108.20" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)">Queues, limits, GPUs,</text>
+<text x="164.00" y="393.5" font-size="11" text-anchor="middle" textLength="95.99" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)">and why a job waits</text>
+<text x="512.00" y="363" font-size="15" text-anchor="middle" textLength="82.52" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)" font-weight="bold">Kubernetes</text>
+<text x="512.00" y="380.0" font-size="11" text-anchor="middle" textLength="253.11" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)">Containers and clusters: deploy, scale, and recover.</text>
+<text x="512.00" y="393.5" font-size="11" text-anchor="middle" textLength="287.35" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)">Build clusters by hand with kubeadm, then with Kubespray.</text>
+<text x="396.00" y="447" font-size="15" text-anchor="middle" textLength="83.33" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)" font-weight="bold">Automation</text>
+<text x="396.00" y="464.0" font-size="11" text-anchor="middle" textLength="377.82" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)">Ansible, OpenTofu (Terraform) and Helm: build and rebuild the lab from code.</text>
+<text x="396.00" y="477.5" font-size="11" text-anchor="middle" textLength="215.84" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)">Do each step by hand first, then automate it.</text>
+<text x="396.00" y="531" font-size="15" text-anchor="middle" textLength="72.51" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)" font-weight="bold">Home Lab</text>
+<text x="396.00" y="548.0" font-size="11" text-anchor="middle" textLength="441.40" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)">Home Lab init: start on the machine you have, WSL2 preferred for GPU access (or a Mac).</text>
+<text x="396.00" y="561.5" font-size="11" text-anchor="middle" textLength="350.33" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)">Then a garage lab of refurbished PCs for real hardware and networking.</text>
+<text x="210.00" y="615" font-size="15" text-anchor="middle" textLength="183.39" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)" font-weight="bold">Agentic Terminal Velocity</text>
+<text x="210.00" y="632.0" font-size="11" text-anchor="middle" textLength="140.02" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)">AI agents teach the terminal;</text>
+<text x="210.00" y="645.5" font-size="11" text-anchor="middle" textLength="196.27" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)">read each pipeline before you approve it</text>
+<text x="582.00" y="615" font-size="15" text-anchor="middle" textLength="238.38" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)" font-weight="bold">Linux Command Line Field Guide</text>
+<text x="582.00" y="632.0" font-size="11" text-anchor="middle" textLength="184.65" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)">Command reference and cheat sheet,</text>
+<text x="582.00" y="645.5" font-size="11" text-anchor="middle" textLength="91.70" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)">built live on stream</text>
 <text x="396.00" y="42" font-size="24" text-anchor="middle" textLength="301.39" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)" font-weight="bold">How the series fit together</text>
 <text x="396.00" y="64" font-size="12" text-anchor="middle" textLength="315.48" lengthAdjust="spacingAndGlyphs" fill="rgb(184,194,209)">Start at the bottom and work up. Each box is its own series.</text>
-<text x="396.00" y="532" font-size="10" text-anchor="middle" textLength="61.15" lengthAdjust="spacingAndGlyphs" fill="rgb(184,194,209)" font-style="italic">used together</text>
-<text x="396.00" y="596" font-size="10" text-anchor="middle" textLength="241.77" lengthAdjust="spacingAndGlyphs" fill="rgb(184,194,209)" font-style="italic">An arrow means: this series builds on the one below it.</text>
+<text x="396.00" y="616" font-size="10" text-anchor="middle" textLength="61.15" lengthAdjust="spacingAndGlyphs" fill="rgb(184,194,209)" font-style="italic">used together</text>
+<text x="396.00" y="682" font-size="10" text-anchor="middle" textLength="241.77" lengthAdjust="spacingAndGlyphs" fill="rgb(184,194,209)" font-style="italic">An arrow means: this series builds on the one below it.</text>
 </svg>
