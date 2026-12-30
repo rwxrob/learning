@@ -53,16 +53,14 @@ BOXES = [
     (60, 510, 672, 60, LAB, "Home Lab",
      ["Home Lab init: start on the machine you have, WSL2 preferred for GPU access (or a Mac).",
       "Then a garage lab of refurbished PCs for real hardware and networking."]),
-    (60, 594, 300, 64, FOUNDATION, "Agentic Terminal Velocity",
-     ["AI agents teach the terminal;", "read each pipeline before you approve it"]),
-    (432, 594, 300, 64, FOUNDATION, "Linux Command Line Field Guide",
-     ["Command reference and cheat sheet,", "built live on stream"]),
+    (60, 594, 672, 64, FOUNDATION, "Agentic Terminal Velocity and the Linux Command Line Field Guide",
+     ["Course: AI agents teach the terminal, and you read each pipeline before you approve it.",
+      "Reference: the field guide explains each command, so you can follow the agent and write better prompts."]),
 ]
 
 # Each arrow: x1, y1, x2, y2, heads at both ends. The head is at (x2, y2).
 ARROWS = [
-    (210, 592, 210, 572, False),  # terminal skills -> Home Lab
-    (582, 592, 582, 572, False),
+    (396, 592, 396, 572, False),  # terminal skills -> Home Lab
     (396, 508, 396, 488, False),  # Home Lab -> Automation
     (164, 424, 164, 404, False),  # Automation -> Slurm and Kubernetes
     (512, 424, 512, 404, False),
@@ -74,17 +72,15 @@ ARROWS = [
     (396, 244, 396, 224, False),
     (628, 244, 628, 224, False),
     (396, 160, 396, 140, False),  # AI assistance -> Capstone
-    (362, 626, 430, 626, True),   # the pair, used together
 ]
-PAIR_Y = 616  # baseline of the "used together" label
 FOOTER_Y = 682  # baseline of the footer line
 
 TITLE = "How the series fit together"
 SUBTITLE = "Start at the bottom and work up. Each box is its own series."
-PAIR_LABEL = "used together"
 FOOTER = "An arrow means: this series builds on the one below it."
-ALT = ("Diagram of seven layers. At the bottom, Agentic Terminal Velocity and the "
-       "Linux Command Line Field Guide are paired. Above them is Home Lab, which starts "
+ALT = ("Diagram of seven layers. At the bottom, Agentic Terminal Velocity (a course where "
+       "AI agents teach the terminal) and the Linux Command Line Field Guide (the reference "
+       "that explains each command an agent runs) are one box. Above it is Home Lab, which starts "
        "on the machine you have (WSL2 preferred) and extends to a garage lab of "
        "refurbished PCs. Above that is Automation (Ansible, OpenTofu and Helm). On top "
        "of Automation are Slurm and Kubernetes (built by hand with kubeadm, then with "
@@ -198,7 +194,6 @@ def make_pdf():
             put_text(s, size, bold, cx, base)
     put_text(TITLE, 24, True, W / 2, 42)
     put_text(SUBTITLE, 12, False, W / 2, 64, color=MUTED)
-    put_text(PAIR_LABEL, 10, False, 396, PAIR_Y, color=MUTED, italic=True)
     put_text(FOOTER, 10, False, W / 2, FOOTER_Y, color=MUTED, italic=True)
 
     stream = "\n".join(c).encode("ascii")
@@ -262,7 +257,6 @@ def make_svg():
             put(text, size, bold, cx, base)
     put(TITLE, 24, True, W / 2, 42)
     put(SUBTITLE, 12, False, W / 2, 64, color=MUTED)
-    put(PAIR_LABEL, 10, False, 396, PAIR_Y, color=MUTED, italic=True)
     put(FOOTER, 10, False, W / 2, FOOTER_Y, color=MUTED, italic=True)
     s.append("</svg>")
     return "\n".join(s) + "\n"
