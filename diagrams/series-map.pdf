@@ -9,7 +9,7 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 792 706] /Contents 4 0 R /Resources << /Font << /F1 5 0 R /F2 6 0 R /F3 7 0 R >> >> >>
 endobj
 4 0 obj
-<< /Length 7896 >>
+<< /Length 7911 >>
 stream
 0.07 0.09 0.13 rg 0 0 792 706 re f
 0.62 0.68 0.76 RG 1.5 w
@@ -73,7 +73,7 @@ BT /F1 11 Tf 1 0 0 1 134.34 590.00 Tm (An API service that submits work to Slurm
 0.94 0.95 0.97 rg
 BT /F1 11 Tf 1 0 0 1 199.76 576.50 Tm (Python works directly with the GPUs: NVML, MIG partitioning and health checks.) Tj ET
 0.94 0.95 0.97 rg
-BT /F1 11 Tf 1 0 0 1 176.21 563.00 Tm (Target role: Senior Automation Infrastructure Engineer at NVIDIA \(requisition JR2025805\):) Tj ET
+BT /F1 11 Tf 1 0 0 1 143.51 563.00 Tm (Sample role that inspired this skill set: Senior Automation Infrastructure Engineer, NVIDIA \(JR2025805\):) Tj ET
 0.94 0.95 0.97 rg
 BT /F1 11 Tf 1 0 0 1 128.52 549.50 Tm (Python services, production APIs and Kubernetes systems for hardware engineers, from design to production.) Tj ET
 0.94 0.95 0.97 rg
@@ -161,12 +161,12 @@ xref
 0000000058 00000 n 
 0000000115 00000 n 
 0000000261 00000 n 
-0000008209 00000 n 
-0000008306 00000 n 
-0000008408 00000 n 
-0000008513 00000 n 
+0000008224 00000 n 
+0000008321 00000 n 
+0000008423 00000 n 
+0000008528 00000 n 
 trailer
 << /Size 9 /Root 1 0 R /Info 8 0 R >>
 startxref
-8571
+8586
 %%EOF

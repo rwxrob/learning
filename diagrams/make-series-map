@@ -33,7 +33,7 @@ BOXES = [
     (60, 78, 672, 90, CAPSTONE, "Capstone: an HPC AI/ML automation platform",
      ["An API service that submits work to Slurm and Kubernetes, with a queue, workflows, CI/CD and monitoring.",
       "Python works directly with the GPUs: NVML, MIG partitioning and health checks.",
-      "Target role: Senior Automation Infrastructure Engineer at NVIDIA (requisition JR2025805):",
+      "Sample role that inspired this skill set: Senior Automation Infrastructure Engineer, NVIDIA (JR2025805):",
       "Python services, production APIs and Kubernetes systems for hardware engineers, from design to production."]),
     (60, 192, 672, 60, AI, "AI assistance: skills, MCP servers and local LLMs",
      ["Agent skills and MCP servers for Kubernetes, Slurm, Prometheus and Git, with ask-first rules.",
@@ -94,7 +94,7 @@ ALT = ("Diagram of layers. At the bottom is Home Lab, which starts as a terminal
        "last two built on Kubernetes. Above those is AI assistance: agent skills, MCP "
        "servers and local LLMs. The top layer is a capstone, an HPC AI/ML automation platform, in "
        "which Python works directly with the GPUs (NVML, MIG partitioning and health "
-       "checks). It is modeled on a real target role: the Senior Automation Infrastructure "
+       "checks). It was inspired by a real sample role: the Senior Automation Infrastructure "
        "Engineer posting at NVIDIA.")
 
 # Helvetica character widths in 1/1000 of the font size, for ASCII 32 to 126.
