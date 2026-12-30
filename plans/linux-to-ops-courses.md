@@ -24,7 +24,7 @@ It builds on work already in this repo:
 
 - Beginner computer courses are already common and cheap. A quick search found many Udemy courses for computer basics, help desk and beginner Linux, some selling for about $10. I read only their descriptions, so I can't say how good they are.
 - Linux is the first thing in my path that most computer users haven't done, and everything after depends on it.
-- What I add is the destination: Linux as the first step on a specific job path, with evidence at the end of each course.
+- What I add is the destination: Linux as the first step on a specific job path, with evidence at the end of each course, taught with AI agents as the tutor and as the thing to supervise. That is Agentic Terminal Velocity, with the field guide as its reference.
 
 ## What I can offer that I haven't seen elsewhere
 
@@ -51,7 +51,7 @@ The times are my estimates and have not been tested with real learners. Plan to 
 
 | # | Course | The learner can afterward | Evidence to show | Estimate |
 | --- | --- | --- | --- | --- |
-| 1 | Linux and the command line | Work in a terminal, read and edit text files, find things, understand permissions, processes and packages | The setup notes for a Linux machine that a stranger can follow | 40 to 60 hours |
+| 1 | Agentic Terminal Velocity, with the Linux Command Line Field Guide | Work in a terminal, read and edit text files, find things, understand permissions, processes and packages, and read what an AI agent's command pipeline will do before approving it | The setup notes for a Linux machine that a stranger can follow, plus explanations of pipelines an agent proposed | 40 to 60 hours |
 | 2 | Scripting and Git | Write small scripts, use Git and GitHub, make a pull request | A public repo with a working tool, tests and a README | 60 to 100 hours |
 | 3 | Networking and services | Explain and configure IP, DNS and TLS, run a small service and secure it | A network diagram plus the config that builds it | 40 to 60 hours |
 | 4 | Troubleshooting, monitoring and writing | Find the cause of a failure, set up an alert, write a runbook | Five incident write-ups and a runbook a stranger can use | 60 to 80 hours |
@@ -61,9 +61,24 @@ The times are my estimates and have not been tested with real learners. Plan to 
 
 These come to roughly 400 to 590 hours. At ten hours a week, that is about ten to fourteen months. That figure is only arithmetic on my estimates, so treat it as a guess to test.
 
-### Courses 1 to 5
+### Course 1: Agentic Terminal Velocity and the field guide
 
-These map directly to the [core skills](../playlists/core-skills.md): Linux and the command line, one language, Git, automation, networking, troubleshooting, monitoring, writing, reviewing AI output, configuring AI agents, and dotfiles. Course 1 splits "Linux and the command line" from the heavier scripting, so a learner isn't asked to program in the same month they first open a terminal.
+Course 1 is two things I'm already building, used together:
+
+- **[Agentic Terminal Velocity](https://github.com/rwxrob/agentic-terminal-velocity)** (the "Boost" series): AI agents teach the Linux command line. It takes apart the pipelines agents actually run, one stage at a time. Each entry says what the whole pipeline does, what every stage does, what flows between stages, whether it changes anything and what to check before you approve it.
+- **[Linux Command Line Field Guide](https://github.com/rwxrob/linux-command-line-field-guide):** the command reference and cheat sheet that the course points to for every command. It's written for any reader, in order, and built live on stream. Its contents list 15 commands so far, from `type`, `man` and `help` through `cat`, `echo`, `xargs`, `cd`, `ls` and `bash`.
+
+Why this works as course 1:
+
+- A learner starts with the habit that matters most for the job: reading what a command will do before running it, whether they or an agent wrote it.
+- It teaches the Linux terminal and how to supervise an agent at the same time. That covers the fourth item in the list of things I may add.
+- The field guide stays useful after the course, as a lookup.
+
+Where it stands, as I read the repos: Agentic Terminal Velocity says it's being built from scratch, with its previous site, PDF and EPUB removed, and the field guide covers only the first commands. So course 1 isn't ready, and the first work is to finish enough of both for a learner to complete it.
+
+### Courses 2 to 5
+
+These map directly to the [core skills](../playlists/core-skills.md): one language, Git, automation, networking, troubleshooting, monitoring, writing, reviewing AI output, configuring AI agents, and dotfiles. Course 1 comes first, so a learner isn't asked to program in the same month they first open a terminal.
 
 ### Course 6: infrastructure and HPC
 
@@ -119,4 +134,5 @@ Anyone who can't yet use a computer comfortably should finish a free or cheap co
 - Do I need captions and translations from the start? English is the working language of the material, but not every learner's first language.
 - How is the evidence reviewed when many people submit it, and who does the reviewing?
 - Which courses are free forever, and which have a paid tier?
+- The two course 1 repos use different licenses (Agentic Terminal Velocity's prose is non-commercial and no-derivatives, and the field guide is attribution and share-alike). How does that fit with a paid tier that sells feedback and evidence review, not the material itself?
 - Should security and software development tracks follow the operations path, or stay out of scope?
