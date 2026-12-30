@@ -30,7 +30,7 @@ ARROW = (0.82, 0.86, 0.92)
 CAPSTONE = LAB  # the capstone reuses the lab's green so the top layer stands apart from the series
 AI = (0.27, 0.20, 0.40)  # purple: AI assistance cuts across everything below it
 BOXES = [
-    (60, 78, 672, 90, CAPSTONE, "Capstone: an automation platform",
+    (60, 78, 672, 90, CAPSTONE, "Capstone: an HPC AI/ML automation platform",
      ["An API service that submits work to Slurm and Kubernetes, with a queue, workflows, CI/CD and monitoring.",
       "Python works directly with the GPUs: NVML, MIG partitioning and health checks.",
       "Target role: Senior Automation Infrastructure Engineer at NVIDIA (requisition JR2025805):",
@@ -92,7 +92,7 @@ ALT = ("Diagram of layers. At the bottom is Home Lab, which starts as a terminal
        "Kubernetes), CI/CD and GitOps (GitHub Actions, Harbor and Argo CD) and Queues and "
        "workflows (RabbitMQ, Kafka, Redis, Argo Workflows, Airflow and Temporal), the "
        "last two built on Kubernetes. Above those is AI assistance: agent skills, MCP "
-       "servers and local LLMs. The top layer is a capstone, an automation platform, in "
+       "servers and local LLMs. The top layer is a capstone, an HPC AI/ML automation platform, in "
        "which Python works directly with the GPUs (NVML, MIG partitioning and health "
        "checks). It is modeled on a real target role: the Senior Automation Infrastructure "
        "Engineer posting at NVIDIA.")
