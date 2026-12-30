@@ -22,7 +22,7 @@ Each level ends with something to show. Do them in order.
 | 0 | Safety and basics: static discharge, tools, safe power, wiping drives before anything else, an inventory by serial number | Handling hardware safely and responsibly | The inventory sheet and the wipe record |
 | 1 | Refurbish one PC: diagnose it, clean it, test memory and the disk, replace parts, set up the firmware, install Linux (Ubuntu or Mint, then a Red Hat family distribution) | Components, firmware, boot process, hardware compatibility | A build log with before and after |
 | 2 | Build a small fleet of 3 to 5 machines on a shelf or rack: label, standardize, plan power and cooling | Cabling, power budget, heat, asset tracking | Photos, a power budget and the inventory |
-| 3 | Networking on real gear: a used managed switch, VLANs, subnets, DHCP and DNS, a Linux router and firewall, Ethernet cabling | Fundamentals that the CCNA and every infrastructure role depend on | A network diagram plus the configs that build it |
+| 3 | Networking on real gear: a used managed switch, VLANs, subnets, DHCP and DNS, an OPNsense router and firewall on one refurbished PC (see below), a Linux router for comparison, Ethernet cabling | Fundamentals that the CCNA and every infrastructure role depend on | A network diagram, the router's configuration backup, and the configs that build the rest |
 | 4 | Bare-metal provisioning: PXE boot, automated installs, Ansible, wake-on-LAN, serial console | How machines are installed without a person at the keyboard | One command that rebuilds a machine from nothing |
 | 5 | Clusters on physical nodes: Slurm across three or more machines, Kubernetes with `kubeadm`, shared storage such as NFS | Real multi-node scheduling and failure | A cluster that recovers when I pull a power cable or swap a failed disk |
 
@@ -33,11 +33,45 @@ Each level ends with something to show. Do them in order.
 - **It helps the entry routes:** data center technician, network technician, and the CCNA route (real switches and cabling next to Packet Tracer).
 - The series map doesn't show this layer yet. Decide whether it becomes a box under Home Lab or part of Home Lab.
 
+## The OPNsense router
+
+The lab's router and firewall is an old PC running OPNsense, a free open-source firewall and router distribution. This is where the network fundamentals get practiced on a real box.
+
+**What it is**
+
+- OPNsense is built on FreeBSD, not Linux. That's useful on purpose: the lab also builds a Linux router with `nftables` and compares the two, so I see more than one way to do the same job.
+- It includes a stateful firewall, NAT, VLANs, DHCP, DNS (Unbound), VPNs (WireGuard, OpenVPN and IPsec), traffic shaping, and intrusion detection and prevention with Suricata. Configuration is in a web interface and saved as an XML backup.
+- The Community Edition is free. Releases come twice a year, in January and July. The series current in December 2026 was 26.7, on FreeBSD 15.1, according to guides I read from November and December 2026. Check the OPNsense site for what's current.
+- pfSense is the other well-known FreeBSD firewall, OpenWrt is a Linux-based router system, and VyOS is another. I'm using OPNsense. Compare the alternatives later.
+
+**What it needs from the old PC**
+
+- An x86-64 processor. It will not run on a Raspberry Pi.
+- At least two network ports, one for the internet side and one for the lab side.
+- About 3 GB of memory to run the installer, and about 4 GB of RAM and a 40 GB SSD for all standard features, according to OPNsense's hardware guide as summarized by secondary sources. Intrusion prevention needs more.
+- Intel network cards are recommended, because of FreeBSD driver support. Other cards, including Realtek, generally work, but check each card against the FreeBSD hardware notes for the release you install. An old PC with one port needs a second network card.
+- A processor with AES-NI helps with VPN speed.
+
+**What I'd practice on it**
+
+1. Install it from a USB stick, assign the internet and lab ports, and set the lab address from the console. Don't use the same subnet as the home router.
+2. Change the default password, use HTTPS, and never expose the web interface or SSH on the internet side. Use WireGuard for remote access.
+3. Set up DHCP and DNS for the lab, then VLANs for separate segments (for example a servers VLAN and an untrusted VLAN), with explicit firewall rules between them.
+4. Add a WireGuard tunnel, then Suricata in detection mode, and look at what it reports.
+5. Export the configuration backup after every change, and rebuild the router from that backup on a second machine.
+
+**Cautions**
+
+- Build and test it on the bench with a laptop on the lab port before putting it between the lab and the live network, and keep the old router configured and ready in case you lock yourself out.
+- Do address changes from the console, not the web interface, so you don't cut off your own access.
+- Turn off hardware offloading before using intrusion prevention, as OPNsense's guides say.
+- An old PC running 24 hours a day uses more power than a small modern firewall box, so decide how long it stays on.
+
 ## Getting hardware
 
 - Business laptop and desktop refreshes (companies retiring PCs that can't run Windows 11), schools, and local e-waste or refurbishing programs. One local program I read about, Triangle Ecycling, gets laptops from retiring businesses. I haven't checked what any program will let an individual take.
 - Repair cafés and charities that refurbish PCs (for example PCs for People, Computer Aid and the Restart Project). Volunteering teaches the same skills and builds a network. Ask first about their rules.
-- Check each PC before you take it: CPU supports virtualization (needed for VMs), enough RAM, a working network port, and whether the firmware locks you out.
+- Check each PC before you take it: CPU supports virtualization (needed for VMs), enough RAM, a working network port, and whether the firmware locks you out. For the router PC, look for two Intel network ports, or an open slot for a second network card.
 
 ## Videos
 
@@ -47,6 +81,7 @@ A learn-together series, matching the informal YouTube plan:
 - Wipe a drive properly, and why a factory reset isn't enough.
 - Build the shelf: power, cooling and labels.
 - Subnetting and VLANs on a used switch.
+- Build an OPNsense router from an old PC, then lock yourself out on purpose and recover.
 - PXE boot a machine from nothing.
 - Pull the plug: failure drills on a physical cluster.
 
