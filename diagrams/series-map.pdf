@@ -9,7 +9,7 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 792 612] /Contents 4 0 R /Resources << /Font << /F1 5 0 R /F2 6 0 R /F3 7 0 R >> >> >>
 endobj
 4 0 obj
-<< /Length 7646 >>
+<< /Length 7647 >>
 stream
 0.07 0.09 0.13 rg 0 0 792 612 re f
 0.62 0.68 0.76 RG 1.5 w
@@ -80,11 +80,11 @@ BT /F1 11 Tf 1 0 0 1 176.83 482.50 Tm (CI/CD, monitoring and failure recovery, m
 0.94 0.95 0.97 rg
 BT /F2 15 Tf 1 0 0 1 116.48 429.00 Tm (Observability) Tj ET
 0.94 0.95 0.97 rg
-BT /F1 11 Tf 1 0 0 1 81.47 412.00 Tm (Prometheus and Grafana metrics,) Tj ET
+BT /F1 11 Tf 1 0 0 1 82.69 412.00 Tm (OpenTelemetry, Prometheus and) Tj ET
 0.94 0.95 0.97 rg
-BT /F1 11 Tf 1 0 0 1 87.29 398.50 Tm (Elasticsearch logs, ServiceNow) Tj ET
+BT /F1 11 Tf 1 0 0 1 89.12 398.50 Tm (Grafana metrics; Elasticsearch) Tj ET
 0.94 0.95 0.97 rg
-BT /F1 11 Tf 1 0 0 1 112.95 385.00 Tm (tickets and incidents.) Tj ET
+BT /F1 11 Tf 1 0 0 1 102.87 385.00 Tm (logs; ServiceNow tickets.) Tj ET
 0.94 0.95 0.97 rg
 BT /F2 15 Tf 1 0 0 1 333.07 429.00 Tm (CI/CD and GitOps) Tj ET
 0.94 0.95 0.97 rg
@@ -166,12 +166,12 @@ xref
 0000000058 00000 n 
 0000000115 00000 n 
 0000000261 00000 n 
-0000007959 00000 n 
-0000008056 00000 n 
-0000008158 00000 n 
-0000008263 00000 n 
+0000007960 00000 n 
+0000008057 00000 n 
+0000008159 00000 n 
+0000008264 00000 n 
 trailer
 << /Size 9 /Root 1 0 R /Info 8 0 R >>
 startxref
-8321
+8322
 %%EOF

@@ -34,7 +34,7 @@ BOXES = [
      ["An API service that submits work to Slurm and Kubernetes, with a queue, workflows,",
       "CI/CD, monitoring and failure recovery, modeled on a senior automation infrastructure job."]),
     (60, 162, 208, 72, SERIES, "Observability",
-     ["Prometheus and Grafana metrics,", "Elasticsearch logs, ServiceNow", "tickets and incidents."]),
+     ["OpenTelemetry, Prometheus and", "Grafana metrics; Elasticsearch", "logs; ServiceNow tickets."]),
     (292, 162, 208, 72, SERIES, "CI/CD and GitOps",
      ["GitHub Actions builds and tests,", "Harbor registry stores images,", "Argo CD deploys from Git."]),
     (524, 162, 208, 72, SERIES, "Queues and workflows",
@@ -85,7 +85,7 @@ ALT = ("Diagram of six layers. At the bottom, Agentic Terminal Velocity and the 
        "refurbished PCs. Above that is Automation (Ansible, OpenTofu and Helm). On top "
        "of Automation are Slurm and Kubernetes (built by hand with kubeadm, then with "
        "Kubespray). Above them are three series: Observability "
-       "(Prometheus, Grafana, Elasticsearch and ServiceNow, watching both Slurm and "
+       "(OpenTelemetry, Prometheus, Grafana, Elasticsearch and ServiceNow, watching both Slurm and "
        "Kubernetes), CI/CD and GitOps (GitHub Actions, Harbor and Argo CD) and Queues and "
        "workflows (RabbitMQ, Kafka, Redis, Argo Workflows, Airflow and Temporal), the "
        "last two built on Kubernetes. The top layer is a capstone, an automation platform.")
