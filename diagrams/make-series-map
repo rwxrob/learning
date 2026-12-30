@@ -12,7 +12,7 @@ To change the diagram, edit BOXES and ARROWS below and run it again.
 
 import os
 
-W, H = 792, 700  # points, a little taller than US Letter landscape. y below counts from the top.
+W, H = 792, 716  # points, a little taller than US Letter landscape. y below counts from the top.
 HERE = os.path.dirname(os.path.abspath(__file__))
 
 # Colors (red, green, blue from 0 to 1). A dark theme: dark background, dark tinted
@@ -30,50 +30,51 @@ ARROW = (0.82, 0.86, 0.92)
 CAPSTONE = LAB  # the capstone reuses the lab's green so the top layer stands apart from the series
 AI = (0.27, 0.20, 0.40)  # purple: AI assistance cuts across everything below it
 BOXES = [
-    (60, 78, 672, 60, CAPSTONE, "Capstone: an automation platform",
-     ["An API service that submits work to Slurm and Kubernetes, with a queue, workflows,",
-      "CI/CD, monitoring and failure recovery, modeled on a senior automation infrastructure job."]),
-    (60, 162, 672, 60, AI, "AI assistance: skills, MCP servers and local LLMs",
+    (60, 78, 672, 76, CAPSTONE, "Capstone: an automation platform",
+     ["An API service that submits work to Slurm and Kubernetes, with a queue, workflows, CI/CD and monitoring.",
+      "Target role: Senior Automation Infrastructure Engineer at NVIDIA (requisition JR2025805):",
+      "Python services, production APIs and Kubernetes systems for hardware engineers, from design to production."]),
+    (60, 178, 672, 60, AI, "AI assistance: skills, MCP servers and local LLMs",
      ["Agent skills and MCP servers for Kubernetes, Slurm, Prometheus and Git, with ask-first rules.",
       "Host local LLMs (Ollama, llama.cpp, vLLM) on your own GPU for the agents to use."]),
-    (60, 246, 208, 72, SERIES, "Observability",
+    (60, 262, 208, 72, SERIES, "Observability",
      ["OpenTelemetry, Prometheus and", "Grafana metrics; Elasticsearch", "logs; ServiceNow tickets."]),
-    (292, 246, 208, 72, SERIES, "CI/CD and GitOps",
+    (292, 262, 208, 72, SERIES, "CI/CD and GitOps",
      ["GitHub Actions builds and tests,", "Harbor registry stores images,", "Argo CD deploys from Git."]),
-    (524, 246, 208, 72, SERIES, "Queues and workflows",
+    (524, 262, 208, 72, SERIES, "Queues and workflows",
      ["Built on Kubernetes: RabbitMQ,", "Kafka, Redis, Argo Workflows,", "Airflow, Temporal"]),
-    (60, 342, 208, 60, SERIES, "Slurm",
+    (60, 358, 208, 60, SERIES, "Slurm",
      ["Queues, limits, GPUs,", "and why a job waits"]),
-    (292, 342, 440, 60, SERIES, "Kubernetes",
+    (292, 358, 440, 60, SERIES, "Kubernetes",
      ["Containers and clusters: deploy, scale, and recover.",
       "Build clusters by hand with kubeadm, then with Kubespray."]),
-    (60, 426, 672, 60, LAB, "Automation",
+    (60, 442, 672, 60, LAB, "Automation",
      ["Ansible, OpenTofu (Terraform) and Helm: build and rebuild the lab from code.",
       "Do each step by hand first, then automate it."]),
-    (60, 510, 672, 60, LAB, "Home Lab",
+    (60, 526, 672, 60, LAB, "Home Lab",
      ["Home Lab init: start on the machine you have, WSL2 preferred for GPU access (or a Mac).",
       "Then a garage lab of refurbished PCs for real hardware and networking."]),
-    (60, 594, 672, 64, FOUNDATION, "Agentic Terminal Velocity and the Linux Command Line Field Guide",
+    (60, 610, 672, 64, FOUNDATION, "Agentic Terminal Velocity and the Linux Command Line Field Guide",
      ["Course: AI agents teach the terminal, and you read each pipeline before you approve it.",
       "Reference: the field guide explains each command, so you can follow the agent and write better prompts."]),
 ]
 
 # Each arrow: x1, y1, x2, y2, heads at both ends. The head is at (x2, y2).
 ARROWS = [
-    (396, 592, 396, 572, False),  # terminal skills -> Home Lab
-    (396, 508, 396, 488, False),  # Home Lab -> Automation
-    (164, 424, 164, 404, False),  # Automation -> Slurm and Kubernetes
-    (512, 424, 512, 404, False),
-    (164, 340, 164, 320, False),  # Slurm -> Observability
-    (302, 341, 270, 322, False),  # Kubernetes -> Observability (it watches both)
-    (396, 340, 396, 320, False),  # Kubernetes -> CI/CD and GitOps, Queues and workflows
-    (628, 340, 628, 320, False),
-    (164, 244, 164, 224, False),  # Observability, CI/CD and GitOps, Queues and workflows -> AI assistance
-    (396, 244, 396, 224, False),
-    (628, 244, 628, 224, False),
-    (396, 160, 396, 140, False),  # AI assistance -> Capstone
+    (396, 608, 396, 588, False),  # terminal skills -> Home Lab
+    (396, 524, 396, 504, False),  # Home Lab -> Automation
+    (164, 440, 164, 420, False),  # Automation -> Slurm and Kubernetes
+    (512, 440, 512, 420, False),
+    (164, 356, 164, 336, False),  # Slurm -> Observability
+    (302, 357, 270, 338, False),  # Kubernetes -> Observability (it watches both)
+    (396, 356, 396, 336, False),  # Kubernetes -> CI/CD and GitOps, Queues and workflows
+    (628, 356, 628, 336, False),
+    (164, 260, 164, 240, False),  # Observability, CI/CD and GitOps, Queues and workflows -> AI assistance
+    (396, 260, 396, 240, False),
+    (628, 260, 628, 240, False),
+    (396, 176, 396, 156, False),  # AI assistance -> Capstone
 ]
-FOOTER_Y = 682  # baseline of the footer line
+FOOTER_Y = 698  # baseline of the footer line
 
 TITLE = "How the series fit together"
 SUBTITLE = "Start at the bottom and work up. Each box is its own series."
@@ -89,7 +90,8 @@ ALT = ("Diagram of seven layers. At the bottom, Agentic Terminal Velocity (a cou
        "Kubernetes), CI/CD and GitOps (GitHub Actions, Harbor and Argo CD) and Queues and "
        "workflows (RabbitMQ, Kafka, Redis, Argo Workflows, Airflow and Temporal), the "
        "last two built on Kubernetes. Above those is AI assistance: agent skills, MCP "
-       "servers and local LLMs. The top layer is a capstone, an automation platform.")
+       "servers and local LLMs. The top layer is a capstone, an automation platform, modeled "
+       "on a real target role: the Senior Automation Infrastructure Engineer posting at NVIDIA.")
 
 # Helvetica character widths in 1/1000 of the font size, for ASCII 32 to 126.
 HELV = [278, 278, 355, 556, 556, 889, 667, 191, 333, 333, 389, 584, 278, 333, 278, 278,

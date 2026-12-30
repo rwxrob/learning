@@ -6,15 +6,15 @@ endobj
 << /Type /Pages /Kids [3 0 R] /Count 1 >>
 endobj
 3 0 obj
-<< /Type /Page /Parent 2 0 R /MediaBox [0 0 792 700] /Contents 4 0 R /Resources << /Font << /F1 5 0 R /F2 6 0 R /F3 7 0 R >> >> >>
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 792 716] /Contents 4 0 R /Resources << /Font << /F1 5 0 R /F2 6 0 R /F3 7 0 R >> >> >>
 endobj
 4 0 obj
-<< /Length 7747 >>
+<< /Length 7941 >>
 stream
-0.07 0.09 0.13 rg 0 0 792 700 re f
+0.07 0.09 0.13 rg 0 0 792 716 re f
 0.62 0.68 0.76 RG 1.5 w
 0.14 0.31 0.22 rg
-70.00 562.00 m 722.00 562.00 l 727.52 562.00 732.00 566.48 732.00 572.00 c 732.00 612.00 l 732.00 617.52 727.52 622.00 722.00 622.00 c 70.00 622.00 l 64.48 622.00 60.00 617.52 60.00 612.00 c 60.00 572.00 l 60.00 566.48 64.48 562.00 70.00 562.00 c h
+70.00 562.00 m 722.00 562.00 l 727.52 562.00 732.00 566.48 732.00 572.00 c 732.00 628.00 l 732.00 633.52 727.52 638.00 722.00 638.00 c 70.00 638.00 l 64.48 638.00 60.00 633.52 60.00 628.00 c 60.00 572.00 l 60.00 566.48 64.48 562.00 70.00 562.00 c h
 B
 0.27 0.2 0.4 rg
 70.00 478.00 m 722.00 478.00 l 727.52 478.00 732.00 482.48 732.00 488.00 c 732.00 528.00 l 732.00 533.52 727.52 538.00 722.00 538.00 c 70.00 538.00 l 64.48 538.00 60.00 533.52 60.00 528.00 c 60.00 488.00 l 60.00 482.48 64.48 478.00 70.00 478.00 c h
@@ -69,11 +69,13 @@ B
 396.00 540.00 m 396.00 551.00 l S
 396.00 560.00 m 401.50 551.00 l 390.50 551.00 l h f
 0.94 0.95 0.97 rg
-BT /F2 15 Tf 1 0 0 1 273.91 601.00 Tm (Capstone: an automation platform) Tj ET
+BT /F2 15 Tf 1 0 0 1 273.91 617.00 Tm (Capstone: an automation platform) Tj ET
 0.94 0.95 0.97 rg
-BT /F1 11 Tf 1 0 0 1 190.28 584.00 Tm (An API service that submits work to Slurm and Kubernetes, with a queue, workflows,) Tj ET
+BT /F1 11 Tf 1 0 0 1 134.34 600.00 Tm (An API service that submits work to Slurm and Kubernetes, with a queue, workflows, CI/CD and monitoring.) Tj ET
 0.94 0.95 0.97 rg
-BT /F1 11 Tf 1 0 0 1 176.83 570.50 Tm (CI/CD, monitoring and failure recovery, modeled on a senior automation infrastructure job.) Tj ET
+BT /F1 11 Tf 1 0 0 1 176.21 586.50 Tm (Target role: Senior Automation Infrastructure Engineer at NVIDIA \(requisition JR2025805\):) Tj ET
+0.94 0.95 0.97 rg
+BT /F1 11 Tf 1 0 0 1 128.52 573.00 Tm (Python services, production APIs and Kubernetes systems for hardware engineers, from design to production.) Tj ET
 0.94 0.95 0.97 rg
 BT /F2 15 Tf 1 0 0 1 218.84 517.00 Tm (AI assistance: skills, MCP servers and local LLMs) Tj ET
 0.94 0.95 0.97 rg
@@ -135,9 +137,9 @@ BT /F1 11 Tf 1 0 0 1 182.91 68.00 Tm (Course: AI agents teach the terminal, and 
 0.94 0.95 0.97 rg
 BT /F1 11 Tf 1 0 0 1 140.43 54.50 Tm (Reference: the field guide explains each command, so you can follow the agent and write better prompts.) Tj ET
 0.94 0.95 0.97 rg
-BT /F2 24 Tf 1 0 0 1 245.30 658.00 Tm (How the series fit together) Tj ET
+BT /F2 24 Tf 1 0 0 1 245.30 674.00 Tm (How the series fit together) Tj ET
 0.72 0.76 0.82 rg
-BT /F1 12 Tf 1 0 0 1 238.26 636.00 Tm (Start at the bottom and work up. Each box is its own series.) Tj ET
+BT /F1 12 Tf 1 0 0 1 238.26 652.00 Tm (Start at the bottom and work up. Each box is its own series.) Tj ET
 0.72 0.76 0.82 rg
 BT /F3 10 Tf 1 0 0 1 275.12 18.00 Tm (An arrow means: this series builds on the one below it.) Tj ET
 endstream
@@ -161,12 +163,12 @@ xref
 0000000058 00000 n 
 0000000115 00000 n 
 0000000261 00000 n 
-0000008060 00000 n 
-0000008157 00000 n 
-0000008259 00000 n 
-0000008364 00000 n 
+0000008254 00000 n 
+0000008351 00000 n 
+0000008453 00000 n 
+0000008558 00000 n 
 trailer
 << /Size 9 /Root 1 0 R /Info 8 0 R >>
 startxref
-8422
+8616
 %%EOF
