@@ -1,6 +1,6 @@
 # Routes into IT
 
-Three routes into an IT job, plus the CCNA route into network engineering. Each has the evidence I found and what is not known. See the [career ladder](sysde-path.md) for where each route lands.
+Routes into an IT job: the three routes asked about first, the CCNA route into network engineering, and five more I found along the way (sections 5 to 9). Each has the evidence I found and what is not known. See the [career ladder](sysde-path.md) for where each route lands.
 
 > Counts are from Amazon's and NVIDIA's public job sites on 2026-12-30, and from the BLS Occupational Outlook Handbook. Postings are not openings, and none of this is outcome data for the people who took each route.
 
@@ -88,6 +88,96 @@ Three routes into an IT job, plus the CCNA route into network engineering. Each 
 - One site read 100 US network job ads and found 49 naming CCNA, 40 of them as "preferred". It read 40 help desk ads and none named it.
 - BLS projects network and computer systems administrators to decline 4% by 2035, and network support to grow about 1%.
 - Most pay and conversion claims come from training sites that sell CCNA courses, so check BLS directly.
+
+## 5. Free or low-cost training with employer pipelines
+
+**The steps**
+
+1. Join a training program such as Per Scholas, Year Up United, NPower or Apprenti.
+2. Earn the certifications it prepares you for, usually CompTIA A+ and the Google IT Support certificate.
+3. Move into a placement, internship or entry-level support job through the program's employer partners.
+
+**What the evidence says**
+
+- Per Scholas lists tuition-free IT support courses of about 15 weeks that prepare learners for CompTIA A+ and the Google IT Support certificate. Some are healthcare-focused or cybersecurity courses (Security+).
+- One first cohort of a Los Angeles County cybersecurity apprenticeship built with Per Scholas had a 96% completion rate, and 86% earned a CompTIA certification. That figure is from a LinkedIn post about a case study, not the study itself.
+- One alumnus story went from Per Scholas to a one-year Google IT apprenticeship to a full-time corporate engineering role. It's one person's story.
+- Apprenti runs 2 to 5 months of class and then one year of work at an employer, and says employers don't have to keep you after the year.
+- Year Up United is for young adults, with an age range that I saw stated two ways (about 18 to 26, and 18 to 29). Check the program page.
+
+**What is not known or is a risk**
+
+- Eligibility varies by age, city and income, and some programs pick interviewees by lottery.
+- I found no published rate for how many participants get hired. Ask each program what share of past participants were hired.
+- Watch for bootcamp ads that say "pay nothing until you're hired" or "guaranteed job".
+
+## 6. An employer apprenticeship
+
+**The steps**
+
+1. Apply for an apprentice job. The company hires you, trains you and gives you real work early.
+2. Finish the program and move into a regular role.
+
+**What the evidence says**
+
+- Amazon had 16 postings titled "Mechatronic Apprentice I" in my count, which is a mechatronics role, not IT. I didn't look for IT apprenticeships at Amazon specifically, and NVIDIA had no apprentice titles.
+- Registered programs are listed on apprenticeship.gov.
+
+**What is not known or is a risk**
+
+- Apprenticeships are more common in the trades than in IT.
+- I have no completion or hiring figures.
+
+## 7. A community college associate degree
+
+**The steps**
+
+1. Earn an associate's degree in IT, networking or a related field, often with a co-op or work placement.
+2. Move into a technician or support role.
+
+**What the evidence says**
+
+- BLS says network support specialists typically need an associate's degree.
+- Many Amazon data center technician postings say "Associate's degree in a relevant field … or experience in a relevant field", so the degree and experience are often interchangeable.
+
+**What is not known or is a risk**
+
+- It takes longer than a certificate, and I didn't measure outcomes.
+
+## 8. Military experience
+
+**The steps**
+
+1. Serve in an IT or communications role.
+2. Move into a civilian technician, support or security job.
+
+**What the evidence says**
+
+- Many Amazon data center technician postings accept "experience in professional or military IT-related roles" in place of a degree.
+- About one in five Amazon SysDE postings asks for an active US security clearance (Top Secret with SCI), which people with service may already hold.
+
+**What is not known or is a risk**
+
+- It only applies to people who serve, and I have no data on how veterans move into these roles.
+
+## 9. Self-taught, with public evidence and a network
+
+**The steps**
+
+1. Learn Linux, a programming language, networking and automation on your own, and build a home lab.
+2. Publish the work: repositories, write-ups and incident notes that a stranger can check.
+3. Get introduced through people who have seen your work, then apply.
+
+**What the evidence says**
+
+- Referrals were about 1% of applications and about 18% of hires in Ashby's data, and Gem reports they convert at about 11 times the rate of inbound applications. Both are vendor figures.
+- 41% of Amazon SysDE postings list no years of experience, but they still ask for experience in automating and supporting infrastructure, which a home lab can show.
+- This is the route the [core skills](core-skills.md) are built around.
+
+**What is not known or is a risk**
+
+- I have no outcome numbers for how often it works, and it depends on proof of work.
+- It does not replace a degree where a posting requires one, such as most SDE postings.
 
 ## Limits
 
