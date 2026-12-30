@@ -71,7 +71,25 @@ A progressive path for people who want to do what I do: operate Linux systems, b
 
 ## Getting hired along the way
 
-- **First roles:** help desk, computer support or NOC are normal starting points, not failures.
+### The ladder
+
+SysDE is not the lowest rung. This is the ladder the postings suggest, from searches of Amazon and NVIDIA postings on 2026-12-30. Treat the counts as a rough picture.
+
+| Rung | Example titles | What the postings show |
+| --- | --- | --- |
+| 1. Support or data center | IT Support Engineer I; Data Center Technician; Technical Support Engineer I; Cloud Support Engineer | 39 IT Support Engineer I postings at Amazon in one search, and at least 100 Data Center Technician postings with that exact title. The most numerous entry roles, and the least about software |
+| 2. SysDE I | System Development Engineer I | A real entry level, but few postings (about five in one search; most SysDE postings are unleveled or senior). Typical qualifications: experience automating, deploying and supporting infrastructure, one programming language and Linux. Some want a bachelor's degree |
+| 3. SysDE II, then senior | System Development Engineer II; Senior System Development Engineer | The bulk of SysDE postings. The median years asked for is 2 across all SysDE postings |
+| 4. HPC and AI infrastructure | HPC Operations Engineer; HPC AI Cluster Engineer; AI Infrastructure Engineer | In the 17 NVIDIA postings I read, the median experience asked for was 8 years |
+| 5. Senior automation infrastructure | Senior Automation Infrastructure Engineer | The NVIDIA posting I read asks for 10 years and pays $187,500 to $442,000 base, depending on level |
+
+- **SysDE has the lowest bar of the four main careers** (SysDE, SDE, HPC infrastructure and security): 41% of SysDE postings list no years, against 6% for SDE. It still asks for experience automating and supporting infrastructure, which the home lab and the evidence are for. See the career comparison in `career-comparison.md`.
+- **NVIDIA's new college graduate postings I saw were mostly chip design and verification,** not infrastructure. I haven't found an NVIDIA entry rung for this path.
+- **A SysDE title doesn't always mean infrastructure.** One "System Development Engineer I" posting I saw was a finance and controllership systems role.
+
+### Roles and interviews
+
+- **First roles:** IT support, data center technician or NOC work are normal starting points, not failures.
 - **Next roles:** SysDE, then HPC / AI infrastructure engineer.
 - **Ask in interviews:** about on-call rotations, staffing and how incidents are handled. Sustainable means asking.
 
