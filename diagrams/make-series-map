@@ -33,8 +33,10 @@ BOXES = [
     (60, 78, 672, 60, CAPSTONE, "Capstone: an automation platform",
      ["An API service that submits work to Slurm and Kubernetes, with a queue, workflows,",
       "CI/CD, monitoring and failure recovery, modeled on a senior automation infrastructure job."]),
+    (60, 162, 208, 72, SERIES, "Observability",
+     ["Prometheus and Grafana metrics,", "Elasticsearch logs, ServiceNow", "tickets and incidents."]),
     (292, 162, 208, 72, SERIES, "CI/CD and GitOps",
-     ["GitHub Actions builds and tests,", "Argo CD deploys from Git", "to the cluster."]),
+     ["GitHub Actions builds and tests,", "Harbor registry stores images,", "Argo CD deploys from Git."]),
     (524, 162, 208, 72, SERIES, "Queues and workflows",
      ["Built on Kubernetes: RabbitMQ,", "Kafka, Redis, Argo Workflows,", "Airflow, Temporal"]),
     (60, 258, 208, 60, SERIES, "Slurm",
@@ -60,10 +62,12 @@ ARROWS = [
     (396, 424, 396, 404, False),  # Home Lab -> Automation
     (164, 340, 164, 320, False),  # Automation -> Slurm and Kubernetes
     (512, 340, 512, 320, False),
+    (164, 256, 164, 236, False),  # Slurm -> Observability
+    (302, 257, 270, 238, False),  # Kubernetes -> Observability (it watches both)
     (396, 256, 396, 236, False),  # Kubernetes -> CI/CD and GitOps, Queues and workflows
     (628, 256, 628, 236, False),
-    (164, 256, 164, 140, False),  # Slurm -> Capstone (straight up through the empty space)
-    (396, 160, 396, 140, False),  # CI/CD and GitOps, Queues and workflows -> Capstone
+    (164, 160, 164, 140, False),  # Observability, CI/CD and GitOps, Queues and workflows -> Capstone
+    (396, 160, 396, 140, False),
     (628, 160, 628, 140, False),
     (362, 542, 430, 542, True),   # the pair, used together
 ]
@@ -78,10 +82,11 @@ ALT = ("Diagram of six layers. At the bottom, Agentic Terminal Velocity and the 
        "Linux Command Line Field Guide are paired. Above them is Home Lab, which starts "
        "on the machine you have (WSL2 preferred) and extends to a garage lab of "
        "refurbished PCs. Above that is Automation (Ansible, OpenTofu and Helm). On top "
-       "of Automation are Slurm and Kubernetes. Built on Kubernetes are CI/CD and GitOps "
-       "(GitHub Actions and Argo CD) and Queues and workflows (RabbitMQ, Kafka, Redis, "
-       "Argo Workflows, Airflow and Temporal). The top layer is a capstone, an "
-       "automation platform, built on Slurm and those two series.")
+       "of Automation are Slurm and Kubernetes. Above them are three series: Observability "
+       "(Prometheus, Grafana, Elasticsearch and ServiceNow, watching both Slurm and "
+       "Kubernetes), CI/CD and GitOps (GitHub Actions, Harbor and Argo CD) and Queues and "
+       "workflows (RabbitMQ, Kafka, Redis, Argo Workflows, Airflow and Temporal), the "
+       "last two built on Kubernetes. The top layer is a capstone, an automation platform.")
 
 # Helvetica character widths in 1/1000 of the font size, for ASCII 32 to 126.
 HELV = [278, 278, 355, 556, 556, 889, 667, 191, 333, 333, 389, 584, 278, 333, 278, 278,

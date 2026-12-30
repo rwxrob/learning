@@ -1,8 +1,9 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 792 612" width="792" height="612" role="img" font-family="Liberation Sans, Helvetica, Arial, DejaVu Sans, sans-serif">
 <title>How the series fit together</title>
-<desc>Diagram of six layers. At the bottom, Agentic Terminal Velocity and the Linux Command Line Field Guide are paired. Above them is Home Lab, which starts on the machine you have (WSL2 preferred) and extends to a garage lab of refurbished PCs. Above that is Automation (Ansible, OpenTofu and Helm). On top of Automation are Slurm and Kubernetes. Built on Kubernetes are CI/CD and GitOps (GitHub Actions and Argo CD) and Queues and workflows (RabbitMQ, Kafka, Redis, Argo Workflows, Airflow and Temporal). The top layer is a capstone, an automation platform, built on Slurm and those two series.</desc>
+<desc>Diagram of six layers. At the bottom, Agentic Terminal Velocity and the Linux Command Line Field Guide are paired. Above them is Home Lab, which starts on the machine you have (WSL2 preferred) and extends to a garage lab of refurbished PCs. Above that is Automation (Ansible, OpenTofu and Helm). On top of Automation are Slurm and Kubernetes. Above them are three series: Observability (Prometheus, Grafana, Elasticsearch and ServiceNow, watching both Slurm and Kubernetes), CI/CD and GitOps (GitHub Actions, Harbor and Argo CD) and Queues and workflows (RabbitMQ, Kafka, Redis, Argo Workflows, Airflow and Temporal), the last two built on Kubernetes. The top layer is a capstone, an automation platform.</desc>
 <rect width="792" height="612" fill="rgb(18,23,33)"/>
 <rect x="60" y="78" width="672" height="60" rx="10" ry="10" fill="rgb(36,79,56)" stroke="rgb(158,173,194)" stroke-width="1.5"/>
+<rect x="60" y="162" width="208" height="72" rx="10" ry="10" fill="rgb(97,66,26)" stroke="rgb(158,173,194)" stroke-width="1.5"/>
 <rect x="292" y="162" width="208" height="72" rx="10" ry="10" fill="rgb(97,66,26)" stroke="rgb(158,173,194)" stroke-width="1.5"/>
 <rect x="524" y="162" width="208" height="72" rx="10" ry="10" fill="rgb(97,66,26)" stroke="rgb(158,173,194)" stroke-width="1.5"/>
 <rect x="60" y="258" width="208" height="60" rx="10" ry="10" fill="rgb(97,66,26)" stroke="rgb(158,173,194)" stroke-width="1.5"/>
@@ -21,11 +22,15 @@
 <polygon points="164.00,320.00 169.50,329.00 158.50,329.00" fill="rgb(209,219,235)"/>
 <line x1="512.00" y1="340.00" x2="512.00" y2="329.00" stroke="rgb(209,219,235)" stroke-width="2"/>
 <polygon points="512.00,320.00 517.50,329.00 506.50,329.00" fill="rgb(209,219,235)"/>
+<line x1="164.00" y1="256.00" x2="164.00" y2="245.00" stroke="rgb(209,219,235)" stroke-width="2"/>
+<polygon points="164.00,236.00 169.50,245.00 158.50,245.00" fill="rgb(209,219,235)"/>
+<line x1="302.00" y1="257.00" x2="277.74" y2="242.59" stroke="rgb(209,219,235)" stroke-width="2"/>
+<polygon points="270.00,238.00 280.55,237.87 274.93,247.32" fill="rgb(209,219,235)"/>
 <line x1="396.00" y1="256.00" x2="396.00" y2="245.00" stroke="rgb(209,219,235)" stroke-width="2"/>
 <polygon points="396.00,236.00 401.50,245.00 390.50,245.00" fill="rgb(209,219,235)"/>
 <line x1="628.00" y1="256.00" x2="628.00" y2="245.00" stroke="rgb(209,219,235)" stroke-width="2"/>
 <polygon points="628.00,236.00 633.50,245.00 622.50,245.00" fill="rgb(209,219,235)"/>
-<line x1="164.00" y1="256.00" x2="164.00" y2="149.00" stroke="rgb(209,219,235)" stroke-width="2"/>
+<line x1="164.00" y1="160.00" x2="164.00" y2="149.00" stroke="rgb(209,219,235)" stroke-width="2"/>
 <polygon points="164.00,140.00 169.50,149.00 158.50,149.00" fill="rgb(209,219,235)"/>
 <line x1="396.00" y1="160.00" x2="396.00" y2="149.00" stroke="rgb(209,219,235)" stroke-width="2"/>
 <polygon points="396.00,140.00 401.50,149.00 390.50,149.00" fill="rgb(209,219,235)"/>
@@ -37,10 +42,14 @@
 <text x="396.00" y="99" font-size="15" text-anchor="middle" textLength="244.19" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)" font-weight="bold">Capstone: an automation platform</text>
 <text x="396.00" y="116.0" font-size="11" text-anchor="middle" textLength="411.44" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)">An API service that submits work to Slurm and Kubernetes, with a queue, workflows,</text>
 <text x="396.00" y="129.5" font-size="11" text-anchor="middle" textLength="438.34" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)">CI/CD, monitoring and failure recovery, modeled on a senior automation infrastructure job.</text>
+<text x="164.00" y="183" font-size="15" text-anchor="middle" textLength="95.04" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)" font-weight="bold">Observability</text>
+<text x="164.00" y="200.0" font-size="11" text-anchor="middle" textLength="165.07" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)">Prometheus and Grafana metrics,</text>
+<text x="164.00" y="213.5" font-size="11" text-anchor="middle" textLength="153.43" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)">Elasticsearch logs, ServiceNow</text>
+<text x="164.00" y="227.0" font-size="11" text-anchor="middle" textLength="102.10" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)">tickets and incidents.</text>
 <text x="396.00" y="183" font-size="15" text-anchor="middle" textLength="125.85" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)" font-weight="bold">CI/CD and GitOps</text>
 <text x="396.00" y="200.0" font-size="11" text-anchor="middle" textLength="155.90" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)">GitHub Actions builds and tests,</text>
-<text x="396.00" y="213.5" font-size="11" text-anchor="middle" textLength="125.31" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)">Argo CD deploys from Git</text>
-<text x="396.00" y="227.0" font-size="11" text-anchor="middle" textLength="66.03" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)">to the cluster.</text>
+<text x="396.00" y="213.5" font-size="11" text-anchor="middle" textLength="147.31" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)">Harbor registry stores images,</text>
+<text x="396.00" y="227.0" font-size="11" text-anchor="middle" textLength="128.37" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)">Argo CD deploys from Git.</text>
 <text x="628.00" y="183" font-size="15" text-anchor="middle" textLength="163.38" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)" font-weight="bold">Queues and workflows</text>
 <text x="628.00" y="200.0" font-size="11" text-anchor="middle" textLength="154.68" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)">Built on Kubernetes: RabbitMQ,</text>
 <text x="628.00" y="213.5" font-size="11" text-anchor="middle" textLength="148.54" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)">Kafka, Redis, Argo Workflows,</text>
