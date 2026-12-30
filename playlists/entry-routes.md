@@ -88,6 +88,7 @@ Routes into an IT job: the three routes asked about first, the CCNA route into n
 - One site read 100 US network job ads and found 49 naming CCNA, 40 of them as "preferred". It read 40 help desk ads and none named it.
 - BLS projects network and computer systems administrators to decline 4% by 2035, and network support to grow about 1%.
 - Most pay and conversion claims come from training sites that sell CCNA courses, so check BLS directly.
+- The CCNA can also be combined with an associate degree. See the note in section 7.
 
 ## 5. Free or low-cost training with employer pipelines
 
@@ -143,6 +144,20 @@ Routes into an IT job: the three routes asked about first, the CCNA route into n
 **What is not known or is a risk**
 
 - It takes longer than a certificate, and I didn't measure outcomes.
+
+**Combining it with the CCNA (route 4)**
+
+Many community colleges are Cisco Networking Academy partners and teach the CCNA courses. Two I found (Stanly and Randolph) offer free course materials and run the labs in Cisco's Packet Tracer simulator and an online lab environment, and Stanly's are fully online.
+
+- **Network hardware isn't the reason to combine them.** Packet Tracer is free through the Networking Academy, and GNS3, EVE-NG and Cisco's free Modeling Labs tier also work. One lab guide says you need a lab, but not a rack of equipment, and that real gear mainly adds cables, ports and console access. The exam does include hands-on simulation questions, so lab practice is needed, just not physical equipment.
+- **Why it can still make sense:**
+  - an instructor, a schedule and a final exam for structure
+  - a Cisco exam discount voucher after finishing the CCNA courses and passing the final (the usual fee is $300)
+  - the associate's degree, which BLS says network support specialists typically need
+  - possible practice with physical equipment and cabling, which matters more for data center and technician jobs than for the exam (not verified for any specific college)
+- **When it isn't worth it:** if you're self-disciplined and want to move fast, a self-study CCNA with free tools costs about $300 for the exam. Two years of tuition only pays off if employers near you ask for the degree.
+- **Check in each program:** that it's a Cisco Networking Academy partner and which CCNA version it teaches (the current exam can be taken until February 2, 2027, and version 2.0 starts February 3, 2027), whether it includes an exam voucher or discount, whether labs use any physical equipment, the cost, and whether credits transfer.
+- **Not known:** I haven't checked financial aid or credit transfer, and I found no outcome data for people who took this combination.
 
 ## 8. Military experience
 
