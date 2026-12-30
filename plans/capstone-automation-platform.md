@@ -4,7 +4,7 @@ Status: **proposal for review.** Nothing in this plan has been built or run.
 
 ## Goal
 
-A capstone project that ties the series together: an HPC AI/ML automation platform that submits work to Slurm and Kubernetes, with a queue, workflows, CI/CD, monitoring and failure recovery. It is modeled on a real target role, the Senior Automation Infrastructure Engineer posting at NVIDIA (requisition JR2025805), which asks for Python services, production APIs and Kubernetes-hosted systems that hardware engineers rely on, taken from design to production with reliability, observability and failure recovery.
+A capstone project that ties the series together: an HPC AI/ML automation platform that submits work to Slurm and Kubernetes, with a queue, workflows, CI/CD, monitoring and failure recovery. It was inspired by a real sample role, the Senior Automation Infrastructure Engineer posting at NVIDIA (requisition JR2025805), which was used to shape this skill set. The posting asks for Python services, production APIs and Kubernetes-hosted systems that hardware engineers rely on, taken from design to production with reliability, observability and failure recovery.
 
 ## Architectural assumption: Python works directly with the GPUs
 
