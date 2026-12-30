@@ -194,6 +194,42 @@ Many community colleges are Cisco Networking Academy partners and teach the CCNA
 - I have no outcome numbers for how often it works, and it depends on proof of work.
 - It does not replace a degree where a posting requires one, such as most SDE postings.
 
+## Note: a cybersecurity degree with certifications included (WGU), plus OSCP
+
+This note combines route 7's idea of a degree with a certification stack, for people aiming at cybersecurity.
+
+**What WGU says it includes**
+
+- Western Governors University's B.S. in Cybersecurity and Information Assurance says it "includes up to 16 industry-recognized certifications" in tuition, including CompTIA Security+, CySA+, PenTest+, Linux Essentials, Project+ and ISC2 certifications. Its own certification list also shows A+, Network+, Data+ and ITIL Foundation.
+- The count depends on how it's added up. One independent review says about 11 to 16, because some CompTIA "stackable" certifications are awarded automatically when you pass certain combinations.
+- WGU says average annual undergraduate tuition and fees are about $8,300, with a flat rate per six-month term, so finishing faster lowers the bill. That is WGU's own figure. It's a competency-based program, and the standard timeline is four years.
+- Admission needs a high school diploma or equivalent. WGU says some existing IT certifications can transfer as credit.
+
+**What it doesn't include: OSCP**
+
+- The penetration testing course maps to CompTIA PenTest+, not to OSCP-style offensive work. The same review says hands-on lab depth is limited, because the program leans on certification-prep labs.
+- That's the case for adding OSCP afterward. OffSec's OSCP is a different kind of exam. It's fully hands-on: 23 hours 45 minutes against live machines, then a professional report within 24 hours.
+- Costs from third-party guides (confirm on OffSec's site, since sources disagree and prices change): about $1,749 for the course, 90 days of lab access and one exam attempt; about $1,699 for the exam alone; a retake was listed at $249. One source puts study time at 300 to 500 hours over 6 to 9 months.
+- There are no formal prerequisites, but OffSec recommends TCP/IP networking, Windows and Linux administration and basic Bash or Python.
+- Passing earns both the OSCP, which doesn't expire, and the OSCP+, which expires after three years unless renewed. Two sources say the scoring changed on December 1, 2026, to a scaled score where 400 passes.
+
+**What the postings show (keyword matches in the full text of Amazon and NVIDIA postings, 2026-12-30)**
+
+- OSCP appears in 6 Amazon postings and 15 NVIDIA postings. The Amazon matches are security roles (security engineer, application security, incident response, cloud support security). The NVIDIA matches include security engineers and vulnerability operations, but also architecture and hardware roles, so some may be incidental.
+- CISSP appears in about 80 Amazon postings and 8 NVIDIA postings, and CEH in about 21 Amazon postings. Those are more common than OSCP at Amazon.
+- I haven't checked whether each is required or preferred.
+
+**How to read it**
+
+- The WGU stack covers the baseline certifications (Security+, CySA+, PenTest+) that entry-level security postings commonly name.
+- OSCP is a later, hands-on step for people targeting penetration testing. One guide says it is not an entry-level credential and suggests Security+ first.
+- Neither one shows you can do the job. Pair them with lab work and written results a stranger can check.
+
+**Not known**
+
+- I found no employment outcome numbers for WGU graduates that I would rely on. The figures quoted for employed-in-field and employer satisfaction come from WGU and a review that cites WGU, so treat them as marketing.
+- I haven't checked whether WGU grants credit for OSCP.
+
 ## Limits
 
 - Two employers, and no outcome data for any route except internship conversion and the market-wide contract figure.
