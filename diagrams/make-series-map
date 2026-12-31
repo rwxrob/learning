@@ -60,7 +60,8 @@ BOXES = [
       "Limits, GPUs, why a job waits."]),
     (292, 372, 440, 84, SERIES, "Kubernetes",
      ["Containers and clusters: deploy, scale, and recover (Helm packages the apps).",
-      "Build clusters by hand with kubeadm, then with Kubespray."]),
+      "Build clusters by hand with kubeadm, then with Kubespray.",
+      "Run your own Harbor registry on a VM beside the cluster, so it can start first."]),
     (60, 480, 672, 60, LAB, "Automated System Builds and Configuration Management",
      ["OpenTofu (Terraform) creates the machines, cloud-init (Ubuntu) or Kickstart (Red Hat)",
       "sets them up from the start, and Ansible configures them. Do each step by hand, then automate it."]),
@@ -112,7 +113,7 @@ ALT = ("Diagram of layers. At the bottom is Home Lab, which starts as a terminal
        "that explains each command an agent runs), because the course needs a terminal "
        "to start. Above Home Lab is Automation (OpenTofu creates the machines, cloud-init on Ubuntu or Kickstart on Red Hat sets them up from the start, Ansible configures them). On top "
        "of Automation are Slurm (batch processing: submitting long jobs to a scheduler) and Kubernetes (built by hand with kubeadm, then with "
-       "Kubespray). Above them are three series: Observability (OpenTelemetry, "
+       "Kubespray, pulling images from your own Harbor registry that runs on a VM beside the cluster). Above them are three series: Observability (OpenTelemetry, "
        "Prometheus, Grafana, Elasticsearch and ServiceNow, watching both Slurm and "
        "Kubernetes), CI/CD and GitOps (GitHub Actions, Harbor and Argo CD) and Queues and "
        "workflows (RabbitMQ, Kafka, Redis, Argo Workflows, Airflow and Temporal), the "
