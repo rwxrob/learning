@@ -62,7 +62,7 @@ BOXES = [
      ["Containers and clusters: deploy, scale, and recover (Helm packages the apps).",
       "Build clusters by hand with kubeadm, then with Kubespray.",
       "Three clusters: management (Harbor, Argo CD, monitoring), test and prod.",
-      "Only management pulls from the internet; test and prod pull from Harbor."]),
+      "Only management pulls from the internet; Harbor and Trivy scan images."]),
     (60, 480, 672, 60, LAB, "Automated System Builds and Configuration Management",
      ["OpenTofu (Terraform) creates the machines, cloud-init (Ubuntu) or Kickstart (Red Hat)",
       "sets them up from the start, and Ansible configures them. Do each step by hand, then automate it."]),
@@ -114,7 +114,7 @@ ALT = ("Diagram of layers. At the bottom is Home Lab, which starts as a terminal
        "that explains each command an agent runs), because the course needs a terminal "
        "to start. Above Home Lab is Automation (OpenTofu creates the machines, cloud-init on Ubuntu or Kickstart on Red Hat sets them up from the start, Ansible configures them). On top "
        "of Automation are Slurm (batch processing: submitting long jobs to a scheduler) and Kubernetes (built by hand with kubeadm, then with "
-       "Kubespray, as three clusters: a management cluster that runs Harbor, Argo CD and monitoring and is the only one that pulls from the internet, and test and prod clusters that pull from Harbor). Above them are three series: Observability (OpenTelemetry, "
+       "Kubespray, as three clusters: a management cluster that runs Harbor, Argo CD and monitoring and is the only one that pulls from the internet, with Trivy scanning the images in Harbor, and test and prod clusters). Above them are three series: Observability (OpenTelemetry, "
        "Prometheus, Grafana, Elasticsearch and ServiceNow, watching both Slurm and "
        "Kubernetes), CI/CD and GitOps (GitHub Actions, Harbor and Argo CD) and Queues and "
        "workflows (RabbitMQ, Kafka, Redis, Argo Workflows, Airflow and Temporal), the "
