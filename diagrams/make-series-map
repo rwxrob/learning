@@ -12,14 +12,19 @@ To change the diagram, edit BOXES and ARROWS below and run it again.
 
 import os
 
-W, H = 792, 690  # points, a little taller than US Letter landscape. y below counts from the top.
+W, H = 1060, 690  # points. The diagram is 672 wide at the left and a column of roles sits
+# at the right. y below counts from the top.
 HERE = os.path.dirname(os.path.abspath(__file__))
 
-# A whitespace border on every side, 2% of the width and of the height. The layout below is
+# A whitespace border on every side, 5% of the width and of the height. The layout below is
 # drawn inside it, so the whole page is a little bigger than W by H.
-PAD = 0.02
-PAD_X, PAD_Y = round(W * PAD, 2), round(H * PAD, 2)
-CW, CH = round(W + 2 * PAD_X, 2), round(H + 2 * PAD_Y, 2)
+PAD = 0.05
+# There is no title or subtitle above the first row, so the empty space they used (TOP) is
+# trimmed from the top. That leaves the same gap above the diagram as below it.
+TOP = 52
+HP = H - TOP  # the height of what is drawn, once the top is trimmed
+PAD_X, PAD_Y = round(W * PAD, 2), round(HP * PAD, 2)
+CW, CH = round(W + 2 * PAD_X, 2), round(HP + 2 * PAD_Y, 2)
 
 # Colors (red, green, blue from 0 to 1). A dark theme: dark background, dark tinted
 # boxes and light text, all with strong contrast.
@@ -82,8 +87,24 @@ ARROWS = [
     (396, 190, 396, 170, False),  # AI assistance -> Capstone
 ]
 
+# A column of job titles at the right, one block per row of the diagram, so you can see which
+# roles open up at each point. They are titles that appear in Amazon and NVIDIA postings.
+# "Microservices application developer" is not a title the postings use; those jobs are
+# usually just called software engineer, so the Queues line says backend software engineer.
+ROLES_X = 756
+ROLES_HEADER = "Roles that open up at each point"
+ROLES = [  # (y of the row, height of the row, lines of text)
+    (78, 90, ["AI infrastructure engineer,", "senior automation infrastructure engineer"]),
+    (192, 60, ["MLOps engineer, AI platform engineer"]),
+    (276, 72, ["Observability: site reliability engineer,", "observability engineer",
+               "CI/CD: DevOps engineer, release engineer", "Queues: backend / microservices engineer"]),
+    (372, 60, ["Slurm: HPC cluster or operations engineer", "Kubernetes: platform or cloud engineer"]),
+    (456, 60, ["Systems development engineer (SysDE),", "automation engineer"]),
+    (540, 124, ["Entry: IT support, data center technician", "Side route: network engineer (CCNA)"]),
+]
+ROLES_STEP = 14  # distance between lines in the roles column
+
 TITLE = "How the series fit together"
-SUBTITLE = "Start at the bottom and work up. Each box is its own series."
 ALT = ("Diagram of layers. At the bottom is Home Lab, which starts as a terminal on the "
        "machine you have (WSL2 preferred, or a Mac) and grows into a garage lab of "
        "refurbished PCs. Inside it sits one box: Agentic Terminal Velocity (a course where "
@@ -178,11 +199,12 @@ def make_pdf():
             f"{x0:.2f} {yb + r:.2f} l "
             f"{x0:.2f} {yb + r - k:.2f} {x0 + r - k:.2f} {yb:.2f} {x0 + r:.2f} {yb:.2f} c h")
 
-    def put_text(s, size, bold, cx, baseline, color=INK, italic=False):
+    def put_text(s, size, bold, cx, baseline, color=INK, italic=False, left=False):
         font = "F2" if bold else ("F3" if italic else "F1")
         width = text_width(s, size, bold)
+        x = cx if left else cx - width / 2
         c.append(f"{color[0]} {color[1]} {color[2]} rg")
-        c.append(f"BT /{font} {size} Tf 1 0 0 1 {cx - width / 2:.2f} {H - baseline:.2f} Tm "
+        c.append(f"BT /{font} {size} Tf 1 0 0 1 {x:.2f} {H - baseline:.2f} Tm "
                  f"({pdf_text(s)}) Tj ET")
 
     c.append(f"{BG[0]} {BG[1]} {BG[2]} rg 0 0 {CW} {CH} re f")
@@ -203,8 +225,11 @@ def make_pdf():
     for box in BOXES:
         for s, size, bold, cx, base in layout_text(box):
             put_text(s, size, bold, cx, base)
-    put_text(TITLE, 24, True, W / 2, 42)
-    put_text(SUBTITLE, 12, False, W / 2, 64, color=MUTED)
+    put_text(ROLES_HEADER, 11, True, ROLES_X, 68, left=True)
+    for ry, rh, lines in ROLES:
+        first = ry + (rh - (len(lines) - 1) * ROLES_STEP) / 2 + 3.5
+        for i, line in enumerate(lines):
+            put_text(line, 11, False, ROLES_X, first + ROLES_STEP * i, left=True)
 
     stream = "\n".join(c).encode("ascii")
     objs = [
@@ -246,7 +271,7 @@ def make_svg():
          f'font-family="Liberation Sans, Helvetica, Arial, DejaVu Sans, sans-serif">',
          f"<title>{svg_text(TITLE)}</title>", f"<desc>{svg_text(ALT)}</desc>",
          f'<rect width="{CW}" height="{CH}" fill="{rgb(BG)}"/>',
-         f'<g transform="translate({PAD_X},{PAD_Y})">']  # everything else sits inside the border
+         f'<g transform="translate({PAD_X},{round(PAD_Y - TOP, 2)})">']  # everything else sits inside the border
     for x, y, w, h, fill, *_ in BOXES:
         s.append(f'<rect x="{x}" y="{y}" width="{w}" height="{h}" rx="10" ry="10" '
                  f'fill="{rgb(fill)}" stroke="{rgb(LINE)}" stroke-width="1.5"/>')
@@ -258,21 +283,25 @@ def make_svg():
             pts = " ".join(f"{px:.2f},{py:.2f}" for px, py in tri)
             s.append(f'<polygon points="{pts}" fill="{rgb(ARROW)}"/>')
 
-    def put(text, size, bold, cx, base, color=INK, italic=False):
+    def put(text, size, bold, cx, base, color=INK, italic=False, left=False):
         # textLength pins each line to the width it has in Helvetica, so the text still
         # fits its box when the viewer falls back to a wider font.
         width = text_width(text, size, bold)
         weight = ' font-weight="bold"' if bold else ""
         style = ' font-style="italic"' if italic else ""
-        s.append(f'<text x="{cx:.2f}" y="{base}" font-size="{size}" text-anchor="middle" '
+        anchor = "start" if left else "middle"
+        s.append(f'<text x="{cx:.2f}" y="{base}" font-size="{size}" text-anchor="{anchor}" '
                  f'textLength="{width:.2f}" lengthAdjust="spacingAndGlyphs" '
                  f'fill="{rgb(color)}"{weight}{style}>{svg_text(text)}</text>')
 
     for box in BOXES:
         for text, size, bold, cx, base in layout_text(box):
             put(text, size, bold, cx, base)
-    put(TITLE, 24, True, W / 2, 42)
-    put(SUBTITLE, 12, False, W / 2, 64, color=MUTED)
+    put(ROLES_HEADER, 11, True, ROLES_X, 68, left=True)
+    for ry, rh, lines in ROLES:
+        first = ry + (rh - (len(lines) - 1) * ROLES_STEP) / 2 + 3.5
+        for i, line in enumerate(lines):
+            put(line, 11, False, ROLES_X, first + ROLES_STEP * i, left=True)
     s.append("</g>")
     s.append("</svg>")
     return "\n".join(s) + "\n"
