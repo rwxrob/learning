@@ -101,7 +101,8 @@ ROLES = [  # (y of the row, height of the row, lines of text)
     (192, 60, ["MLOps Engineer, AI Platform Engineer"]),
     (276, 72, ["Site Reliability Engineer (SRE),", "DevOps Engineer, Observability Engineer,", "Release Engineer,",
                "Microservices Application Developer,", "Software Development Engineer (SDE)"]),
-    (372, 84, ["HPC Cluster Engineer,", "HPC Operations Engineer,", "Platform Engineer, Cloud Engineer"]),
+    (372, 84, ["HPC Cluster Engineer,", "HPC Operations Engineer,", "Platform Engineer, Cloud Engineer,",
+               "Kubernetes Administrator (CKA),", "Kubernetes Developer (CKAD)"]),
     (480, 60, ["Systems Development Engineer (SysDE),", "Automation Engineer"]),
     (564, 138, ["IT Support Engineer, Data Center Technician,", "Network Engineer"]),
 ]
