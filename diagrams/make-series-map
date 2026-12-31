@@ -61,8 +61,8 @@ BOXES = [
      ["Containers and clusters: deploy, scale, and recover (Helm packages the apps).",
       "Build clusters by hand with kubeadm, then with Kubespray."]),
     (60, 456, 672, 60, LAB, "Automated System Builds and Configuration Management",
-     ["OpenTofu (Terraform) creates the machines, cloud-init (Ubuntu) or Kickstart (Red Hat)",
-      "sets them up from the start, and Ansible configures them. Do each step by hand, then automate it."]),
+     ["OpenTofu (Terraform) creates the machines, cloud-init sets them up at first boot",
+      "(Ubuntu, Red Hat and most cloud images), and Ansible configures them. Do each step by hand, then automate it."]),
     # Home Lab is a panel that holds the terminal course: you need a terminal in WSL2 (or on a
     # Mac) before the course can start, and the lab keeps growing around it afterward.
     (60, 540, 672, 124, LAB, "Home Lab",
@@ -109,7 +109,7 @@ ALT = ("Diagram of layers. At the bottom is Home Lab, which starts as a terminal
        "refurbished PCs. Inside it sits one box: Agentic Terminal Velocity (a course where "
        "AI agents teach the terminal) and the Linux Command Line Field Guide (the reference "
        "that explains each command an agent runs), because the course needs a terminal "
-       "to start. Above Home Lab is Automation (OpenTofu creates the machines, cloud-init on Ubuntu or Kickstart on Red Hat sets them up from the start, Ansible configures them). On top "
+       "to start. Above Home Lab is Automation (OpenTofu creates the machines, cloud-init sets them up at first boot, Ansible configures them). On top "
        "of Automation are Slurm and Kubernetes (built by hand with kubeadm, then with "
        "Kubespray). Above them are three series: Observability (OpenTelemetry, "
        "Prometheus, Grafana, Elasticsearch and ServiceNow, watching both Slurm and "
