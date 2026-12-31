@@ -234,6 +234,9 @@ def make_svg():
 
     s = [f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" '
          f'width="{W}" height="{H}" role="img" '
+         # The background style on the root element paints the whole browser window when the
+         # SVG is opened on its own, so the page around the diagram is dark too, not white.
+         f'style="background-color:{rgb(BG)}" '
          f'font-family="Liberation Sans, Helvetica, Arial, DejaVu Sans, sans-serif">',
          f"<title>{svg_text(TITLE)}</title>", f"<desc>{svg_text(ALT)}</desc>",
          f'<rect width="{W}" height="{H}" fill="{rgb(BG)}"/>']
