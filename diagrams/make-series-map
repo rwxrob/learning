@@ -60,7 +60,7 @@ BOXES = [
     (292, 372, 440, 60, SERIES, "Kubernetes",
      ["Containers and clusters: deploy, scale, and recover.",
       "Build clusters by hand with kubeadm, then with Kubespray."]),
-    (60, 456, 672, 60, LAB, "Automation with Ansible",
+    (60, 456, 672, 60, LAB, "Automated System Builds and Configuration Management",
      ["Ansible configures the machines, plus OpenTofu (Terraform) and Helm: build and rebuild the lab from code.",
       "Do each step by hand first, then automate it."]),
     # Home Lab is a panel that holds the terminal course: you need a terminal in WSL2 (or on a
