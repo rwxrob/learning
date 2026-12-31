@@ -9,7 +9,7 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 1166.0 701.8] /Contents 4 0 R /Resources << /Font << /F1 5 0 R /F2 6 0 R /F3 7 0 R >> >> >>
 endobj
 4 0 obj
-<< /Length 9105 >>
+<< /Length 9173 >>
 stream
 0.07 0.09 0.13 rg 0 0 1166.0 701.8 re f
 1 0 0 1 53.0 31.9 cm
@@ -116,15 +116,15 @@ BT /F1 11 Tf 1 0 0 1 116.01 266.50 Tm (and why a job waits) Tj ET
 0.94 0.95 0.97 rg
 BT /F2 15 Tf 1 0 0 1 470.74 297.00 Tm (Kubernetes) Tj ET
 0.94 0.95 0.97 rg
-BT /F1 11 Tf 1 0 0 1 385.44 280.00 Tm (Containers and clusters: deploy, scale, and recover.) Tj ET
+BT /F1 11 Tf 1 0 0 1 319.73 280.00 Tm (Containers and clusters: deploy, scale, and recover \(Helm packages the apps\).) Tj ET
 0.94 0.95 0.97 rg
 BT /F1 11 Tf 1 0 0 1 368.32 266.50 Tm (Build clusters by hand with kubeadm, then with Kubespray.) Tj ET
 0.94 0.95 0.97 rg
 BT /F2 15 Tf 1 0 0 1 188.47 213.00 Tm (Automated System Builds and Configuration Management) Tj ET
 0.94 0.95 0.97 rg
-BT /F1 11 Tf 1 0 0 1 134.34 196.00 Tm (Ansible configures the machines, plus OpenTofu \(Terraform\) and Helm: build and rebuild the lab from code.) Tj ET
+BT /F1 11 Tf 1 0 0 1 201.59 196.00 Tm (OpenTofu \(Terraform\) creates the machines, cloud-init sets them up at first boot) Tj ET
 0.94 0.95 0.97 rg
-BT /F1 11 Tf 1 0 0 1 288.08 182.50 Tm (Do each step by hand first, then automate it.) Tj ET
+BT /F1 11 Tf 1 0 0 1 120.25 182.50 Tm (\(Ubuntu, Red Hat and most cloud images\), and Ansible configures them. Do each step by hand, then automate it.) Tj ET
 0.94 0.95 0.97 rg
 BT /F2 15 Tf 1 0 0 1 359.75 129.00 Tm (Home Lab) Tj ET
 0.94 0.95 0.97 rg
@@ -186,12 +186,12 @@ xref
 0000000058 00000 n 
 0000000115 00000 n 
 0000000266 00000 n 
-0000009423 00000 n 
-0000009520 00000 n 
-0000009622 00000 n 
-0000009727 00000 n 
+0000009491 00000 n 
+0000009588 00000 n 
+0000009690 00000 n 
+0000009795 00000 n 
 trailer
 << /Size 9 /Root 1 0 R /Info 8 0 R >>
 startxref
-9785
+9853
 %%EOF
