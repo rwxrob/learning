@@ -12,7 +12,7 @@ To change the diagram, edit BOXES and ARROWS below and run it again.
 
 import os
 
-W, H = 1060, 690  # points. The diagram is 672 wide at the left and a column of roles sits
+W, H = 1060, 728  # points. The diagram is 672 wide at the left and a column of roles sits
 # at the right. y below counts from the top.
 HERE = os.path.dirname(os.path.abspath(__file__))
 
@@ -55,28 +55,32 @@ BOXES = [
      ["GitHub Actions builds and tests,", "Harbor registry stores images,", "Argo CD deploys from Git."]),
     (524, 276, 208, 72, SERIES, "Queues and workflows",
      ["Built on Kubernetes: RabbitMQ,", "Kafka, Redis, Argo Workflows,", "Airflow, Temporal"]),
-    (60, 372, 208, 60, SERIES, "Slurm",
-     ["Queues, limits, GPUs,", "and why a job waits"]),
-    (292, 372, 440, 60, SERIES, "Kubernetes",
+    (60, 372, 208, 84, SERIES, "Slurm",
+     ["Batch processing: submit long", "jobs with sbatch, and the", "scheduler queues and runs them.",
+      "Limits, GPUs, why a job waits."]),
+    (292, 372, 440, 84, SERIES, "Kubernetes",
      ["Containers and clusters: deploy, scale, and recover (Helm packages the apps).",
-      "Build clusters by hand with kubeadm, then with Kubespray."]),
-    (60, 456, 672, 60, LAB, "Automated System Builds and Configuration Management",
+      "Build clusters by hand with kubeadm, then with Kubespray.",
+      "Three clusters: management (Harbor, Argo CD, monitoring), test and prod.",
+      "Only management pulls from the internet; Harbor and Trivy scan images."]),
+    (60, 480, 672, 60, LAB, "Automated System Builds and Configuration Management",
      ["OpenTofu (Terraform) creates the machines, cloud-init (Ubuntu) or Kickstart (Red Hat)",
       "sets them up from the start, and Ansible configures them. Do each step by hand, then automate it."]),
     # Home Lab is a panel that holds the terminal course: you need a terminal in WSL2 (or on a
     # Mac) before the course can start, and the lab keeps growing around it afterward.
-    (60, 540, 672, 124, LAB, "Home Lab",
-     ["Starts as a terminal on the machine you have (WSL2 preferred for GPU access, or a Mac), then grows into a garage lab."]),
-    (76, 588, 640, 64, FOUNDATION, "Agentic Terminal Velocity and the Linux Command Line Field Guide",
+    (60, 564, 672, 138, LAB, "Home Lab",
+     ["Starts as a terminal on the machine you have (WSL2 preferred for GPU access, or a Mac), then grows into a garage lab.",
+      "Run Incus/KVM virtual machines and Podman containers on it."]),
+    (76, 626, 640, 64, FOUNDATION, "Agentic Terminal Velocity and the Linux Command Line Field Guide",
      ["Course: AI agents teach the terminal, and you read each pipeline before you approve it.",
       "Reference: the field guide explains each command, so you can follow the agent and write better prompts."]),
 ]
 
 # Each arrow: x1, y1, x2, y2, heads at both ends. The head is at (x2, y2).
 ARROWS = [
-    (396, 538, 396, 518, False),  # Home Lab -> Automation
-    (164, 454, 164, 434, False),  # Automation -> Slurm and Kubernetes
-    (512, 454, 512, 434, False),
+    (396, 562, 396, 542, False),  # Home Lab -> Automation
+    (164, 478, 164, 458, False),  # Automation -> Slurm and Kubernetes
+    (512, 478, 512, 458, False),
     (164, 370, 164, 350, False),  # Slurm -> Observability
     (302, 371, 270, 352, False),  # Kubernetes -> Observability (it watches both)
     (396, 370, 396, 350, False),  # Kubernetes -> CI/CD and GitOps, Queues and workflows
@@ -97,21 +101,21 @@ ROLES = [  # (y of the row, height of the row, lines of text)
     (192, 60, ["MLOps Engineer, AI Platform Engineer"]),
     (276, 72, ["Site Reliability Engineer (SRE),", "DevOps Engineer, Observability Engineer,", "Release Engineer,",
                "Microservices Application Developer,", "Software Development Engineer (SDE)"]),
-    (372, 60, ["HPC Cluster Engineer,", "HPC Operations Engineer,", "Platform Engineer, Cloud Engineer"]),
-    (456, 60, ["Systems Development Engineer (SysDE),", "Automation Engineer"]),
-    (540, 124, ["IT Support Engineer, Data Center Technician,", "Network Engineer"]),
+    (372, 84, ["HPC Cluster Engineer,", "HPC Operations Engineer,", "Platform Engineer, Cloud Engineer"]),
+    (480, 60, ["Systems Development Engineer (SysDE),", "Automation Engineer"]),
+    (564, 138, ["IT Support Engineer, Data Center Technician,", "Network Engineer"]),
 ]
 ROLES_STEP = 14  # distance between lines in the roles column
 
 TITLE = "How the series fit together"
 ALT = ("Diagram of layers. At the bottom is Home Lab, which starts as a terminal on the "
-       "machine you have (WSL2 preferred, or a Mac) and grows into a garage lab of "
+       "machine you have (WSL2 preferred, or a Mac), runs Incus/KVM virtual machines and Podman containers, and grows into a garage lab of "
        "refurbished PCs. Inside it sits one box: Agentic Terminal Velocity (a course where "
        "AI agents teach the terminal) and the Linux Command Line Field Guide (the reference "
        "that explains each command an agent runs), because the course needs a terminal "
        "to start. Above Home Lab is Automation (OpenTofu creates the machines, cloud-init on Ubuntu or Kickstart on Red Hat sets them up from the start, Ansible configures them). On top "
-       "of Automation are Slurm and Kubernetes (built by hand with kubeadm, then with "
-       "Kubespray). Above them are three series: Observability (OpenTelemetry, "
+       "of Automation are Slurm (batch processing: submitting long jobs to a scheduler) and Kubernetes (built by hand with kubeadm, then with "
+       "Kubespray, as three clusters: a management cluster that runs Harbor, Argo CD and monitoring and is the only one that pulls from the internet, with Trivy scanning the images in Harbor, and test and prod clusters). Above them are three series: Observability (OpenTelemetry, "
        "Prometheus, Grafana, Elasticsearch and ServiceNow, watching both Slurm and "
        "Kubernetes), CI/CD and GitOps (GitHub Actions, Harbor and Argo CD) and Queues and "
        "workflows (RabbitMQ, Kafka, Redis, Argo Workflows, Airflow and Temporal), the "
