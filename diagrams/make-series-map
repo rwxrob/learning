@@ -60,8 +60,8 @@ BOXES = [
     (292, 372, 440, 60, SERIES, "Kubernetes",
      ["Containers and clusters: deploy, scale, and recover.",
       "Build clusters by hand with kubeadm, then with Kubespray."]),
-    (60, 456, 672, 60, LAB, "Automation",
-     ["Ansible, OpenTofu (Terraform) and Helm: build and rebuild the lab from code.",
+    (60, 456, 672, 60, LAB, "Automation with Ansible",
+     ["Ansible configures the machines, plus OpenTofu (Terraform) and Helm: build and rebuild the lab from code.",
       "Do each step by hand first, then automate it."]),
     # Home Lab is a panel that holds the terminal course: you need a terminal in WSL2 (or on a
     # Mac) before the course can start, and the lab keeps growing around it afterward.
@@ -95,8 +95,8 @@ ROLES_X = 756
 ROLES = [  # (y of the row, height of the row, lines of text)
     (78, 90, ["AI Infrastructure Engineer,", "Senior Automation Infrastructure Engineer"]),
     (192, 60, ["MLOps Engineer, AI Platform Engineer"]),
-    (276, 72, ["Site Reliability Engineer, DevOps Engineer,", "Observability Engineer, Release Engineer,",
-               "Microservices Application Developer"]),
+    (276, 72, ["Site Reliability Engineer (SRE),", "DevOps Engineer, Observability Engineer,", "Release Engineer,",
+               "Microservices Application Developer,", "Software Development Engineer (SDE)"]),
     (372, 60, ["HPC Cluster Engineer,", "HPC Operations Engineer,", "Platform Engineer, Cloud Engineer"]),
     (456, 60, ["Systems Development Engineer (SysDE),", "Automation Engineer"]),
     (540, 124, ["IT Support Engineer, Data Center Technician,", "Network Engineer"]),

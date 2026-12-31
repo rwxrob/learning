@@ -61,8 +61,8 @@
 <text x="512.00" y="393" font-size="15" text-anchor="middle" textLength="82.52" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)" font-weight="bold">Kubernetes</text>
 <text x="512.00" y="410.0" font-size="11" text-anchor="middle" textLength="253.11" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)">Containers and clusters: deploy, scale, and recover.</text>
 <text x="512.00" y="423.5" font-size="11" text-anchor="middle" textLength="287.35" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)">Build clusters by hand with kubeadm, then with Kubespray.</text>
-<text x="396.00" y="477" font-size="15" text-anchor="middle" textLength="83.33" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)" font-weight="bold">Automation</text>
-<text x="396.00" y="494.0" font-size="11" text-anchor="middle" textLength="377.82" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)">Ansible, OpenTofu (Terraform) and Helm: build and rebuild the lab from code.</text>
+<text x="396.00" y="477" font-size="15" text-anchor="middle" textLength="175.84" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)" font-weight="bold">Automation with Ansible</text>
+<text x="396.00" y="494.0" font-size="11" text-anchor="middle" textLength="523.33" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)">Ansible configures the machines, plus OpenTofu (Terraform) and Helm: build and rebuild the lab from code.</text>
 <text x="396.00" y="507.5" font-size="11" text-anchor="middle" textLength="215.84" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)">Do each step by hand first, then automate it.</text>
 <text x="396.00" y="561" font-size="15" text-anchor="middle" textLength="72.51" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)" font-weight="bold">Home Lab</text>
 <text x="396.00" y="578.0" font-size="11" text-anchor="middle" textLength="585.70" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)">Starts as a terminal on the machine you have (WSL2 preferred for GPU access, or a Mac), then grows into a garage lab.</text>
@@ -72,9 +72,11 @@
 <text x="756.00" y="119.5" font-size="11" text-anchor="start" textLength="128.39" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)">AI Infrastructure Engineer,</text>
 <text x="756.00" y="133.5" font-size="11" text-anchor="start" textLength="205.43" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)">Senior Automation Infrastructure Engineer</text>
 <text x="756.00" y="225.5" font-size="11" text-anchor="start" textLength="190.13" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)">MLOps Engineer, AI Platform Engineer</text>
-<text x="756.00" y="301.5" font-size="11" text-anchor="start" textLength="212.13" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)">Site Reliability Engineer, DevOps Engineer,</text>
-<text x="756.00" y="315.5" font-size="11" text-anchor="start" textLength="207.25" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)">Observability Engineer, Release Engineer,</text>
-<text x="756.00" y="329.5" font-size="11" text-anchor="start" textLength="177.26" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)">Microservices Application Developer</text>
+<text x="756.00" y="287.5" font-size="11" text-anchor="start" textLength="152.21" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)">Site Reliability Engineer (SRE),</text>
+<text x="756.00" y="301.5" font-size="11" text-anchor="start" textLength="206.63" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)">DevOps Engineer, Observability Engineer,</text>
+<text x="756.00" y="315.5" font-size="11" text-anchor="start" textLength="90.49" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)">Release Engineer,</text>
+<text x="756.00" y="329.5" font-size="11" text-anchor="start" textLength="180.32" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)">Microservices Application Developer,</text>
+<text x="756.00" y="343.5" font-size="11" text-anchor="start" textLength="191.34" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)">Software Development Engineer (SDE)</text>
 <text x="756.00" y="391.5" font-size="11" text-anchor="start" textLength="111.25" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)">HPC Cluster Engineer,</text>
 <text x="756.00" y="405.5" font-size="11" text-anchor="start" textLength="130.22" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)">HPC Operations Engineer,</text>
 <text x="756.00" y="419.5" font-size="11" text-anchor="start" textLength="169.96" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)">Platform Engineer, Cloud Engineer</text>

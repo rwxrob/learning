@@ -9,7 +9,7 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 1166.0 701.8] /Contents 4 0 R /Resources << /Font << /F1 5 0 R /F2 6 0 R /F3 7 0 R >> >> >>
 endobj
 4 0 obj
-<< /Length 8859 >>
+<< /Length 9076 >>
 stream
 0.07 0.09 0.13 rg 0 0 1166.0 701.8 re f
 1 0 0 1 53.0 31.9 cm
@@ -120,9 +120,9 @@ BT /F1 11 Tf 1 0 0 1 385.44 280.00 Tm (Containers and clusters: deploy, scale, a
 0.94 0.95 0.97 rg
 BT /F1 11 Tf 1 0 0 1 368.32 266.50 Tm (Build clusters by hand with kubeadm, then with Kubespray.) Tj ET
 0.94 0.95 0.97 rg
-BT /F2 15 Tf 1 0 0 1 354.34 213.00 Tm (Automation) Tj ET
+BT /F2 15 Tf 1 0 0 1 308.08 213.00 Tm (Automation with Ansible) Tj ET
 0.94 0.95 0.97 rg
-BT /F1 11 Tf 1 0 0 1 207.09 196.00 Tm (Ansible, OpenTofu \(Terraform\) and Helm: build and rebuild the lab from code.) Tj ET
+BT /F1 11 Tf 1 0 0 1 134.34 196.00 Tm (Ansible configures the machines, plus OpenTofu \(Terraform\) and Helm: build and rebuild the lab from code.) Tj ET
 0.94 0.95 0.97 rg
 BT /F1 11 Tf 1 0 0 1 288.08 182.50 Tm (Do each step by hand first, then automate it.) Tj ET
 0.94 0.95 0.97 rg
@@ -142,11 +142,15 @@ BT /F1 11 Tf 1 0 0 1 756.00 556.50 Tm (Senior Automation Infrastructure Engineer
 0.94 0.95 0.97 rg
 BT /F1 11 Tf 1 0 0 1 756.00 464.50 Tm (MLOps Engineer, AI Platform Engineer) Tj ET
 0.94 0.95 0.97 rg
-BT /F1 11 Tf 1 0 0 1 756.00 388.50 Tm (Site Reliability Engineer, DevOps Engineer,) Tj ET
+BT /F1 11 Tf 1 0 0 1 756.00 402.50 Tm (Site Reliability Engineer \(SRE\),) Tj ET
 0.94 0.95 0.97 rg
-BT /F1 11 Tf 1 0 0 1 756.00 374.50 Tm (Observability Engineer, Release Engineer,) Tj ET
+BT /F1 11 Tf 1 0 0 1 756.00 388.50 Tm (DevOps Engineer, Observability Engineer,) Tj ET
 0.94 0.95 0.97 rg
-BT /F1 11 Tf 1 0 0 1 756.00 360.50 Tm (Microservices Application Developer) Tj ET
+BT /F1 11 Tf 1 0 0 1 756.00 374.50 Tm (Release Engineer,) Tj ET
+0.94 0.95 0.97 rg
+BT /F1 11 Tf 1 0 0 1 756.00 360.50 Tm (Microservices Application Developer,) Tj ET
+0.94 0.95 0.97 rg
+BT /F1 11 Tf 1 0 0 1 756.00 346.50 Tm (Software Development Engineer \(SDE\)) Tj ET
 0.94 0.95 0.97 rg
 BT /F1 11 Tf 1 0 0 1 756.00 298.50 Tm (HPC Cluster Engineer,) Tj ET
 0.94 0.95 0.97 rg
@@ -182,12 +186,12 @@ xref
 0000000058 00000 n 
 0000000115 00000 n 
 0000000266 00000 n 
-0000009177 00000 n 
-0000009274 00000 n 
-0000009376 00000 n 
-0000009481 00000 n 
+0000009394 00000 n 
+0000009491 00000 n 
+0000009593 00000 n 
+0000009698 00000 n 
 trailer
 << /Size 9 /Root 1 0 R /Info 8 0 R >>
 startxref
-9539
+9756
 %%EOF
