@@ -69,18 +69,18 @@
 <text x="396.00" y="609" font-size="15" text-anchor="middle" textLength="483.45" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)" font-weight="bold">Agentic Terminal Velocity and the Linux Command Line Field Guide</text>
 <text x="396.00" y="626.0" font-size="11" text-anchor="middle" textLength="426.17" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)">Course: AI agents teach the terminal, and you read each pipeline before you approve it.</text>
 <text x="396.00" y="639.5" font-size="11" text-anchor="middle" textLength="511.14" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)">Reference: the field guide explains each command, so you can follow the agent and write better prompts.</text>
-<text x="756.00" y="119.5" font-size="11" text-anchor="start" textLength="126.56" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)">AI infrastructure engineer,</text>
-<text x="756.00" y="133.5" font-size="11" text-anchor="start" textLength="200.53" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)">senior automation infrastructure engineer</text>
-<text x="756.00" y="225.5" font-size="11" text-anchor="start" textLength="186.47" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)">MLOps engineer, AI platform engineer</text>
-<text x="756.00" y="294.5" font-size="11" text-anchor="start" textLength="181.56" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)">Observability: site reliability engineer,</text>
-<text x="756.00" y="308.5" font-size="11" text-anchor="start" textLength="106.99" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)">observability engineer</text>
-<text x="756.00" y="322.5" font-size="11" text-anchor="start" textLength="209.69" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)">CI/CD: DevOps engineer, release engineer</text>
-<text x="756.00" y="336.5" font-size="11" text-anchor="start" textLength="208.47" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)">Queues: backend / microservices engineer</text>
-<text x="756.00" y="398.5" font-size="11" text-anchor="start" textLength="206.62" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)">Slurm: HPC cluster or operations engineer</text>
-<text x="756.00" y="412.5" font-size="11" text-anchor="start" textLength="190.15" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)">Kubernetes: platform or cloud engineer</text>
-<text x="756.00" y="482.5" font-size="11" text-anchor="start" textLength="201.12" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)">Systems development engineer (SysDE),</text>
-<text x="756.00" y="496.5" font-size="11" text-anchor="start" textLength="100.28" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)">automation engineer</text>
-<text x="756.00" y="598.5" font-size="11" text-anchor="start" textLength="195.04" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)">Entry: IT support, data center technician</text>
-<text x="756.00" y="612.5" font-size="11" text-anchor="start" textLength="182.17" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)">Side route: network engineer (CCNA)</text>
+<text x="756.00" y="119.5" font-size="11" text-anchor="start" textLength="128.39" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)">AI Infrastructure Engineer,</text>
+<text x="756.00" y="133.5" font-size="11" text-anchor="start" textLength="205.43" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)">Senior Automation Infrastructure Engineer</text>
+<text x="756.00" y="225.5" font-size="11" text-anchor="start" textLength="190.13" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)">MLOps Engineer, AI Platform Engineer</text>
+<text x="756.00" y="301.5" font-size="11" text-anchor="start" textLength="212.13" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)">Site Reliability Engineer, DevOps Engineer,</text>
+<text x="756.00" y="315.5" font-size="11" text-anchor="start" textLength="207.25" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)">Observability Engineer, Release Engineer,</text>
+<text x="756.00" y="329.5" font-size="11" text-anchor="start" textLength="177.26" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)">Microservices Application Developer</text>
+<text x="756.00" y="391.5" font-size="11" text-anchor="start" textLength="111.25" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)">HPC Cluster Engineer,</text>
+<text x="756.00" y="405.5" font-size="11" text-anchor="start" textLength="130.22" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)">HPC Operations Engineer,</text>
+<text x="756.00" y="419.5" font-size="11" text-anchor="start" textLength="169.96" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)">Platform Engineer, Cloud Engineer</text>
+<text x="756.00" y="482.5" font-size="11" text-anchor="start" textLength="204.17" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)">Systems Development Engineer (SysDE),</text>
+<text x="756.00" y="496.5" font-size="11" text-anchor="start" textLength="102.72" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)">Automation Engineer</text>
+<text x="756.00" y="598.5" font-size="11" text-anchor="start" textLength="223.16" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)">IT Support Engineer, Data Center Technician,</text>
+<text x="756.00" y="612.5" font-size="11" text-anchor="start" textLength="87.42" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)">Network Engineer</text>
 </g>
 </svg>

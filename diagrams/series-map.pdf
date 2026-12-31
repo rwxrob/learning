@@ -9,7 +9,7 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 1166.0 701.8] /Contents 4 0 R /Resources << /Font << /F1 5 0 R /F2 6 0 R /F3 7 0 R >> >> >>
 endobj
 4 0 obj
-<< /Length 8902 >>
+<< /Length 8859 >>
 stream
 0.07 0.09 0.13 rg 0 0 1166.0 701.8 re f
 1 0 0 1 53.0 31.9 cm
@@ -136,31 +136,31 @@ BT /F1 11 Tf 1 0 0 1 182.91 64.00 Tm (Course: AI agents teach the terminal, and 
 0.94 0.95 0.97 rg
 BT /F1 11 Tf 1 0 0 1 140.43 50.50 Tm (Reference: the field guide explains each command, so you can follow the agent and write better prompts.) Tj ET
 0.94 0.95 0.97 rg
-BT /F1 11 Tf 1 0 0 1 756.00 570.50 Tm (AI infrastructure engineer,) Tj ET
+BT /F1 11 Tf 1 0 0 1 756.00 570.50 Tm (AI Infrastructure Engineer,) Tj ET
 0.94 0.95 0.97 rg
-BT /F1 11 Tf 1 0 0 1 756.00 556.50 Tm (senior automation infrastructure engineer) Tj ET
+BT /F1 11 Tf 1 0 0 1 756.00 556.50 Tm (Senior Automation Infrastructure Engineer) Tj ET
 0.94 0.95 0.97 rg
-BT /F1 11 Tf 1 0 0 1 756.00 464.50 Tm (MLOps engineer, AI platform engineer) Tj ET
+BT /F1 11 Tf 1 0 0 1 756.00 464.50 Tm (MLOps Engineer, AI Platform Engineer) Tj ET
 0.94 0.95 0.97 rg
-BT /F1 11 Tf 1 0 0 1 756.00 395.50 Tm (Observability: site reliability engineer,) Tj ET
+BT /F1 11 Tf 1 0 0 1 756.00 388.50 Tm (Site Reliability Engineer, DevOps Engineer,) Tj ET
 0.94 0.95 0.97 rg
-BT /F1 11 Tf 1 0 0 1 756.00 381.50 Tm (observability engineer) Tj ET
+BT /F1 11 Tf 1 0 0 1 756.00 374.50 Tm (Observability Engineer, Release Engineer,) Tj ET
 0.94 0.95 0.97 rg
-BT /F1 11 Tf 1 0 0 1 756.00 367.50 Tm (CI/CD: DevOps engineer, release engineer) Tj ET
+BT /F1 11 Tf 1 0 0 1 756.00 360.50 Tm (Microservices Application Developer) Tj ET
 0.94 0.95 0.97 rg
-BT /F1 11 Tf 1 0 0 1 756.00 353.50 Tm (Queues: backend / microservices engineer) Tj ET
+BT /F1 11 Tf 1 0 0 1 756.00 298.50 Tm (HPC Cluster Engineer,) Tj ET
 0.94 0.95 0.97 rg
-BT /F1 11 Tf 1 0 0 1 756.00 291.50 Tm (Slurm: HPC cluster or operations engineer) Tj ET
+BT /F1 11 Tf 1 0 0 1 756.00 284.50 Tm (HPC Operations Engineer,) Tj ET
 0.94 0.95 0.97 rg
-BT /F1 11 Tf 1 0 0 1 756.00 277.50 Tm (Kubernetes: platform or cloud engineer) Tj ET
+BT /F1 11 Tf 1 0 0 1 756.00 270.50 Tm (Platform Engineer, Cloud Engineer) Tj ET
 0.94 0.95 0.97 rg
-BT /F1 11 Tf 1 0 0 1 756.00 207.50 Tm (Systems development engineer \(SysDE\),) Tj ET
+BT /F1 11 Tf 1 0 0 1 756.00 207.50 Tm (Systems Development Engineer \(SysDE\),) Tj ET
 0.94 0.95 0.97 rg
-BT /F1 11 Tf 1 0 0 1 756.00 193.50 Tm (automation engineer) Tj ET
+BT /F1 11 Tf 1 0 0 1 756.00 193.50 Tm (Automation Engineer) Tj ET
 0.94 0.95 0.97 rg
-BT /F1 11 Tf 1 0 0 1 756.00 91.50 Tm (Entry: IT support, data center technician) Tj ET
+BT /F1 11 Tf 1 0 0 1 756.00 91.50 Tm (IT Support Engineer, Data Center Technician,) Tj ET
 0.94 0.95 0.97 rg
-BT /F1 11 Tf 1 0 0 1 756.00 77.50 Tm (Side route: network engineer \(CCNA\)) Tj ET
+BT /F1 11 Tf 1 0 0 1 756.00 77.50 Tm (Network Engineer) Tj ET
 endstream
 endobj
 5 0 obj
@@ -182,12 +182,12 @@ xref
 0000000058 00000 n 
 0000000115 00000 n 
 0000000266 00000 n 
-0000009220 00000 n 
-0000009317 00000 n 
-0000009419 00000 n 
-0000009524 00000 n 
+0000009177 00000 n 
+0000009274 00000 n 
+0000009376 00000 n 
+0000009481 00000 n 
 trailer
 << /Size 9 /Root 1 0 R /Info 8 0 R >>
 startxref
-9582
+9539
 %%EOF
