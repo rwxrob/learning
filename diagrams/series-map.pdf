@@ -9,7 +9,7 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 1166.0 701.8] /Contents 4 0 R /Resources << /Font << /F1 5 0 R /F2 6 0 R /F3 7 0 R >> >> >>
 endobj
 4 0 obj
-<< /Length 8999 >>
+<< /Length 8902 >>
 stream
 0.07 0.09 0.13 rg 0 0 1166.0 701.8 re f
 1 0 0 1 53.0 31.9 cm
@@ -136,8 +136,6 @@ BT /F1 11 Tf 1 0 0 1 182.91 64.00 Tm (Course: AI agents teach the terminal, and 
 0.94 0.95 0.97 rg
 BT /F1 11 Tf 1 0 0 1 140.43 50.50 Tm (Reference: the field guide explains each command, so you can follow the agent and write better prompts.) Tj ET
 0.94 0.95 0.97 rg
-BT /F2 11 Tf 1 0 0 1 756.00 622.00 Tm (Roles that open up at each point) Tj ET
-0.94 0.95 0.97 rg
 BT /F1 11 Tf 1 0 0 1 756.00 570.50 Tm (AI infrastructure engineer,) Tj ET
 0.94 0.95 0.97 rg
 BT /F1 11 Tf 1 0 0 1 756.00 556.50 Tm (senior automation infrastructure engineer) Tj ET
@@ -184,12 +182,12 @@ xref
 0000000058 00000 n 
 0000000115 00000 n 
 0000000266 00000 n 
+0000009220 00000 n 
 0000009317 00000 n 
-0000009414 00000 n 
-0000009516 00000 n 
-0000009621 00000 n 
+0000009419 00000 n 
+0000009524 00000 n 
 trailer
 << /Size 9 /Root 1 0 R /Info 8 0 R >>
 startxref
-9679
+9582
 %%EOF

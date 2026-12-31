@@ -92,7 +92,6 @@ ARROWS = [
 # "Microservices application developer" is not a title the postings use; those jobs are
 # usually just called software engineer, so the Queues line says backend software engineer.
 ROLES_X = 756
-ROLES_HEADER = "Roles that open up at each point"
 ROLES = [  # (y of the row, height of the row, lines of text)
     (78, 90, ["AI infrastructure engineer,", "senior automation infrastructure engineer"]),
     (192, 60, ["MLOps engineer, AI platform engineer"]),
@@ -225,7 +224,6 @@ def make_pdf():
     for box in BOXES:
         for s, size, bold, cx, base in layout_text(box):
             put_text(s, size, bold, cx, base)
-    put_text(ROLES_HEADER, 11, True, ROLES_X, 68, left=True)
     for ry, rh, lines in ROLES:
         first = ry + (rh - (len(lines) - 1) * ROLES_STEP) / 2 + 3.5
         for i, line in enumerate(lines):
@@ -297,7 +295,6 @@ def make_svg():
     for box in BOXES:
         for text, size, bold, cx, base in layout_text(box):
             put(text, size, bold, cx, base)
-    put(ROLES_HEADER, 11, True, ROLES_X, 68, left=True)
     for ry, rh, lines in ROLES:
         first = ry + (rh - (len(lines) - 1) * ROLES_STEP) / 2 + 3.5
         for i, line in enumerate(lines):
