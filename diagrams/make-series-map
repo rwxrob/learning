@@ -19,8 +19,12 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 # A whitespace border on every side, 5% of the width and of the height. The layout below is
 # drawn inside it, so the whole page is a little bigger than W by H.
 PAD = 0.05
-PAD_X, PAD_Y = round(W * PAD, 2), round(H * PAD, 2)
-CW, CH = round(W + 2 * PAD_X, 2), round(H + 2 * PAD_Y, 2)
+# There is no title or subtitle above the first row, so the empty space they used (TOP) is
+# trimmed from the top. That leaves the same gap above the diagram as below it.
+TOP = 52
+HP = H - TOP  # the height of what is drawn, once the top is trimmed
+PAD_X, PAD_Y = round(W * PAD, 2), round(HP * PAD, 2)
+CW, CH = round(W + 2 * PAD_X, 2), round(HP + 2 * PAD_Y, 2)
 
 # Colors (red, green, blue from 0 to 1). A dark theme: dark background, dark tinted
 # boxes and light text, all with strong contrast.
@@ -101,7 +105,6 @@ ROLES = [  # (y of the row, height of the row, lines of text)
 ROLES_STEP = 14  # distance between lines in the roles column
 
 TITLE = "How the series fit together"
-SUBTITLE = "Start at the bottom and work up. Each box is its own series."
 ALT = ("Diagram of layers. At the bottom is Home Lab, which starts as a terminal on the "
        "machine you have (WSL2 preferred, or a Mac) and grows into a garage lab of "
        "refurbished PCs. Inside it sits one box: Agentic Terminal Velocity (a course where "
@@ -222,8 +225,6 @@ def make_pdf():
     for box in BOXES:
         for s, size, bold, cx, base in layout_text(box):
             put_text(s, size, bold, cx, base)
-    put_text(TITLE, 24, True, W / 2, 42)
-    put_text(SUBTITLE, 12, False, W / 2, 64, color=MUTED)
     put_text(ROLES_HEADER, 11, True, ROLES_X, 68, left=True)
     for ry, rh, lines in ROLES:
         first = ry + (rh - (len(lines) - 1) * ROLES_STEP) / 2 + 3.5
@@ -270,7 +271,7 @@ def make_svg():
          f'font-family="Liberation Sans, Helvetica, Arial, DejaVu Sans, sans-serif">',
          f"<title>{svg_text(TITLE)}</title>", f"<desc>{svg_text(ALT)}</desc>",
          f'<rect width="{CW}" height="{CH}" fill="{rgb(BG)}"/>',
-         f'<g transform="translate({PAD_X},{PAD_Y})">']  # everything else sits inside the border
+         f'<g transform="translate({PAD_X},{round(PAD_Y - TOP, 2)})">']  # everything else sits inside the border
     for x, y, w, h, fill, *_ in BOXES:
         s.append(f'<rect x="{x}" y="{y}" width="{w}" height="{h}" rx="10" ry="10" '
                  f'fill="{rgb(fill)}" stroke="{rgb(LINE)}" stroke-width="1.5"/>')
@@ -296,8 +297,6 @@ def make_svg():
     for box in BOXES:
         for text, size, bold, cx, base in layout_text(box):
             put(text, size, bold, cx, base)
-    put(TITLE, 24, True, W / 2, 42)
-    put(SUBTITLE, 12, False, W / 2, 64, color=MUTED)
     put(ROLES_HEADER, 11, True, ROLES_X, 68, left=True)
     for ry, rh, lines in ROLES:
         first = ry + (rh - (len(lines) - 1) * ROLES_STEP) / 2 + 3.5
