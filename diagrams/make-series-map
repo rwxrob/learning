@@ -1,0 +1,276 @@
+#!/usr/bin/env python3
+"""Draw the series map as a vector PDF and an SVG, from one layout.
+
+Uses only the Python standard library. Run it from anywhere:
+
+    diagrams/make-series-map
+
+It writes series-map.pdf and series-map.svg next to this script. The PDF uses
+the built-in Helvetica fonts, so nothing is embedded and nothing is a bitmap.
+To change the diagram, edit BOXES and ARROWS below and run it again.
+"""
+
+import os
+
+W, H = 792, 706  # points, a little taller than US Letter landscape. y below counts from the top.
+HERE = os.path.dirname(os.path.abspath(__file__))
+
+# Colors (red, green, blue from 0 to 1). A dark theme: dark background, dark tinted
+# boxes and light text, all with strong contrast.
+BG = (0.07, 0.09, 0.13)
+FOUNDATION = (0.14, 0.25, 0.38)
+LAB = (0.14, 0.31, 0.22)
+SERIES = (0.38, 0.26, 0.10)
+INK = (0.94, 0.95, 0.97)
+MUTED = (0.72, 0.76, 0.82)
+LINE = (0.62, 0.68, 0.76)
+ARROW = (0.82, 0.86, 0.92)
+
+# Seven layers, top to bottom. Each box: x, y, width, height, fill, title, description lines.
+CAPSTONE = LAB  # the capstone reuses the lab's green so the top layer stands apart from the series
+AI = (0.27, 0.20, 0.40)  # purple: AI assistance cuts across everything below it
+BOXES = [
+    (60, 78, 672, 90, CAPSTONE, "Capstone: an HPC AI/ML automation platform",
+     ["An API service that submits work to Slurm and Kubernetes, with a queue, workflows, CI/CD and monitoring.",
+      "Python works directly with the GPUs: NVML, MIG partitioning and health checks.",
+      "Sample role that inspired this skill set: Senior Automation Infrastructure Engineer, NVIDIA (JR2025805):",
+      "Python services, production APIs and Kubernetes systems for hardware engineers, from design to production."]),
+    (60, 192, 672, 60, AI, "AI assistance: skills, MCP servers and local LLMs",
+     ["Agent skills and MCP servers for Kubernetes, Slurm, Prometheus and Git, with ask-first rules.",
+      "Host local LLMs (Ollama, llama.cpp, vLLM) on your own GPU for the agents to use."]),
+    (60, 276, 208, 72, SERIES, "Observability",
+     ["OpenTelemetry, Prometheus and", "Grafana metrics; Elasticsearch", "logs; ServiceNow tickets."]),
+    (292, 276, 208, 72, SERIES, "CI/CD and GitOps",
+     ["GitHub Actions builds and tests,", "Harbor registry stores images,", "Argo CD deploys from Git."]),
+    (524, 276, 208, 72, SERIES, "Queues and workflows",
+     ["Built on Kubernetes: RabbitMQ,", "Kafka, Redis, Argo Workflows,", "Airflow, Temporal"]),
+    (60, 372, 208, 60, SERIES, "Slurm",
+     ["Queues, limits, GPUs,", "and why a job waits"]),
+    (292, 372, 440, 60, SERIES, "Kubernetes",
+     ["Containers and clusters: deploy, scale, and recover.",
+      "Build clusters by hand with kubeadm, then with Kubespray."]),
+    (60, 456, 672, 60, LAB, "Automation",
+     ["Ansible, OpenTofu (Terraform) and Helm: build and rebuild the lab from code.",
+      "Do each step by hand first, then automate it."]),
+    # Home Lab is a panel that holds the terminal course: you need a terminal in WSL2 (or on a
+    # Mac) before the course can start, and the lab keeps growing around it afterward.
+    (60, 540, 672, 124, LAB, "Home Lab",
+     ["Starts as a terminal on the machine you have (WSL2 preferred for GPU access, or a Mac), then grows into a garage lab."]),
+    (76, 588, 640, 64, FOUNDATION, "Agentic Terminal Velocity and the Linux Command Line Field Guide",
+     ["Course: AI agents teach the terminal, and you read each pipeline before you approve it.",
+      "Reference: the field guide explains each command, so you can follow the agent and write better prompts."]),
+]
+
+# Each arrow: x1, y1, x2, y2, heads at both ends. The head is at (x2, y2).
+ARROWS = [
+    (396, 538, 396, 518, False),  # Home Lab -> Automation
+    (164, 454, 164, 434, False),  # Automation -> Slurm and Kubernetes
+    (512, 454, 512, 434, False),
+    (164, 370, 164, 350, False),  # Slurm -> Observability
+    (302, 371, 270, 352, False),  # Kubernetes -> Observability (it watches both)
+    (396, 370, 396, 350, False),  # Kubernetes -> CI/CD and GitOps, Queues and workflows
+    (628, 370, 628, 350, False),
+    (164, 274, 164, 254, False),  # Observability, CI/CD and GitOps, Queues and workflows -> AI assistance
+    (396, 274, 396, 254, False),
+    (628, 274, 628, 254, False),
+    (396, 190, 396, 170, False),  # AI assistance -> Capstone
+]
+FOOTER_Y = 692  # baseline of the footer line
+
+TITLE = "How the series fit together"
+SUBTITLE = "Start at the bottom and work up. Each box is its own series."
+FOOTER = "An arrow means: this series builds on the one below it."
+ALT = ("Diagram of layers. At the bottom is Home Lab, which starts as a terminal on the "
+       "machine you have (WSL2 preferred, or a Mac) and grows into a garage lab of "
+       "refurbished PCs. Inside it sits one box: Agentic Terminal Velocity (a course where "
+       "AI agents teach the terminal) and the Linux Command Line Field Guide (the reference "
+       "that explains each command an agent runs), because the course needs a terminal "
+       "to start. Above Home Lab is Automation (Ansible, OpenTofu and Helm). On top "
+       "of Automation are Slurm and Kubernetes (built by hand with kubeadm, then with "
+       "Kubespray). Above them are three series: Observability (OpenTelemetry, "
+       "Prometheus, Grafana, Elasticsearch and ServiceNow, watching both Slurm and "
+       "Kubernetes), CI/CD and GitOps (GitHub Actions, Harbor and Argo CD) and Queues and "
+       "workflows (RabbitMQ, Kafka, Redis, Argo Workflows, Airflow and Temporal), the "
+       "last two built on Kubernetes. Above those is AI assistance: agent skills, MCP "
+       "servers and local LLMs. The top layer is a capstone, an HPC AI/ML automation platform, in "
+       "which Python works directly with the GPUs (NVML, MIG partitioning and health "
+       "checks). It was inspired by a real sample role: the Senior Automation Infrastructure "
+       "Engineer posting at NVIDIA.")
+
+# Helvetica character widths in 1/1000 of the font size, for ASCII 32 to 126.
+HELV = [278, 278, 355, 556, 556, 889, 667, 191, 333, 333, 389, 584, 278, 333, 278, 278,
+        556, 556, 556, 556, 556, 556, 556, 556, 556, 556, 278, 278, 584, 584, 584, 556,
+        1015, 667, 667, 722, 722, 667, 611, 778, 722, 278, 500, 667, 556, 833, 722, 778,
+        667, 778, 722, 667, 611, 722, 667, 944, 667, 667, 611, 278, 278, 278, 469, 556,
+        333, 556, 556, 500, 556, 556, 278, 556, 556, 222, 222, 500, 222, 833, 556, 556,
+        556, 556, 333, 500, 278, 556, 500, 722, 500, 500, 500, 334, 260, 334, 584]
+HELV_BOLD = [278, 333, 474, 556, 556, 889, 722, 238, 333, 333, 389, 584, 278, 333, 278, 278,
+             556, 556, 556, 556, 556, 556, 556, 556, 556, 556, 333, 333, 584, 584, 584, 611,
+             975, 722, 722, 722, 722, 667, 611, 778, 722, 278, 556, 722, 611, 833, 722, 778,
+             667, 778, 722, 667, 611, 722, 667, 944, 667, 667, 611, 333, 278, 333, 584, 556,
+             333, 556, 611, 556, 611, 556, 333, 611, 611, 278, 278, 556, 278, 889, 611, 611,
+             611, 611, 389, 556, 333, 611, 556, 778, 556, 556, 500, 389, 280, 389, 584]
+
+
+def text_width(text, size, bold):
+    table = HELV_BOLD if bold else HELV
+    return sum(table[ord(c) - 32] for c in text) * size / 1000.0
+
+
+def pdf_text(s):
+    return s.replace("\\", "\\\\").replace("(", "\\(").replace(")", "\\)")
+
+
+def svg_text(s):
+    return s.replace("&", "&amp;").replace("<", "&lt;").replace(">", "&gt;")
+
+
+def arrow_parts(x1, y1, x2, y2, both):
+    """Return the line's two ends (pulled back from the heads) and the head triangles."""
+    dx, dy = x2 - x1, y2 - y1
+    length = (dx * dx + dy * dy) ** 0.5
+    ux, uy = dx / length, dy / length
+    head, half = 9.0, 5.5
+    heads = []
+
+    def triangle(tip_x, tip_y, ax, ay):
+        bx, by = tip_x - ax * head, tip_y - ay * head
+        px, py = -ay * half, ax * half
+        return [(tip_x, tip_y), (bx + px, by + py), (bx - px, by - py)]
+
+    heads.append(triangle(x2, y2, ux, uy))
+    lx2, ly2 = x2 - ux * head, y2 - uy * head
+    lx1, ly1 = x1, y1
+    if both:
+        heads.append(triangle(x1, y1, -ux, -uy))
+        lx1, ly1 = x1 + ux * head, y1 + uy * head
+    return (lx1, ly1, lx2, ly2), heads
+
+
+def layout_text(box):
+    """Yield (text, size, bold, center_x, baseline_y) for one box, y from the top."""
+    x, y, w, h, _fill, title, lines = box
+    cx = x + w / 2.0
+    out = [(title, 15, True, cx, y + 21)]
+    first = y + 38
+    for i, line in enumerate(lines):
+        out.append((line, 11, False, cx, first + 13.5 * i))
+    return out
+
+
+def make_pdf():
+    c = []
+
+    def rrect(x, y, w, h, r=10):
+        x0, x1, yt, yb = x, x + w, H - y, H - (y + h)
+        k = r * 0.5523
+        c.append(
+            f"{x0 + r:.2f} {yb:.2f} m {x1 - r:.2f} {yb:.2f} l "
+            f"{x1 - r + k:.2f} {yb:.2f} {x1:.2f} {yb + r - k:.2f} {x1:.2f} {yb + r:.2f} c "
+            f"{x1:.2f} {yt - r:.2f} l "
+            f"{x1:.2f} {yt - r + k:.2f} {x1 - r + k:.2f} {yt:.2f} {x1 - r:.2f} {yt:.2f} c "
+            f"{x0 + r:.2f} {yt:.2f} l "
+            f"{x0 + r - k:.2f} {yt:.2f} {x0:.2f} {yt - r + k:.2f} {x0:.2f} {yt - r:.2f} c "
+            f"{x0:.2f} {yb + r:.2f} l "
+            f"{x0:.2f} {yb + r - k:.2f} {x0 + r - k:.2f} {yb:.2f} {x0 + r:.2f} {yb:.2f} c h")
+
+    def put_text(s, size, bold, cx, baseline, color=INK, italic=False):
+        font = "F2" if bold else ("F3" if italic else "F1")
+        width = text_width(s, size, bold)
+        c.append(f"{color[0]} {color[1]} {color[2]} rg")
+        c.append(f"BT /{font} {size} Tf 1 0 0 1 {cx - width / 2:.2f} {H - baseline:.2f} Tm "
+                 f"({pdf_text(s)}) Tj ET")
+
+    c.append(f"{BG[0]} {BG[1]} {BG[2]} rg 0 0 {W} {H} re f")
+    c.append(f"{LINE[0]} {LINE[1]} {LINE[2]} RG 1.5 w")
+    for box in BOXES:
+        x, y, w, h, fill = box[:5]
+        c.append(f"{fill[0]} {fill[1]} {fill[2]} rg")
+        rrect(x, y, w, h)
+        c.append("B")
+    c.append(f"{ARROW[0]} {ARROW[1]} {ARROW[2]} RG {ARROW[0]} {ARROW[1]} {ARROW[2]} rg 2 w")
+    for x1, y1, x2, y2, both in ARROWS:
+        (lx1, ly1, lx2, ly2), heads = arrow_parts(x1, y1, x2, y2, both)
+        c.append(f"{lx1:.2f} {H - ly1:.2f} m {lx2:.2f} {H - ly2:.2f} l S")
+        for tri in heads:
+            (ax, ay), (bx, by), (cx_, cy_) = tri
+            c.append(f"{ax:.2f} {H - ay:.2f} m {bx:.2f} {H - by:.2f} l {cx_:.2f} {H - cy_:.2f} l h f")
+    for box in BOXES:
+        for s, size, bold, cx, base in layout_text(box):
+            put_text(s, size, bold, cx, base)
+    put_text(TITLE, 24, True, W / 2, 42)
+    put_text(SUBTITLE, 12, False, W / 2, 64, color=MUTED)
+    put_text(FOOTER, 10, False, W / 2, FOOTER_Y, color=MUTED, italic=True)
+
+    stream = "\n".join(c).encode("ascii")
+    objs = [
+        b"<< /Type /Catalog /Pages 2 0 R >>",
+        b"<< /Type /Pages /Kids [3 0 R] /Count 1 >>",
+        (f"<< /Type /Page /Parent 2 0 R /MediaBox [0 0 {W} {H}] /Contents 4 0 R "
+         "/Resources << /Font << /F1 5 0 R /F2 6 0 R /F3 7 0 R >> >> >>").encode("ascii"),
+        b"<< /Length %d >>\nstream\n" % len(stream) + stream + b"\nendstream",
+        b"<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>",
+        b"<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >>",
+        b"<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Oblique /Encoding /WinAnsiEncoding >>",
+        b"<< /Title (" + pdf_text(TITLE).encode("ascii") + b") >>",
+    ]
+    out = bytearray(b"%PDF-1.4\n")
+    offsets = []
+    for i, body in enumerate(objs, 1):
+        offsets.append(len(out))
+        out += b"%d 0 obj\n" % i + body + b"\nendobj\n"
+    xref = len(out)
+    out += b"xref\n0 %d\n0000000000 65535 f \n" % (len(objs) + 1)
+    for off in offsets:
+        out += b"%010d 00000 n \n" % off
+    out += (b"trailer\n<< /Size %d /Root 1 0 R /Info 8 0 R >>\nstartxref\n%d\n%%%%EOF\n"
+            % (len(objs) + 1, xref))
+    return bytes(out)
+
+
+def make_svg():
+    def rgb(col):
+        return "rgb(%d,%d,%d)" % tuple(round(v * 255) for v in col)
+
+    s = [f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" '
+         f'width="{W}" height="{H}" role="img" '
+         f'font-family="Liberation Sans, Helvetica, Arial, DejaVu Sans, sans-serif">',
+         f"<title>{svg_text(TITLE)}</title>", f"<desc>{svg_text(ALT)}</desc>",
+         f'<rect width="{W}" height="{H}" fill="{rgb(BG)}"/>']
+    for x, y, w, h, fill, *_ in BOXES:
+        s.append(f'<rect x="{x}" y="{y}" width="{w}" height="{h}" rx="10" ry="10" '
+                 f'fill="{rgb(fill)}" stroke="{rgb(LINE)}" stroke-width="1.5"/>')
+    for x1, y1, x2, y2, both in ARROWS:
+        (lx1, ly1, lx2, ly2), heads = arrow_parts(x1, y1, x2, y2, both)
+        s.append(f'<line x1="{lx1:.2f}" y1="{ly1:.2f}" x2="{lx2:.2f}" y2="{ly2:.2f}" '
+                 f'stroke="{rgb(ARROW)}" stroke-width="2"/>')
+        for tri in heads:
+            pts = " ".join(f"{px:.2f},{py:.2f}" for px, py in tri)
+            s.append(f'<polygon points="{pts}" fill="{rgb(ARROW)}"/>')
+
+    def put(text, size, bold, cx, base, color=INK, italic=False):
+        # textLength pins each line to the width it has in Helvetica, so the text still
+        # fits its box when the viewer falls back to a wider font.
+        width = text_width(text, size, bold)
+        weight = ' font-weight="bold"' if bold else ""
+        style = ' font-style="italic"' if italic else ""
+        s.append(f'<text x="{cx:.2f}" y="{base}" font-size="{size}" text-anchor="middle" '
+                 f'textLength="{width:.2f}" lengthAdjust="spacingAndGlyphs" '
+                 f'fill="{rgb(color)}"{weight}{style}>{svg_text(text)}</text>')
+
+    for box in BOXES:
+        for text, size, bold, cx, base in layout_text(box):
+            put(text, size, bold, cx, base)
+    put(TITLE, 24, True, W / 2, 42)
+    put(SUBTITLE, 12, False, W / 2, 64, color=MUTED)
+    put(FOOTER, 10, False, W / 2, FOOTER_Y, color=MUTED, italic=True)
+    s.append("</svg>")
+    return "\n".join(s) + "\n"
+
+
+if __name__ == "__main__":
+    with open(os.path.join(HERE, "series-map.pdf"), "wb") as f:
+        f.write(make_pdf())
+    with open(os.path.join(HERE, "series-map.svg"), "w", encoding="ascii") as f:
+        f.write(make_svg())
+    print("wrote series-map.pdf and series-map.svg in", HERE)
