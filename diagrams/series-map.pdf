@@ -9,7 +9,7 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 1166.0 701.8] /Contents 4 0 R /Resources << /Font << /F1 5 0 R /F2 6 0 R /F3 7 0 R >> >> >>
 endobj
 4 0 obj
-<< /Length 9173 >>
+<< /Length 9168 >>
 stream
 0.07 0.09 0.13 rg 0 0 1166.0 701.8 re f
 1 0 0 1 53.0 31.9 cm
@@ -122,9 +122,9 @@ BT /F1 11 Tf 1 0 0 1 368.32 266.50 Tm (Build clusters by hand with kubeadm, then
 0.94 0.95 0.97 rg
 BT /F2 15 Tf 1 0 0 1 188.47 213.00 Tm (Automated System Builds and Configuration Management) Tj ET
 0.94 0.95 0.97 rg
-BT /F1 11 Tf 1 0 0 1 201.59 196.00 Tm (OpenTofu \(Terraform\) creates the machines, cloud-init sets them up at first boot) Tj ET
+BT /F1 11 Tf 1 0 0 1 186.02 196.00 Tm (OpenTofu \(Terraform\) creates the machines, cloud-init \(Ubuntu\) or Kickstart \(Red Hat\)) Tj ET
 0.94 0.95 0.97 rg
-BT /F1 11 Tf 1 0 0 1 120.25 182.50 Tm (\(Ubuntu, Red Hat and most cloud images\), and Ansible configures them. Do each step by hand, then automate it.) Tj ET
+BT /F1 11 Tf 1 0 0 1 157.54 182.50 Tm (sets them up from the start, and Ansible configures them. Do each step by hand, then automate it.) Tj ET
 0.94 0.95 0.97 rg
 BT /F2 15 Tf 1 0 0 1 359.75 129.00 Tm (Home Lab) Tj ET
 0.94 0.95 0.97 rg
@@ -186,12 +186,12 @@ xref
 0000000058 00000 n 
 0000000115 00000 n 
 0000000266 00000 n 
-0000009491 00000 n 
-0000009588 00000 n 
-0000009690 00000 n 
-0000009795 00000 n 
+0000009486 00000 n 
+0000009583 00000 n 
+0000009685 00000 n 
+0000009790 00000 n 
 trailer
 << /Size 9 /Root 1 0 R /Info 8 0 R >>
 startxref
-9853
+9848
 %%EOF
