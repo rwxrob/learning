@@ -15,9 +15,9 @@ import os
 W, H = 792, 690  # points, a little taller than US Letter landscape. y below counts from the top.
 HERE = os.path.dirname(os.path.abspath(__file__))
 
-# A whitespace border on every side, 2% of the width and of the height. The layout below is
+# A whitespace border on every side, 5% of the width and of the height. The layout below is
 # drawn inside it, so the whole page is a little bigger than W by H.
-PAD = 0.02
+PAD = 0.05
 PAD_X, PAD_Y = round(W * PAD, 2), round(H * PAD, 2)
 CW, CH = round(W + 2 * PAD_X, 2), round(H + 2 * PAD_Y, 2)
 
