@@ -9,7 +9,7 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 1166.0 743.6] /Contents 4 0 R /Resources << /Font << /F1 5 0 R /F2 6 0 R /F3 7 0 R >> >> >>
 endobj
 4 0 obj
-<< /Length 9961 >>
+<< /Length 10387 >>
 stream
 0.07 0.09 0.13 rg 0 0 1166.0 743.6 re f
 1 0 0 1 53.0 33.8 cm
@@ -156,29 +156,37 @@ BT /F1 11 Tf 1 0 0 1 756.00 440.50 Tm (Site Reliability Engineer \(SRE\),) Tj ET
 0.94 0.95 0.97 rg
 BT /F1 11 Tf 1 0 0 1 756.00 426.50 Tm (DevOps Engineer, Observability Engineer,) Tj ET
 0.94 0.95 0.97 rg
-BT /F1 11 Tf 1 0 0 1 756.00 412.50 Tm (Release Engineer,) Tj ET
+BT /F1 11 Tf 1 0 0 1 756.00 412.50 Tm (Release Engineer, DevSecOps Engineer,) Tj ET
 0.94 0.95 0.97 rg
 BT /F1 11 Tf 1 0 0 1 756.00 398.50 Tm (Microservices Application Developer,) Tj ET
 0.94 0.95 0.97 rg
 BT /F1 11 Tf 1 0 0 1 756.00 384.50 Tm (Software Development Engineer \(SDE\)) Tj ET
 0.94 0.95 0.97 rg
-BT /F1 11 Tf 1 0 0 1 756.00 338.50 Tm (HPC Cluster Engineer,) Tj ET
+BT /F1 11 Tf 1 0 0 1 756.00 345.50 Tm (HPC Cluster Engineer,) Tj ET
 0.94 0.95 0.97 rg
-BT /F1 11 Tf 1 0 0 1 756.00 324.50 Tm (HPC Operations Engineer,) Tj ET
+BT /F1 11 Tf 1 0 0 1 756.00 331.50 Tm (HPC Operations Engineer,) Tj ET
 0.94 0.95 0.97 rg
-BT /F1 11 Tf 1 0 0 1 756.00 310.50 Tm (Platform Engineer, Cloud Engineer,) Tj ET
+BT /F1 11 Tf 1 0 0 1 756.00 317.50 Tm (Platform Engineer, Cloud Engineer,) Tj ET
 0.94 0.95 0.97 rg
-BT /F1 11 Tf 1 0 0 1 756.00 296.50 Tm (Kubernetes Administrator \(CKA\),) Tj ET
+BT /F1 11 Tf 1 0 0 1 756.00 303.50 Tm (Cloud Infrastructure Engineer,) Tj ET
 0.94 0.95 0.97 rg
-BT /F1 11 Tf 1 0 0 1 756.00 282.50 Tm (Kubernetes Developer \(CKAD\)) Tj ET
+BT /F1 11 Tf 1 0 0 1 756.00 289.50 Tm (Kubernetes Administrator \(CKA\),) Tj ET
 0.94 0.95 0.97 rg
-BT /F1 11 Tf 1 0 0 1 756.00 221.50 Tm (Systems Development Engineer \(SysDE\),) Tj ET
+BT /F1 11 Tf 1 0 0 1 756.00 275.50 Tm (Kubernetes Developer \(CKAD\)) Tj ET
 0.94 0.95 0.97 rg
-BT /F1 11 Tf 1 0 0 1 756.00 207.50 Tm (Automation Engineer) Tj ET
+BT /F1 11 Tf 1 0 0 1 756.00 242.50 Tm (Systems Development Engineer \(SysDE\),) Tj ET
+0.94 0.95 0.97 rg
+BT /F1 11 Tf 1 0 0 1 756.00 228.50 Tm (Automation Engineer,) Tj ET
+0.94 0.95 0.97 rg
+BT /F1 11 Tf 1 0 0 1 756.00 214.50 Tm (Infrastructure as Code Engineer,) Tj ET
+0.94 0.95 0.97 rg
+BT /F1 11 Tf 1 0 0 1 756.00 200.50 Tm (Terraform Engineer,) Tj ET
+0.94 0.95 0.97 rg
+BT /F1 11 Tf 1 0 0 1 756.00 186.50 Tm (Red Hat Certified Engineer \(RHCE\)) Tj ET
 0.94 0.95 0.97 rg
 BT /F1 11 Tf 1 0 0 1 756.00 98.50 Tm (IT Support Engineer, Data Center Technician,) Tj ET
 0.94 0.95 0.97 rg
-BT /F1 11 Tf 1 0 0 1 756.00 84.50 Tm (Network Engineer) Tj ET
+BT /F1 11 Tf 1 0 0 1 756.00 84.50 Tm (Network Engineer, Linux Systems Administrator) Tj ET
 endstream
 endobj
 5 0 obj
@@ -200,12 +208,12 @@ xref
 0000000058 00000 n 
 0000000115 00000 n 
 0000000266 00000 n 
-0000010279 00000 n 
-0000010376 00000 n 
-0000010478 00000 n 
-0000010583 00000 n 
+0000010706 00000 n 
+0000010803 00000 n 
+0000010905 00000 n 
+0000011010 00000 n 
 trailer
 << /Size 9 /Root 1 0 R /Info 8 0 R >>
 startxref
-10641
+11068
 %%EOF

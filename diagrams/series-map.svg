@@ -79,17 +79,21 @@
 <text x="756.00" y="225.5" font-size="11" text-anchor="start" textLength="190.13" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)">MLOps Engineer, AI Platform Engineer</text>
 <text x="756.00" y="287.5" font-size="11" text-anchor="start" textLength="152.21" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)">Site Reliability Engineer (SRE),</text>
 <text x="756.00" y="301.5" font-size="11" text-anchor="start" textLength="206.63" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)">DevOps Engineer, Observability Engineer,</text>
-<text x="756.00" y="315.5" font-size="11" text-anchor="start" textLength="90.49" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)">Release Engineer,</text>
+<text x="756.00" y="315.5" font-size="11" text-anchor="start" textLength="202.37" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)">Release Engineer, DevSecOps Engineer,</text>
 <text x="756.00" y="329.5" font-size="11" text-anchor="start" textLength="180.32" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)">Microservices Application Developer,</text>
 <text x="756.00" y="343.5" font-size="11" text-anchor="start" textLength="191.34" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)">Software Development Engineer (SDE)</text>
-<text x="756.00" y="389.5" font-size="11" text-anchor="start" textLength="111.25" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)">HPC Cluster Engineer,</text>
-<text x="756.00" y="403.5" font-size="11" text-anchor="start" textLength="130.22" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)">HPC Operations Engineer,</text>
-<text x="756.00" y="417.5" font-size="11" text-anchor="start" textLength="173.02" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)">Platform Engineer, Cloud Engineer,</text>
-<text x="756.00" y="431.5" font-size="11" text-anchor="start" textLength="160.16" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)">Kubernetes Administrator (CKA),</text>
-<text x="756.00" y="445.5" font-size="11" text-anchor="start" textLength="150.38" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)">Kubernetes Developer (CKAD)</text>
-<text x="756.00" y="506.5" font-size="11" text-anchor="start" textLength="204.17" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)">Systems Development Engineer (SysDE),</text>
-<text x="756.00" y="520.5" font-size="11" text-anchor="start" textLength="102.72" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)">Automation Engineer</text>
+<text x="756.00" y="382.5" font-size="11" text-anchor="start" textLength="111.25" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)">HPC Cluster Engineer,</text>
+<text x="756.00" y="396.5" font-size="11" text-anchor="start" textLength="130.22" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)">HPC Operations Engineer,</text>
+<text x="756.00" y="410.5" font-size="11" text-anchor="start" textLength="173.02" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)">Platform Engineer, Cloud Engineer,</text>
+<text x="756.00" y="424.5" font-size="11" text-anchor="start" textLength="146.73" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)">Cloud Infrastructure Engineer,</text>
+<text x="756.00" y="438.5" font-size="11" text-anchor="start" textLength="160.16" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)">Kubernetes Administrator (CKA),</text>
+<text x="756.00" y="452.5" font-size="11" text-anchor="start" textLength="150.38" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)">Kubernetes Developer (CKAD)</text>
+<text x="756.00" y="485.5" font-size="11" text-anchor="start" textLength="204.17" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)">Systems Development Engineer (SysDE),</text>
+<text x="756.00" y="499.5" font-size="11" text-anchor="start" textLength="105.78" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)">Automation Engineer,</text>
+<text x="756.00" y="513.5" font-size="11" text-anchor="start" textLength="158.96" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)">Infrastructure as Code Engineer,</text>
+<text x="756.00" y="527.5" font-size="11" text-anchor="start" textLength="98.42" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)">Terraform Engineer,</text>
+<text x="756.00" y="541.5" font-size="11" text-anchor="start" textLength="172.99" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)">Red Hat Certified Engineer (RHCE)</text>
 <text x="756.00" y="629.5" font-size="11" text-anchor="start" textLength="223.16" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)">IT Support Engineer, Data Center Technician,</text>
-<text x="756.00" y="643.5" font-size="11" text-anchor="start" textLength="87.42" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)">Network Engineer</text>
+<text x="756.00" y="643.5" font-size="11" text-anchor="start" textLength="232.90" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)">Network Engineer, Linux Systems Administrator</text>
 </g>
 </svg>

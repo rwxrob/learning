@@ -93,18 +93,23 @@ ARROWS = [
 
 # A column of job titles at the right, one block per row of the diagram, so you can see which
 # roles open up at each point. They are plain titles in title case, separated by commas.
-# "Microservices Application Developer" is not a title the Amazon and NVIDIA postings use;
-# those jobs are usually just called software engineer. The rest do appear in those postings.
+# Most appear in Amazon and NVIDIA postings. Some do not but are common elsewhere:
+# Microservices Application Developer (those jobs are usually just software engineer),
+# Kubernetes Administrator (CKA) and Developer (CKAD), which are certification names,
+# Red Hat Certified Engineer (RHCE), and a few titles other employers use, such as Linux
+# Systems Administrator, Cloud Infrastructure Engineer, DevSecOps Engineer, Infrastructure
+# as Code Engineer and Terraform Engineer.
 ROLES_X = 756
 ROLES = [  # (y of the row, height of the row, lines of text)
     (78, 90, ["AI Infrastructure Engineer,", "Senior Automation Infrastructure Engineer"]),
     (192, 60, ["MLOps Engineer, AI Platform Engineer"]),
-    (276, 72, ["Site Reliability Engineer (SRE),", "DevOps Engineer, Observability Engineer,", "Release Engineer,",
+    (276, 72, ["Site Reliability Engineer (SRE),", "DevOps Engineer, Observability Engineer,", "Release Engineer, DevSecOps Engineer,",
                "Microservices Application Developer,", "Software Development Engineer (SDE)"]),
     (372, 84, ["HPC Cluster Engineer,", "HPC Operations Engineer,", "Platform Engineer, Cloud Engineer,",
-               "Kubernetes Administrator (CKA),", "Kubernetes Developer (CKAD)"]),
-    (480, 60, ["Systems Development Engineer (SysDE),", "Automation Engineer"]),
-    (564, 138, ["IT Support Engineer, Data Center Technician,", "Network Engineer"]),
+               "Cloud Infrastructure Engineer,", "Kubernetes Administrator (CKA),", "Kubernetes Developer (CKAD)"]),
+    (480, 60, ["Systems Development Engineer (SysDE),", "Automation Engineer,", "Infrastructure as Code Engineer,",
+               "Terraform Engineer,", "Red Hat Certified Engineer (RHCE)"]),
+    (564, 138, ["IT Support Engineer, Data Center Technician,", "Network Engineer, Linux Systems Administrator"]),
 ]
 ROLES_STEP = 14  # distance between lines in the roles column
 
