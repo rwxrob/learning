@@ -12,7 +12,7 @@ To change the diagram, edit BOXES and ARROWS below and run it again.
 
 import os
 
-W, H = 792, 706  # points, a little taller than US Letter landscape. y below counts from the top.
+W, H = 792, 690  # points, a little taller than US Letter landscape. y below counts from the top.
 HERE = os.path.dirname(os.path.abspath(__file__))
 
 # Colors (red, green, blue from 0 to 1). A dark theme: dark background, dark tinted
@@ -75,11 +75,9 @@ ARROWS = [
     (628, 274, 628, 254, False),
     (396, 190, 396, 170, False),  # AI assistance -> Capstone
 ]
-FOOTER_Y = 692  # baseline of the footer line
 
 TITLE = "How the series fit together"
 SUBTITLE = "Start at the bottom and work up. Each box is its own series."
-FOOTER = "An arrow means: this series builds on the one below it."
 ALT = ("Diagram of layers. At the bottom is Home Lab, which starts as a terminal on the "
        "machine you have (WSL2 preferred, or a Mac) and grows into a garage lab of "
        "refurbished PCs. Inside it sits one box: Agentic Terminal Velocity (a course where "
@@ -200,7 +198,6 @@ def make_pdf():
             put_text(s, size, bold, cx, base)
     put_text(TITLE, 24, True, W / 2, 42)
     put_text(SUBTITLE, 12, False, W / 2, 64, color=MUTED)
-    put_text(FOOTER, 10, False, W / 2, FOOTER_Y, color=MUTED, italic=True)
 
     stream = "\n".join(c).encode("ascii")
     objs = [
@@ -268,7 +265,6 @@ def make_svg():
             put(text, size, bold, cx, base)
     put(TITLE, 24, True, W / 2, 42)
     put(SUBTITLE, 12, False, W / 2, 64, color=MUTED)
-    put(FOOTER, 10, False, W / 2, FOOTER_Y, color=MUTED, italic=True)
     s.append("</svg>")
     return "\n".join(s) + "\n"
 
