@@ -23,7 +23,7 @@ Each level ends with something to show. Do them in order.
 | 1 | Refurbish one PC: diagnose it, clean it, test memory and the disk, replace parts, set up the firmware, install Linux (Ubuntu or Mint, then a Red Hat family distribution) | Components, firmware, boot process, hardware compatibility | A build log with before and after |
 | 2 | Build a small fleet of 3 to 5 machines on a shelf or rack: label, standardize, plan power and cooling | Cabling, power budget, heat, asset tracking | Photos, a power budget and the inventory |
 | 3 | Networking on real gear: a used managed switch, VLANs, subnets, DHCP and DNS, an OPNsense router and firewall on one refurbished PC (see below), a Linux router for comparison, Ethernet cabling | Fundamentals that the CCNA and every infrastructure role depend on | A network diagram, the router's configuration backup, and the configs that build the rest |
-| 4 | Bare-metal provisioning: PXE boot, automated installs, Ansible, wake-on-LAN, serial console | How machines are installed without a person at the keyboard | One command that rebuilds a machine from nothing |
+| 4 | Bare-metal provisioning: PXE boot, automated installs (cloud-init on Ubuntu, Kickstart on the Red Hat machine), Ansible, wake-on-LAN, serial console | How machines are installed without a person at the keyboard | One command that rebuilds a machine from nothing |
 | 5 | Clusters on physical nodes: Slurm across three or more machines, Kubernetes with `kubeadm`, shared storage such as NFS | Real multi-node scheduling and failure | A cluster that recovers when I pull a power cable or swap a failed disk |
 
 ## Fit with the rest of the series
@@ -91,6 +91,16 @@ The lab's router and firewall is an old PC running OPNsense, a free open-source 
 - Turn off hardware offloading before using intrusion prevention, as OPNsense's guides say.
 - An old PC running 24 hours a day uses more power than a small modern firewall box, so decide how long it stays on.
 
+## One Red Hat family machine, built with Kickstart
+
+The lab assumes at least one machine runs a Red Hat family distribution (Rocky Linux or AlmaLinux, which are free, or RHEL itself), and that it's installed with Kickstart. That makes the lab complete: Ubuntu machines are set up with cloud-init, and the Red Hat machine shows the other half of the automated-install picture. Many HPC clusters run the Red Hat family, so it's worth seeing early.
+
+- **What Kickstart is:** a plain text file of answers to every question the Red Hat family installer (Anaconda) would ask, such as disk layout, packages, users, network and a post-install script. The installer reads it and runs with no one at the keyboard.
+- **How it differs from cloud-init:** Kickstart runs during the install, and cloud-init runs at first boot. Red Hat family cloud images also run cloud-init, so you may meet both.
+- **Where it fits in the levels:** level 1 installs the Red Hat machine by hand, once, so you know what the installer asks. Level 4 rebuilds it from a Kickstart file, delivered by PXE boot or a USB stick, and then Ansible configures it. The proof is the same as level 4's: one command rebuilds the machine from nothing.
+- **It can't be done on Home Lab init.** WSL2 has no installer to automate. Practice first in a virtual machine on any PC, then move to the garage machine. I haven't tested this.
+- **Check before relying on it:** Kickstart's options change between major releases, so read the install guide for the release you choose.
+
 ## Getting hardware
 
 - Business laptop and desktop refreshes (companies retiring PCs that can't run Windows 11), schools, and local e-waste or refurbishing programs. One local program I read about, Triangle Ecycling, gets laptops from retiring businesses. I haven't checked what any program will let an individual take.
@@ -107,6 +117,7 @@ A learn-together series, matching the informal YouTube plan:
 - Subnetting and VLANs on a used switch.
 - Build an OPNsense router from an old PC, then lock yourself out on purpose and recover.
 - PXE boot a machine from nothing.
+- Install Rocky Linux by hand, then write the Kickstart file that does it for you.
 - Pull the plug: failure drills on a physical cluster.
 
 ## Cautions
