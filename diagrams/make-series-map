@@ -62,7 +62,7 @@ BOXES = [
      ["Containers and clusters: deploy, scale, and recover (Helm packages the apps).",
       "Build clusters by hand with kubeadm, then with Kubespray.",
       "Run your own Harbor registry on a VM beside the cluster, so it can start first.",
-      "Three clusters: management (Argo CD, monitoring), test and prod."]),
+      "Three clusters: management (Harbor, Argo CD, monitoring), test and prod."]),
     (60, 480, 672, 60, LAB, "Automated System Builds and Configuration Management",
      ["OpenTofu (Terraform) creates the machines, cloud-init (Ubuntu) or Kickstart (Red Hat)",
       "sets them up from the start, and Ansible configures them. Do each step by hand, then automate it."]),
