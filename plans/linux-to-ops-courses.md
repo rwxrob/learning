@@ -126,7 +126,7 @@ The series teaches three languages, in this order: bash and Python first, and Go
 - **bash** is the shell that everything in the terminal runs in (field guide part 13), and the glue for commands, builds and pipelines. Taught in group 2.
 - **Python** is for real tools, automation and the GPU code in the capstone. All 18 NVIDIA infrastructure postings I read name Python, and the sample role is Python services and production APIs. Taught in group 2.
 - **Go** is taught to write and to read, in group 7, along with Go templates. Most Kubernetes-era tools are written in it, and Helm uses its templates.
-- **The capstone stays in Python,** including the API service. That settles the earlier question of Python or Go for it. Go is taught, but nothing in the capstone has to be built in it.
+- **The capstone can be in Python or Go,** the learner's choice, including the API service and the GPU agent. That settles the earlier question of Python or Go for it. See the capstone plan, `plans/capstone-automation-platform.md`.
 - Read other people's code in every one of these, not only write your own.
 
 ## Where each stage leads
@@ -182,5 +182,5 @@ Anyone who can't yet use a computer comfortably should finish a free or cheap co
 - Do field guide parts 5 (bytes and encodings) and 10 (file forensics) stay in groups 2 and 5, or become optional?
 - Is group 1 still too big? It covers parts 0 to 3 (about 20 steps), plus the first rules for working safely with an agent.
 - Do the hours for group 6 (80 to 120) hold once Ansible, OpenTofu, cloud-init, Kickstart and CI/CD are all in it, or does it split?
-- Now that Go is taught to write, does anything in the capstone get built in it, such as the API service, or does the capstone stay all Python?
+- The capstone can be Python or Go. Does a learner who picks Go get help from the same videos, or does each language need its own version of the capstone walkthrough?
 - How much of group 7 is writing Go and how much is reading it? Is 40 to 60 hours enough for both?
