@@ -124,10 +124,23 @@ Many community colleges are Cisco Networking Academy partners and teach the CCNA
 - Amazon had 16 postings titled "Mechatronic Apprentice I" in my count, which is a mechatronics role, not IT. I didn't look for IT apprenticeships at Amazon specifically, and NVIDIA had no apprentice titles.
 - Registered programs are listed on apprenticeship.gov.
 
+**The electrician branch**
+
+An apprenticeship in the trades, especially an electrician's, can lead toward hardware, electrical engineering and computer engineering work.
+
+1. Finish a registered electrician apprenticeship. Guides describe 4 or 5 years of paid on-the-job work, about 2,000 hours a year, plus classroom time, and then a state or local license.
+2. Work as an electrician, for example a data center electrician, where the work is power and cabling for computer equipment.
+3. To move toward hardware or engineering, work as an electrical or electronics technician, and then usually add a degree.
+
+- BLS says electrical and electronic engineering technologists and technicians typically need an associate's degree, though requirements vary by employer.
+- Amazon and NVIDIA posted no electrician titles in the first results of my search. They do post electrical and hardware engineer jobs: about 64 distinct electrical and hardware engineer titles at Amazon and several at NVIDIA (for example electrical design engineer and board design hardware engineer). In a separate count, 61 of 66 Amazon hardware development and electrical engineer postings mention a degree.
+- So the trade gets you into the field and onto the hardware floor, but the engineer jobs themselves mostly ask for a degree. Treat the step from electrician to engineer as a degree plus the trade experience, not as a promotion.
+- The apprenticeship length and license figures come from training guides, not from a source I checked directly.
+
 **What is not known or is a risk**
 
 - Apprenticeships are more common in the trades than in IT.
-- I have no completion or hiring figures.
+- I have no completion or hiring figures, and none for how often electricians move into engineering.
 
 ## 6. Military experience
 
