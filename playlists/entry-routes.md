@@ -1,6 +1,6 @@
 # Routes into IT
 
-Routes into an IT job: the three routes asked about first, the CCNA route into network engineering, and four more I found along the way (sections 5 to 8). Each has the evidence I found and what is not known. See the [career ladder](sysde-path.md) for where each route lands. Paid bootcamps and job-placement training programs are left out on purpose. See [Left out on purpose](#left-out-on-purpose).
+Routes into an IT job: the three routes asked about first, an associate degree with the CCNA for network work, and three more I found along the way (sections 5 to 7). Each has the evidence I found and what is not known. See the [career ladder](sysde-path.md) for where each route lands. Paid bootcamps and job-placement training programs are left out on purpose. See [Left out on purpose](#left-out-on-purpose).
 
 > Counts are from Amazon's and NVIDIA's public job sites on 2026-12-30, and from the BLS Occupational Outlook Handbook. Postings are not openings, and none of this is outcome data for the people who took each route.
 
@@ -67,12 +67,14 @@ Routes into an IT job: the three routes asked about first, the CCNA route into n
 - Conversion isn't guaranteed, and contract workers often get fewer benefits.
 - I found no verified list of which companies convert contractors most often. It depends on the role and team.
 
-## 4. The CCNA route: start as a network engineer, then branch
+## 4. An associate degree with the CCNA, then a network job, then branch
+
+The two go together. My view is that the CCNA without a degree opens few doors, so I treat them as one route and not two. In the one sample of ads I found, 40 of the 49 that named CCNA said "preferred" (see below), and BLS says network support specialists typically need an associate's degree.
 
 **The steps**
 
-1. Earn the CCNA. It costs $300 and takes about 100 to 140 hours of study. The current exam can be taken until February 2, 2027, and version 2.0 starts February 3, 2027. Confirm on Cisco's page.
-2. Get a network job: NOC technician, junior network administrator or network engineer.
+1. Earn an associate's degree in IT, networking or a related field, often with a co-op or work placement, and the CCNA with it. The CCNA exam costs $300 and takes about 100 to 140 hours of study. The current exam can be taken until February 2, 2027, and version 2.0 starts February 3, 2027. Confirm on Cisco's page.
+2. Get a network or technician job: NOC technician, junior network administrator, network engineer or a technician or support role.
 3. Branch, depending on interest.
 
 **Branches (postings suggest them; none have promotion data)**
@@ -88,7 +90,27 @@ Routes into an IT job: the three routes asked about first, the CCNA route into n
 - One site read 100 US network job ads and found 49 naming CCNA, 40 of them as "preferred". It read 40 help desk ads and none named it.
 - BLS projects network and computer systems administrators to decline 4% by 2035, and network support to grow about 1%.
 - Most pay and conversion claims come from training sites that sell CCNA courses, so check BLS directly.
-- The CCNA can also be combined with an associate degree. See the note in section 6.
+- BLS says network support specialists typically need an associate's degree.
+- Many Amazon data center technician postings say "Associate's degree in a relevant field … or experience in a relevant field", so the degree and experience are often interchangeable there.
+
+**What is not known or is a risk**
+
+- An associate's degree takes longer than a certificate, and I didn't measure outcomes for this route or for people who took the two together.
+- I haven't measured how often the CCNA helps without a degree. The ads I read mostly list it as preferred, not required, which is a weaker claim than "pointless".
+
+**Doing them together at a community college**
+
+Many community colleges are Cisco Networking Academy partners and teach the CCNA courses. Two I found (Stanly and Randolph) offer free course materials and run the labs in Cisco's Packet Tracer simulator and an online lab environment, and Stanly's are fully online.
+
+- **Network hardware isn't the reason to combine them.** Packet Tracer is free through the Networking Academy, and GNS3, EVE-NG and Cisco's free Modeling Labs tier also work. One lab guide says you need a lab, but not a rack of equipment, and that real gear mainly adds cables, ports and console access. The exam does include hands-on simulation questions, so lab practice is needed, just not physical equipment.
+- **Why it can still make sense:**
+  - an instructor, a schedule and a final exam for structure
+  - a Cisco exam discount voucher after finishing the CCNA courses and passing the final (the usual fee is $300)
+  - the associate's degree, which BLS says network support specialists typically need
+  - possible practice with physical equipment and cabling, which matters more for data center and technician jobs than for the exam (not verified for any specific college)
+- **When to study the CCNA on your own:** if you already have a degree, even an unrelated one, a self-study CCNA with free tools costs about $300 for the exam, and you skip two years of tuition. Without any degree, the CCNA alone is a weak ticket, so the associate's degree is the part that matters.
+- **Check in each program:** that it's a Cisco Networking Academy partner and which CCNA version it teaches (the current exam can be taken until February 2, 2027, and version 2.0 starts February 3, 2027), whether it includes an exam voucher or discount, whether labs use any physical equipment, the cost, and whether credits transfer.
+- **Not known:** I haven't checked financial aid or credit transfer, and I found no outcome data for people who took this combination.
 
 ## 5. An employer apprenticeship
 
@@ -107,37 +129,7 @@ Routes into an IT job: the three routes asked about first, the CCNA route into n
 - Apprenticeships are more common in the trades than in IT.
 - I have no completion or hiring figures.
 
-## 6. A community college associate degree
-
-**The steps**
-
-1. Earn an associate's degree in IT, networking or a related field, often with a co-op or work placement.
-2. Move into a technician or support role.
-
-**What the evidence says**
-
-- BLS says network support specialists typically need an associate's degree.
-- Many Amazon data center technician postings say "Associate's degree in a relevant field … or experience in a relevant field", so the degree and experience are often interchangeable.
-
-**What is not known or is a risk**
-
-- It takes longer than a certificate, and I didn't measure outcomes.
-
-**Combining it with the CCNA (route 4)**
-
-Many community colleges are Cisco Networking Academy partners and teach the CCNA courses. Two I found (Stanly and Randolph) offer free course materials and run the labs in Cisco's Packet Tracer simulator and an online lab environment, and Stanly's are fully online.
-
-- **Network hardware isn't the reason to combine them.** Packet Tracer is free through the Networking Academy, and GNS3, EVE-NG and Cisco's free Modeling Labs tier also work. One lab guide says you need a lab, but not a rack of equipment, and that real gear mainly adds cables, ports and console access. The exam does include hands-on simulation questions, so lab practice is needed, just not physical equipment.
-- **Why it can still make sense:**
-  - an instructor, a schedule and a final exam for structure
-  - a Cisco exam discount voucher after finishing the CCNA courses and passing the final (the usual fee is $300)
-  - the associate's degree, which BLS says network support specialists typically need
-  - possible practice with physical equipment and cabling, which matters more for data center and technician jobs than for the exam (not verified for any specific college)
-- **When it isn't worth it:** if you're self-disciplined and want to move fast, a self-study CCNA with free tools costs about $300 for the exam. Two years of tuition only pays off if employers near you ask for the degree.
-- **Check in each program:** that it's a Cisco Networking Academy partner and which CCNA version it teaches (the current exam can be taken until February 2, 2027, and version 2.0 starts February 3, 2027), whether it includes an exam voucher or discount, whether labs use any physical equipment, the cost, and whether credits transfer.
-- **Not known:** I haven't checked financial aid or credit transfer, and I found no outcome data for people who took this combination.
-
-## 7. Military experience
+## 6. Military experience
 
 **The steps**
 
@@ -153,7 +145,9 @@ Many community colleges are Cisco Networking Academy partners and teach the CCNA
 
 - It only applies to people who serve, and I have no data on how veterans move into these roles.
 
-## 8. Self-taught, with public evidence and a network
+## 7. Self-taught, with public evidence and a network
+
+You still need some degree, even an unrelated one. Self-taught covers the skills and the proof, not the paper, and many postings ask for the paper.
 
 **The steps**
 
@@ -170,11 +164,12 @@ Many community colleges are Cisco Networking Academy partners and teach the CCNA
 **What is not known or is a risk**
 
 - I have no outcome numbers for how often it works, and it depends on proof of work.
-- It does not replace a degree where a posting requires one, such as most SDE postings.
+- It does not replace a degree where a posting requires one. 97% of Amazon SDE postings mention a degree, and 47% of SysDE postings do. That means about half of the SysDE postings don't, so an unrelated degree isn't always needed there, but plan on needing one.
+- Data center technician postings often accept experience in place of a degree, so the route is easier there.
 
 ## Note: a cybersecurity degree with certifications included (WGU), plus OSCP
 
-This note combines route 6's idea of a degree with a certification stack, for people aiming at cybersecurity.
+This note combines route 4's idea of a degree with a certification stack, for people aiming at cybersecurity.
 
 **What WGU says it includes**
 
