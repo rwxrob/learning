@@ -6,23 +6,14 @@ endobj
 << /Type /Pages /Kids [3 0 R] /Count 1 >>
 endobj
 3 0 obj
-<< /Type /Page /Parent 2 0 R /MediaBox [0 0 1078.0 816.2] /Contents 4 0 R /Resources << /Font << /F1 5 0 R /F2 6 0 R /F3 7 0 R >> >> >>
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 1078.0 737.0] /Contents 4 0 R /Resources << /Font << /F1 5 0 R /F2 6 0 R /F3 7 0 R >> >> >>
 endobj
 4 0 obj
-<< /Length 15541 >>
+<< /Length 13594 >>
 stream
-0.07 0.09 0.13 rg 0 0 1078.0 816.2 re f
-1 0 0 1 49.0 37.1 cm
+0.07 0.09 0.13 rg 0 0 1078.0 737.0 re f
+1 0 0 1 49.0 33.5 cm
 0.62 0.68 0.76 RG 1.5 w
-0.14 0.25 0.38 rg
-10.00 670.00 m 174.00 670.00 l 179.52 670.00 184.00 674.48 184.00 680.00 c 184.00 722.00 l 184.00 727.52 179.52 732.00 174.00 732.00 c 10.00 732.00 l 4.48 732.00 0.00 727.52 0.00 722.00 c 0.00 680.00 l 0.00 674.48 4.48 670.00 10.00 670.00 c h
-B
-0.38 0.26 0.1 rg
-222.00 670.00 m 386.00 670.00 l 391.52 670.00 396.00 674.48 396.00 680.00 c 396.00 722.00 l 396.00 727.52 391.52 732.00 386.00 732.00 c 222.00 732.00 l 216.48 732.00 212.00 727.52 212.00 722.00 c 212.00 680.00 l 212.00 674.48 216.48 670.00 222.00 670.00 c h
-B
-0.14 0.31 0.22 rg
-434.00 670.00 m 598.00 670.00 l 603.52 670.00 608.00 674.48 608.00 680.00 c 608.00 722.00 l 608.00 727.52 603.52 732.00 598.00 732.00 c 434.00 732.00 l 428.48 732.00 424.00 727.52 424.00 722.00 c 424.00 680.00 l 424.00 674.48 428.48 670.00 434.00 670.00 c h
-B
 0.14 0.25 0.38 rg
 10.00 598.00 m 174.00 598.00 l 179.52 598.00 184.00 602.48 184.00 608.00 c 184.00 650.00 l 184.00 655.52 179.52 660.00 174.00 660.00 c 10.00 660.00 l 4.48 660.00 0.00 655.52 0.00 650.00 c 0.00 608.00 l 0.00 602.48 4.48 598.00 10.00 598.00 c h
 B
@@ -35,17 +26,17 @@ B
 0.14 0.25 0.38 rg
 10.00 526.00 m 174.00 526.00 l 179.52 526.00 184.00 530.48 184.00 536.00 c 184.00 578.00 l 184.00 583.52 179.52 588.00 174.00 588.00 c 10.00 588.00 l 4.48 588.00 0.00 583.52 0.00 578.00 c 0.00 536.00 l 0.00 530.48 4.48 526.00 10.00 526.00 c h
 B
+0.38 0.26 0.1 rg
+222.00 526.00 m 386.00 526.00 l 391.52 526.00 396.00 530.48 396.00 536.00 c 396.00 578.00 l 396.00 583.52 391.52 588.00 386.00 588.00 c 222.00 588.00 l 216.48 588.00 212.00 583.52 212.00 578.00 c 212.00 536.00 l 212.00 530.48 216.48 526.00 222.00 526.00 c h
+B
 0.14 0.31 0.22 rg
-222.00 526.00 m 598.00 526.00 l 603.52 526.00 608.00 530.48 608.00 536.00 c 608.00 578.00 l 608.00 583.52 603.52 588.00 598.00 588.00 c 222.00 588.00 l 216.48 588.00 212.00 583.52 212.00 578.00 c 212.00 536.00 l 212.00 530.48 216.48 526.00 222.00 526.00 c h
+434.00 526.00 m 598.00 526.00 l 603.52 526.00 608.00 530.48 608.00 536.00 c 608.00 578.00 l 608.00 583.52 603.52 588.00 598.00 588.00 c 434.00 588.00 l 428.48 588.00 424.00 583.52 424.00 578.00 c 424.00 536.00 l 424.00 530.48 428.48 526.00 434.00 526.00 c h
 B
 0.14 0.25 0.38 rg
 10.00 454.00 m 174.00 454.00 l 179.52 454.00 184.00 458.48 184.00 464.00 c 184.00 506.00 l 184.00 511.52 179.52 516.00 174.00 516.00 c 10.00 516.00 l 4.48 516.00 0.00 511.52 0.00 506.00 c 0.00 464.00 l 0.00 458.48 4.48 454.00 10.00 454.00 c h
 B
-0.38 0.26 0.1 rg
-222.00 454.00 m 386.00 454.00 l 391.52 454.00 396.00 458.48 396.00 464.00 c 396.00 506.00 l 396.00 511.52 391.52 516.00 386.00 516.00 c 222.00 516.00 l 216.48 516.00 212.00 511.52 212.00 506.00 c 212.00 464.00 l 212.00 458.48 216.48 454.00 222.00 454.00 c h
-B
 0.14 0.31 0.22 rg
-434.00 454.00 m 598.00 454.00 l 603.52 454.00 608.00 458.48 608.00 464.00 c 608.00 506.00 l 608.00 511.52 603.52 516.00 598.00 516.00 c 434.00 516.00 l 428.48 516.00 424.00 511.52 424.00 506.00 c 424.00 464.00 l 424.00 458.48 428.48 454.00 434.00 454.00 c h
+222.00 454.00 m 598.00 454.00 l 603.52 454.00 608.00 458.48 608.00 464.00 c 608.00 506.00 l 608.00 511.52 603.52 516.00 598.00 516.00 c 222.00 516.00 l 216.48 516.00 212.00 511.52 212.00 506.00 c 212.00 464.00 l 212.00 458.48 216.48 454.00 222.00 454.00 c h
 B
 0.14 0.25 0.38 rg
 10.00 382.00 m 174.00 382.00 l 179.52 382.00 184.00 386.48 184.00 392.00 c 184.00 434.00 l 184.00 439.52 179.52 444.00 174.00 444.00 c 10.00 444.00 l 4.48 444.00 0.00 439.52 0.00 434.00 c 0.00 392.00 l 0.00 386.48 4.48 382.00 10.00 382.00 c h
@@ -87,20 +78,16 @@ B
 10.00 14.00 m 970.00 14.00 l 975.52 14.00 980.00 18.48 980.00 24.00 c 980.00 68.00 l 980.00 73.52 975.52 78.00 970.00 78.00 c 10.00 78.00 l 4.48 78.00 0.00 73.52 0.00 68.00 c 0.00 24.00 l 0.00 18.48 4.48 14.00 10.00 14.00 c h
 B
 0.82 0.86 0.92 RG 0.82 0.86 0.92 rg 2 w
-186.00 701.00 m 201.00 701.00 l S
-210.00 701.00 m 201.00 695.50 l 201.00 706.50 l h f
-398.00 701.00 m 413.00 701.00 l S
-422.00 701.00 m 413.00 695.50 l 413.00 706.50 l h f
 186.00 629.00 m 201.00 629.00 l S
 210.00 629.00 m 201.00 623.50 l 201.00 634.50 l h f
 398.00 629.00 m 413.00 629.00 l S
 422.00 629.00 m 413.00 623.50 l 413.00 634.50 l h f
 186.00 557.00 m 201.00 557.00 l S
 210.00 557.00 m 201.00 551.50 l 201.00 562.50 l h f
+398.00 557.00 m 413.00 557.00 l S
+422.00 557.00 m 413.00 551.50 l 413.00 562.50 l h f
 186.00 485.00 m 201.00 485.00 l S
 210.00 485.00 m 201.00 479.50 l 201.00 490.50 l h f
-398.00 485.00 m 413.00 485.00 l S
-422.00 485.00 m 413.00 479.50 l 413.00 490.50 l h f
 186.00 413.00 m 201.00 413.00 l S
 210.00 413.00 m 201.00 407.50 l 201.00 418.50 l h f
 398.00 413.00 m 413.00 413.00 l S
@@ -116,89 +103,71 @@ B
 398.00 125.00 m 413.00 125.00 l S
 422.00 125.00 m 413.00 119.50 l 413.00 130.50 l h f
 0.94 0.95 0.97 rg
-BT /F2 15 Tf 1 0 0 1 26.98 711.00 Tm (1. GED or diploma) Tj ET
+BT /F2 15 Tf 1 0 0 1 26.98 639.00 Tm (1. GED or diploma) Tj ET
 0.94 0.95 0.97 rg
-BT /F1 11 Tf 1 0 0 1 50.43 694.00 Tm (High school level) Tj ET
+BT /F1 11 Tf 1 0 0 1 50.43 622.00 Tm (High school level) Tj ET
 0.94 0.95 0.97 rg
-BT /F1 11 Tf 1 0 0 1 60.51 680.50 Tm (or equivalent) Tj ET
+BT /F1 11 Tf 1 0 0 1 60.51 608.50 Tm (or equivalent) Tj ET
 0.94 0.95 0.97 rg
-BT /F2 15 Tf 1 0 0 1 258.79 711.00 Tm (CompTIA A+) Tj ET
+BT /F2 15 Tf 1 0 0 1 258.79 639.00 Tm (CompTIA A+) Tj ET
 0.94 0.95 0.97 rg
-BT /F1 11 Tf 1 0 0 1 256.32 694.00 Tm (Two exams: Core 1) Tj ET
+BT /F1 11 Tf 1 0 0 1 256.32 622.00 Tm (Two exams: Core 1) Tj ET
 0.94 0.95 0.97 rg
-BT /F1 11 Tf 1 0 0 1 276.79 680.50 Tm (and Core 2) Tj ET
+BT /F1 11 Tf 1 0 0 1 276.79 608.50 Tm (and Core 2) Tj ET
 0.94 0.95 0.97 rg
-BT /F2 15 Tf 1 0 0 1 466.00 711.00 Tm (IT support job) Tj ET
+BT /F2 15 Tf 1 0 0 1 466.00 639.00 Tm (IT support job) Tj ET
 0.94 0.95 0.97 rg
-BT /F1 11 Tf 1 0 0 1 472.90 694.00 Tm (Help desk or data) Tj ET
+BT /F1 11 Tf 1 0 0 1 472.90 622.00 Tm (Help desk or data) Tj ET
 0.94 0.95 0.97 rg
-BT /F1 11 Tf 1 0 0 1 474.43 680.50 Tm (center technician) Tj ET
+BT /F1 11 Tf 1 0 0 1 474.43 608.50 Tm (center technician) Tj ET
 0.94 0.95 0.97 rg
-BT /F2 15 Tf 1 0 0 1 39.48 639.00 Tm (2. Tech degree) Tj ET
+BT /F2 15 Tf 1 0 0 1 39.48 567.00 Tm (2. Tech degree) Tj ET
 0.94 0.95 0.97 rg
-BT /F1 11 Tf 1 0 0 1 61.43 622.00 Tm (Enrolled in a) Tj ET
+BT /F1 11 Tf 1 0 0 1 61.43 550.00 Tm (Enrolled in a) Tj ET
 0.94 0.95 0.97 rg
-BT /F1 11 Tf 1 0 0 1 48.29 608.50 Tm (technical program) Tj ET
+BT /F1 11 Tf 1 0 0 1 48.29 536.50 Tm (technical program) Tj ET
 0.94 0.95 0.97 rg
-BT /F2 15 Tf 1 0 0 1 267.75 639.00 Tm (Internship) Tj ET
+BT /F2 15 Tf 1 0 0 1 267.75 567.00 Tm (Internship) Tj ET
 0.94 0.95 0.97 rg
-BT /F1 11 Tf 1 0 0 1 255.09 622.00 Tm (At a large company,) Tj ET
+BT /F1 11 Tf 1 0 0 1 255.09 550.00 Tm (At a large company,) Tj ET
 0.94 0.95 0.97 rg
-BT /F1 11 Tf 1 0 0 1 244.69 608.50 Tm (applied for a year ahead) Tj ET
+BT /F1 11 Tf 1 0 0 1 244.69 536.50 Tm (applied for a year ahead) Tj ET
 0.94 0.95 0.97 rg
-BT /F2 15 Tf 1 0 0 1 468.91 639.00 Tm (Full-time hire) Tj ET
+BT /F2 15 Tf 1 0 0 1 468.91 567.00 Tm (Full-time hire) Tj ET
 0.94 0.95 0.97 rg
-BT /F1 11 Tf 1 0 0 1 482.37 622.00 Tm (A return offer,) Tj ET
+BT /F1 11 Tf 1 0 0 1 482.37 550.00 Tm (A return offer,) Tj ET
 0.94 0.95 0.97 rg
-BT /F1 11 Tf 1 0 0 1 465.26 608.50 Tm (converted to full time) Tj ET
+BT /F1 11 Tf 1 0 0 1 465.26 536.50 Tm (converted to full time) Tj ET
 0.94 0.95 0.97 rg
-BT /F2 15 Tf 1 0 0 1 27.81 567.00 Tm (3. Staffing agency) Tj ET
+BT /F2 15 Tf 1 0 0 1 27.81 495.00 Tm (3. Staffing agency) Tj ET
 0.94 0.95 0.97 rg
-BT /F1 11 Tf 1 0 0 1 40.64 550.00 Tm (A contract at a client,) Tj ET
+BT /F1 11 Tf 1 0 0 1 40.64 478.00 Tm (A contract at a client,) Tj ET
 0.94 0.95 0.97 rg
-BT /F1 11 Tf 1 0 0 1 44.91 536.50 Tm (often 3 to 6 months) Tj ET
+BT /F1 11 Tf 1 0 0 1 44.91 464.50 Tm (often 3 to 6 months) Tj ET
 0.94 0.95 0.97 rg
-BT /F2 15 Tf 1 0 0 1 328.74 567.00 Tm (Conversion to full time) Tj ET
+BT /F2 15 Tf 1 0 0 1 328.74 495.00 Tm (Conversion to full time) Tj ET
 0.94 0.95 0.97 rg
-BT /F1 11 Tf 1 0 0 1 283.75 550.00 Tm (The client decides whether to make you permanent.) Tj ET
+BT /F1 11 Tf 1 0 0 1 283.75 478.00 Tm (The client decides whether to make you permanent.) Tj ET
 0.94 0.95 0.97 rg
-BT /F2 15 Tf 1 0 0 1 62.00 495.00 Tm (4. CCNA) Tj ET
+BT /F2 15 Tf 1 0 0 1 62.00 423.00 Tm (4. CCNA) Tj ET
 0.94 0.95 0.97 rg
-BT /F1 11 Tf 1 0 0 1 47.97 478.00 Tm ($300 exam, about) Tj ET
+BT /F1 11 Tf 1 0 0 1 47.97 406.00 Tm ($300 exam, about) Tj ET
 0.94 0.95 0.97 rg
-BT /F1 11 Tf 1 0 0 1 50.72 464.50 Tm (100 to 140 hours) Tj ET
+BT /F1 11 Tf 1 0 0 1 50.72 392.50 Tm (100 to 140 hours) Tj ET
 0.94 0.95 0.97 rg
-BT /F2 15 Tf 1 0 0 1 261.08 495.00 Tm (Network job) Tj ET
+BT /F2 15 Tf 1 0 0 1 261.08 423.00 Tm (Network job) Tj ET
 0.94 0.95 0.97 rg
-BT /F1 11 Tf 1 0 0 1 248.98 478.00 Tm (NOC technician, junior) Tj ET
+BT /F1 11 Tf 1 0 0 1 248.98 406.00 Tm (NOC technician, junior) Tj ET
 0.94 0.95 0.97 rg
-BT /F1 11 Tf 1 0 0 1 238.89 464.50 Tm (admin or network engineer) Tj ET
+BT /F1 11 Tf 1 0 0 1 238.89 392.50 Tm (admin or network engineer) Tj ET
 0.94 0.95 0.97 rg
-BT /F2 15 Tf 1 0 0 1 490.16 495.00 Tm (Branch) Tj ET
+BT /F2 15 Tf 1 0 0 1 490.16 423.00 Tm (Branch) Tj ET
 0.94 0.95 0.97 rg
-BT /F1 11 Tf 1 0 0 1 454.87 478.00 Tm (Architect, cloud, security,) Tj ET
+BT /F1 11 Tf 1 0 0 1 454.87 406.00 Tm (Architect, cloud, security,) Tj ET
 0.94 0.95 0.97 rg
-BT /F1 11 Tf 1 0 0 1 450.59 464.50 Tm (automation, HPC networks) Tj ET
+BT /F1 11 Tf 1 0 0 1 450.59 392.50 Tm (automation, HPC networks) Tj ET
 0.94 0.95 0.97 rg
-BT /F2 15 Tf 1 0 0 1 21.57 423.00 Tm (5. Training program) Tj ET
-0.94 0.95 0.97 rg
-BT /F1 11 Tf 1 0 0 1 37.59 406.00 Tm (Per Scholas, Year Up,) Tj ET
-0.94 0.95 0.97 rg
-BT /F1 11 Tf 1 0 0 1 44.01 392.50 Tm (NPower or Apprenti) Tj ET
-0.94 0.95 0.97 rg
-BT /F2 15 Tf 1 0 0 1 256.07 423.00 Tm (Certifications) Tj ET
-0.94 0.95 0.97 rg
-BT /F1 11 Tf 1 0 0 1 252.49 406.00 Tm (CompTIA A+ and the) Tj ET
-0.94 0.95 0.97 rg
-BT /F1 11 Tf 1 0 0 1 248.36 392.50 Tm (Google IT Support cert) Tj ET
-0.94 0.95 0.97 rg
-BT /F2 15 Tf 1 0 0 1 478.49 423.00 Tm (Placement) Tj ET
-0.94 0.95 0.97 rg
-BT /F1 11 Tf 1 0 0 1 464.65 406.00 Tm (An employer partner:) Tj ET
-0.94 0.95 0.97 rg
-BT /F1 11 Tf 1 0 0 1 457.00 392.50 Tm (internship or support job) Tj ET
-0.94 0.95 0.97 rg
-BT /F2 15 Tf 1 0 0 1 31.15 351.00 Tm (6. Apprentice job) Tj ET
+BT /F2 15 Tf 1 0 0 1 31.15 351.00 Tm (5. Apprentice job) Tj ET
 0.94 0.95 0.97 rg
 BT /F1 11 Tf 1 0 0 1 34.53 334.00 Tm (The company hires and) Tj ET
 0.94 0.95 0.97 rg
@@ -208,7 +177,7 @@ BT /F2 15 Tf 1 0 0 1 366.24 351.00 Tm (Regular role) Tj ET
 0.94 0.95 0.97 rg
 BT /F1 11 Tf 1 0 0 1 289.56 334.00 Tm (Finish the program, then move into a regular role.) Tj ET
 0.94 0.95 0.97 rg
-BT /F2 15 Tf 1 0 0 1 21.55 279.00 Tm (7. Associate degree) Tj ET
+BT /F2 15 Tf 1 0 0 1 21.55 279.00 Tm (6. Associate degree) Tj ET
 0.94 0.95 0.97 rg
 BT /F1 11 Tf 1 0 0 1 51.04 262.00 Tm (IT or networking,) Tj ET
 0.94 0.95 0.97 rg
@@ -218,7 +187,7 @@ BT /F2 15 Tf 1 0 0 1 315.39 279.00 Tm (Technician or support role) Tj ET
 0.94 0.95 0.97 rg
 BT /F1 11 Tf 1 0 0 1 305.46 262.00 Tm (Can be combined with the CCNA \(route 4\).) Tj ET
 0.94 0.95 0.97 rg
-BT /F2 15 Tf 1 0 0 1 32.81 207.00 Tm (8. Military IT role) Tj ET
+BT /F2 15 Tf 1 0 0 1 32.81 207.00 Tm (7. Military IT role) Tj ET
 0.94 0.95 0.97 rg
 BT /F1 11 Tf 1 0 0 1 40.65 190.00 Tm (A communications or) Tj ET
 0.94 0.95 0.97 rg
@@ -228,7 +197,7 @@ BT /F2 15 Tf 1 0 0 1 369.99 207.00 Tm (Civilian job) Tj ET
 0.94 0.95 0.97 rg
 BT /F1 11 Tf 1 0 0 1 333.58 190.00 Tm (Technician, support or security.) Tj ET
 0.94 0.95 0.97 rg
-BT /F2 15 Tf 1 0 0 1 44.49 135.00 Tm (9. Self-taught) Tj ET
+BT /F2 15 Tf 1 0 0 1 44.49 135.00 Tm (8. Self-taught) Tj ET
 0.94 0.95 0.97 rg
 BT /F1 11 Tf 1 0 0 1 34.22 118.00 Tm (Linux, code, networking) Tj ET
 0.94 0.95 0.97 rg
@@ -252,25 +221,21 @@ BT /F1 11 Tf 1 0 0 1 209.69 40.00 Tm (Managed service providers and outsourcing 
 0.94 0.95 0.97 rg
 BT /F1 11 Tf 1 0 0 1 270.82 26.50 Tm (Also schools, government, finance and telecom network operations centers \(not checked\).) Tj ET
 0.94 0.95 0.97 rg
-BT /F1 11 Tf 1 0 0 1 648.00 704.50 Tm (48% of Amazon data center technician) Tj ET
+BT /F1 11 Tf 1 0 0 1 648.00 632.50 Tm (48% of Amazon data center technician) Tj ET
 0.94 0.95 0.97 rg
-BT /F1 11 Tf 1 0 0 1 648.00 689.50 Tm (postings name a high school diploma.) Tj ET
+BT /F1 11 Tf 1 0 0 1 648.00 617.50 Tm (postings name a high school diploma.) Tj ET
 0.94 0.95 0.97 rg
-BT /F1 11 Tf 1 0 0 1 648.00 632.50 Tm (63.1% of 2024-25 interns became full-time hires) Tj ET
+BT /F1 11 Tf 1 0 0 1 648.00 560.50 Tm (63.1% of 2024-25 interns became full-time hires) Tj ET
 0.94 0.95 0.97 rg
-BT /F1 11 Tf 1 0 0 1 648.00 617.50 Tm (\(NACE survey of 284 employers\).) Tj ET
+BT /F1 11 Tf 1 0 0 1 648.00 545.50 Tm (\(NACE survey of 284 employers\).) Tj ET
 0.94 0.95 0.97 rg
-BT /F1 11 Tf 1 0 0 1 648.00 560.50 Tm (14% of moves out of contract roles ended in) Tj ET
+BT /F1 11 Tf 1 0 0 1 648.00 488.50 Tm (14% of moves out of contract roles ended in) Tj ET
 0.94 0.95 0.97 rg
-BT /F1 11 Tf 1 0 0 1 648.00 545.50 Tm (a permanent job in 2025, down from 56%.) Tj ET
+BT /F1 11 Tf 1 0 0 1 648.00 473.50 Tm (a permanent job in 2025, down from 56%.) Tj ET
 0.72 0.76 0.82 rg
-BT /F3 11 Tf 1 0 0 1 648.00 488.50 Tm (49 of 100 network job ads named CCNA, 40 as) Tj ET
+BT /F3 11 Tf 1 0 0 1 648.00 416.50 Tm (49 of 100 network job ads named CCNA, 40 as) Tj ET
 0.72 0.76 0.82 rg
-BT /F3 11 Tf 1 0 0 1 648.00 473.50 Tm (preferred \(one site\). No promotion data.) Tj ET
-0.72 0.76 0.82 rg
-BT /F3 11 Tf 1 0 0 1 648.00 416.50 Tm (No published hire rate. Ask each program) Tj ET
-0.72 0.76 0.82 rg
-BT /F3 11 Tf 1 0 0 1 648.00 401.50 Tm (what share of past learners were hired.) Tj ET
+BT /F3 11 Tf 1 0 0 1 648.00 401.50 Tm (preferred \(one site\). No promotion data.) Tj ET
 0.72 0.76 0.82 rg
 BT /F3 11 Tf 1 0 0 1 648.00 344.50 Tm (More common in the trades than in IT.) Tj ET
 0.72 0.76 0.82 rg
@@ -308,12 +273,12 @@ xref
 0000000058 00000 n 
 0000000115 00000 n 
 0000000266 00000 n 
-0000015860 00000 n 
-0000015957 00000 n 
-0000016059 00000 n 
-0000016164 00000 n 
+0000013913 00000 n 
+0000014010 00000 n 
+0000014112 00000 n 
+0000014217 00000 n 
 trailer
 << /Size 9 /Root 1 0 R /Info 8 0 R >>
 startxref
-16209
+14262
 %%EOF

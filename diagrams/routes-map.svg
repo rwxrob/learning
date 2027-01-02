@@ -1,8 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1078.0 816.2" width="100%" height="100%" preserveAspectRatio="xMidYMid meet" role="img" style="background-color:rgb(18,23,33)" font-family="Liberation Sans, Helvetica, Arial, DejaVu Sans, sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1078.0 737.0" width="100%" height="100%" preserveAspectRatio="xMidYMid meet" role="img" style="background-color:rgb(18,23,33)" font-family="Liberation Sans, Helvetica, Arial, DejaVu Sans, sans-serif">
 <title>Routes into IT</title>
-<desc>Diagram of nine routes into an IT job, one row each, with arrows left to right and the main evidence at the right of each row. 1: a GED or diploma, then CompTIA A+, then an IT support job. 2: a technical degree, an internship, then a full-time hire. 3: a staffing agency contract, then conversion to full time. 4: the CCNA, then a network job, then a branch to architect, cloud, security, automation or HPC networking. 5: a training program such as Per Scholas, then certifications, then a placement. 6: an apprentice job, then a regular role. 7: an associate degree, then a technician or support role. 8: a military IT role, then a civilian job. 9: self-taught, then public proof of work, then a referral. Claims with no checked source are drawn dim and in italics. At the bottom, a box says where entry-level IT jobs are. The details are in playlists/entry-routes.md.</desc>
-<rect width="1078.0" height="816.2" fill="rgb(18,23,33)"/>
-<g transform="translate(49.0,37.1)">
+<desc>Diagram of eight routes into an IT job, one row each, with arrows left to right and the main evidence at the right of each row. 1: a GED or diploma, then CompTIA A+, then an IT support job. 2: a technical degree, an internship, then a full-time hire. 3: a staffing agency contract, then conversion to full time. 4: the CCNA, then a network job, then a branch to architect, cloud, security, automation or HPC networking. 5: an apprentice job, then a regular role. 6: an associate degree, then a technician or support role. 7: a military IT role, then a civilian job. 8: self-taught, then public proof of work, then a referral. Claims with no checked source are drawn dim and in italics. At the bottom, a box says where entry-level IT jobs are. The details are in playlists/entry-routes.md.</desc>
+<rect width="1078.0" height="737.0" fill="rgb(18,23,33)"/>
+<g transform="translate(49.0,33.5)">
 <rect x="0" y="10" width="184" height="62" rx="10" ry="10" fill="rgb(36,64,97)" stroke="rgb(158,173,194)" stroke-width="1.5"/>
 <rect x="212" y="10" width="184" height="62" rx="10" ry="10" fill="rgb(97,66,26)" stroke="rgb(158,173,194)" stroke-width="1.5"/>
 <rect x="424" y="10" width="184" height="62" rx="10" ry="10" fill="rgb(36,79,56)" stroke="rgb(158,173,194)" stroke-width="1.5"/>
@@ -15,18 +15,15 @@
 <rect x="212" y="226" width="184" height="62" rx="10" ry="10" fill="rgb(97,66,26)" stroke="rgb(158,173,194)" stroke-width="1.5"/>
 <rect x="424" y="226" width="184" height="62" rx="10" ry="10" fill="rgb(36,79,56)" stroke="rgb(158,173,194)" stroke-width="1.5"/>
 <rect x="0" y="298" width="184" height="62" rx="10" ry="10" fill="rgb(36,64,97)" stroke="rgb(158,173,194)" stroke-width="1.5"/>
-<rect x="212" y="298" width="184" height="62" rx="10" ry="10" fill="rgb(97,66,26)" stroke="rgb(158,173,194)" stroke-width="1.5"/>
-<rect x="424" y="298" width="184" height="62" rx="10" ry="10" fill="rgb(36,79,56)" stroke="rgb(158,173,194)" stroke-width="1.5"/>
+<rect x="212" y="298" width="396" height="62" rx="10" ry="10" fill="rgb(36,79,56)" stroke="rgb(158,173,194)" stroke-width="1.5"/>
 <rect x="0" y="370" width="184" height="62" rx="10" ry="10" fill="rgb(36,64,97)" stroke="rgb(158,173,194)" stroke-width="1.5"/>
 <rect x="212" y="370" width="396" height="62" rx="10" ry="10" fill="rgb(36,79,56)" stroke="rgb(158,173,194)" stroke-width="1.5"/>
 <rect x="0" y="442" width="184" height="62" rx="10" ry="10" fill="rgb(36,64,97)" stroke="rgb(158,173,194)" stroke-width="1.5"/>
 <rect x="212" y="442" width="396" height="62" rx="10" ry="10" fill="rgb(36,79,56)" stroke="rgb(158,173,194)" stroke-width="1.5"/>
 <rect x="0" y="514" width="184" height="62" rx="10" ry="10" fill="rgb(36,64,97)" stroke="rgb(158,173,194)" stroke-width="1.5"/>
-<rect x="212" y="514" width="396" height="62" rx="10" ry="10" fill="rgb(36,79,56)" stroke="rgb(158,173,194)" stroke-width="1.5"/>
-<rect x="0" y="586" width="184" height="62" rx="10" ry="10" fill="rgb(36,64,97)" stroke="rgb(158,173,194)" stroke-width="1.5"/>
-<rect x="212" y="586" width="184" height="62" rx="10" ry="10" fill="rgb(97,66,26)" stroke="rgb(158,173,194)" stroke-width="1.5"/>
-<rect x="424" y="586" width="184" height="62" rx="10" ry="10" fill="rgb(36,79,56)" stroke="rgb(158,173,194)" stroke-width="1.5"/>
-<rect x="0" y="664" width="980" height="64" rx="10" ry="10" fill="rgb(69,51,102)" stroke="rgb(158,173,194)" stroke-width="1.5"/>
+<rect x="212" y="514" width="184" height="62" rx="10" ry="10" fill="rgb(97,66,26)" stroke="rgb(158,173,194)" stroke-width="1.5"/>
+<rect x="424" y="514" width="184" height="62" rx="10" ry="10" fill="rgb(36,79,56)" stroke="rgb(158,173,194)" stroke-width="1.5"/>
+<rect x="0" y="592" width="980" height="64" rx="10" ry="10" fill="rgb(69,51,102)" stroke="rgb(158,173,194)" stroke-width="1.5"/>
 <line x1="186.00" y1="41.00" x2="201.00" y2="41.00" stroke="rgb(209,219,235)" stroke-width="2"/>
 <polygon points="210.00,41.00 201.00,46.50 201.00,35.50" fill="rgb(209,219,235)"/>
 <line x1="398.00" y1="41.00" x2="413.00" y2="41.00" stroke="rgb(209,219,235)" stroke-width="2"/>
@@ -43,18 +40,14 @@
 <polygon points="422.00,257.00 413.00,262.50 413.00,251.50" fill="rgb(209,219,235)"/>
 <line x1="186.00" y1="329.00" x2="201.00" y2="329.00" stroke="rgb(209,219,235)" stroke-width="2"/>
 <polygon points="210.00,329.00 201.00,334.50 201.00,323.50" fill="rgb(209,219,235)"/>
-<line x1="398.00" y1="329.00" x2="413.00" y2="329.00" stroke="rgb(209,219,235)" stroke-width="2"/>
-<polygon points="422.00,329.00 413.00,334.50 413.00,323.50" fill="rgb(209,219,235)"/>
 <line x1="186.00" y1="401.00" x2="201.00" y2="401.00" stroke="rgb(209,219,235)" stroke-width="2"/>
 <polygon points="210.00,401.00 201.00,406.50 201.00,395.50" fill="rgb(209,219,235)"/>
 <line x1="186.00" y1="473.00" x2="201.00" y2="473.00" stroke="rgb(209,219,235)" stroke-width="2"/>
 <polygon points="210.00,473.00 201.00,478.50 201.00,467.50" fill="rgb(209,219,235)"/>
 <line x1="186.00" y1="545.00" x2="201.00" y2="545.00" stroke="rgb(209,219,235)" stroke-width="2"/>
 <polygon points="210.00,545.00 201.00,550.50 201.00,539.50" fill="rgb(209,219,235)"/>
-<line x1="186.00" y1="617.00" x2="201.00" y2="617.00" stroke="rgb(209,219,235)" stroke-width="2"/>
-<polygon points="210.00,617.00 201.00,622.50 201.00,611.50" fill="rgb(209,219,235)"/>
-<line x1="398.00" y1="617.00" x2="413.00" y2="617.00" stroke="rgb(209,219,235)" stroke-width="2"/>
-<polygon points="422.00,617.00 413.00,622.50 413.00,611.50" fill="rgb(209,219,235)"/>
+<line x1="398.00" y1="545.00" x2="413.00" y2="545.00" stroke="rgb(209,219,235)" stroke-width="2"/>
+<polygon points="422.00,545.00 413.00,550.50 413.00,539.50" fill="rgb(209,219,235)"/>
 <text x="92.00" y="31" font-size="15" text-anchor="middle" textLength="130.03" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)" font-weight="bold">1. GED or diploma</text>
 <text x="92.00" y="48.0" font-size="11" text-anchor="middle" textLength="83.14" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)">High school level</text>
 <text x="92.00" y="61.5" font-size="11" text-anchor="middle" textLength="62.98" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)">or equivalent</text>
@@ -87,42 +80,33 @@
 <text x="516.00" y="247" font-size="15" text-anchor="middle" textLength="51.67" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)" font-weight="bold">Branch</text>
 <text x="516.00" y="264.0" font-size="11" text-anchor="middle" textLength="122.27" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)">Architect, cloud, security,</text>
 <text x="516.00" y="277.5" font-size="11" text-anchor="middle" textLength="130.82" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)">automation, HPC networks</text>
-<text x="92.00" y="319" font-size="15" text-anchor="middle" textLength="140.87" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)" font-weight="bold">5. Training program</text>
-<text x="92.00" y="336.0" font-size="11" text-anchor="middle" textLength="108.82" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)">Per Scholas, Year Up,</text>
-<text x="92.00" y="349.5" font-size="11" text-anchor="middle" textLength="95.97" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)">NPower or Apprenti</text>
-<text x="304.00" y="319" font-size="15" text-anchor="middle" textLength="95.85" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)" font-weight="bold">Certifications</text>
-<text x="304.00" y="336.0" font-size="11" text-anchor="middle" textLength="103.03" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)">CompTIA A+ and the</text>
-<text x="304.00" y="349.5" font-size="11" text-anchor="middle" textLength="111.28" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)">Google IT Support cert</text>
-<text x="516.00" y="319" font-size="15" text-anchor="middle" textLength="75.03" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)" font-weight="bold">Placement</text>
-<text x="516.00" y="336.0" font-size="11" text-anchor="middle" textLength="102.71" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)">An employer partner:</text>
-<text x="516.00" y="349.5" font-size="11" text-anchor="middle" textLength="118.00" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)">internship or support job</text>
-<text x="92.00" y="391" font-size="15" text-anchor="middle" textLength="121.69" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)" font-weight="bold">6. Apprentice job</text>
-<text x="92.00" y="408.0" font-size="11" text-anchor="middle" textLength="114.94" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)">The company hires and</text>
-<text x="92.00" y="421.5" font-size="11" text-anchor="middle" textLength="110.65" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)">trains you on real work</text>
-<text x="410.00" y="391" font-size="15" text-anchor="middle" textLength="87.53" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)" font-weight="bold">Regular role</text>
-<text x="410.00" y="408.0" font-size="11" text-anchor="middle" textLength="240.88" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)">Finish the program, then move into a regular role.</text>
-<text x="92.00" y="463" font-size="15" text-anchor="middle" textLength="140.90" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)" font-weight="bold">7. Associate degree</text>
-<text x="92.00" y="480.0" font-size="11" text-anchor="middle" textLength="81.92" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)">IT or networking,</text>
-<text x="92.00" y="493.5" font-size="11" text-anchor="middle" textLength="86.82" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)">often with a co-op</text>
-<text x="410.00" y="463" font-size="15" text-anchor="middle" textLength="189.21" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)" font-weight="bold">Technician or support role</text>
-<text x="410.00" y="480.0" font-size="11" text-anchor="middle" textLength="209.08" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)">Can be combined with the CCNA (route 4).</text>
-<text x="92.00" y="535" font-size="15" text-anchor="middle" textLength="118.38" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)" font-weight="bold">8. Military IT role</text>
-<text x="92.00" y="552.0" font-size="11" text-anchor="middle" textLength="102.70" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)">A communications or</text>
-<text x="92.00" y="565.5" font-size="11" text-anchor="middle" textLength="77.02" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)">IT job in service</text>
-<text x="410.00" y="535" font-size="15" text-anchor="middle" textLength="80.03" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)" font-weight="bold">Civilian job</text>
-<text x="410.00" y="552.0" font-size="11" text-anchor="middle" textLength="152.83" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)">Technician, support or security.</text>
-<text x="92.00" y="607" font-size="15" text-anchor="middle" textLength="95.01" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)" font-weight="bold">9. Self-taught</text>
-<text x="92.00" y="624.0" font-size="11" text-anchor="middle" textLength="115.56" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)">Linux, code, networking</text>
-<text x="92.00" y="637.5" font-size="11" text-anchor="middle" textLength="75.82" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)">and a home lab</text>
-<text x="304.00" y="607" font-size="15" text-anchor="middle" textLength="145.02" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)" font-weight="bold">Public proof of work</text>
-<text x="304.00" y="624.0" font-size="11" text-anchor="middle" textLength="103.93" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)">Repos, write-ups and</text>
-<text x="304.00" y="637.5" font-size="11" text-anchor="middle" textLength="67.87" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)">incident notes</text>
-<text x="516.00" y="607" font-size="15" text-anchor="middle" textLength="66.69" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)" font-weight="bold">A referral</text>
-<text x="516.00" y="624.0" font-size="11" text-anchor="middle" textLength="104.54" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)">People who saw your</text>
-<text x="516.00" y="637.5" font-size="11" text-anchor="middle" textLength="92.31" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)">work introduce you</text>
-<text x="490.00" y="685" font-size="15" text-anchor="middle" textLength="204.24" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)" font-weight="bold">Where entry-level IT jobs are</text>
-<text x="490.00" y="702.0" font-size="11" text-anchor="middle" textLength="560.62" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)">Managed service providers and outsourcing firms employ about 20% to 21% of computer support specialists (BLS).</text>
-<text x="490.00" y="715.5" font-size="11" text-anchor="middle" textLength="438.36" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)">Also schools, government, finance and telecom network operations centers (not checked).</text>
+<text x="92.00" y="319" font-size="15" text-anchor="middle" textLength="121.69" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)" font-weight="bold">5. Apprentice job</text>
+<text x="92.00" y="336.0" font-size="11" text-anchor="middle" textLength="114.94" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)">The company hires and</text>
+<text x="92.00" y="349.5" font-size="11" text-anchor="middle" textLength="110.65" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)">trains you on real work</text>
+<text x="410.00" y="319" font-size="15" text-anchor="middle" textLength="87.53" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)" font-weight="bold">Regular role</text>
+<text x="410.00" y="336.0" font-size="11" text-anchor="middle" textLength="240.88" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)">Finish the program, then move into a regular role.</text>
+<text x="92.00" y="391" font-size="15" text-anchor="middle" textLength="140.90" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)" font-weight="bold">6. Associate degree</text>
+<text x="92.00" y="408.0" font-size="11" text-anchor="middle" textLength="81.92" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)">IT or networking,</text>
+<text x="92.00" y="421.5" font-size="11" text-anchor="middle" textLength="86.82" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)">often with a co-op</text>
+<text x="410.00" y="391" font-size="15" text-anchor="middle" textLength="189.21" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)" font-weight="bold">Technician or support role</text>
+<text x="410.00" y="408.0" font-size="11" text-anchor="middle" textLength="209.08" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)">Can be combined with the CCNA (route 4).</text>
+<text x="92.00" y="463" font-size="15" text-anchor="middle" textLength="118.38" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)" font-weight="bold">7. Military IT role</text>
+<text x="92.00" y="480.0" font-size="11" text-anchor="middle" textLength="102.70" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)">A communications or</text>
+<text x="92.00" y="493.5" font-size="11" text-anchor="middle" textLength="77.02" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)">IT job in service</text>
+<text x="410.00" y="463" font-size="15" text-anchor="middle" textLength="80.03" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)" font-weight="bold">Civilian job</text>
+<text x="410.00" y="480.0" font-size="11" text-anchor="middle" textLength="152.83" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)">Technician, support or security.</text>
+<text x="92.00" y="535" font-size="15" text-anchor="middle" textLength="95.01" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)" font-weight="bold">8. Self-taught</text>
+<text x="92.00" y="552.0" font-size="11" text-anchor="middle" textLength="115.56" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)">Linux, code, networking</text>
+<text x="92.00" y="565.5" font-size="11" text-anchor="middle" textLength="75.82" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)">and a home lab</text>
+<text x="304.00" y="535" font-size="15" text-anchor="middle" textLength="145.02" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)" font-weight="bold">Public proof of work</text>
+<text x="304.00" y="552.0" font-size="11" text-anchor="middle" textLength="103.93" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)">Repos, write-ups and</text>
+<text x="304.00" y="565.5" font-size="11" text-anchor="middle" textLength="67.87" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)">incident notes</text>
+<text x="516.00" y="535" font-size="15" text-anchor="middle" textLength="66.69" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)" font-weight="bold">A referral</text>
+<text x="516.00" y="552.0" font-size="11" text-anchor="middle" textLength="104.54" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)">People who saw your</text>
+<text x="516.00" y="565.5" font-size="11" text-anchor="middle" textLength="92.31" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)">work introduce you</text>
+<text x="490.00" y="613" font-size="15" text-anchor="middle" textLength="204.24" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)" font-weight="bold">Where entry-level IT jobs are</text>
+<text x="490.00" y="630.0" font-size="11" text-anchor="middle" textLength="560.62" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)">Managed service providers and outsourcing firms employ about 20% to 21% of computer support specialists (BLS).</text>
+<text x="490.00" y="643.5" font-size="11" text-anchor="middle" textLength="438.36" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)">Also schools, government, finance and telecom network operations centers (not checked).</text>
 <text x="648.00" y="37.5" font-size="11" text-anchor="start" textLength="188.32" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)">48% of Amazon data center technician</text>
 <text x="648.00" y="52.5" font-size="11" text-anchor="start" textLength="184.03" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)">postings name a high school diploma.</text>
 <text x="648.00" y="109.5" font-size="11" text-anchor="start" textLength="233.54" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)">63.1% of 2024-25 interns became full-time hires</text>
@@ -131,15 +115,13 @@
 <text x="648.00" y="196.5" font-size="11" text-anchor="start" textLength="204.22" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)">a permanent job in 2025, down from 56%.</text>
 <text x="648.00" y="253.5" font-size="11" text-anchor="start" textLength="229.89" lengthAdjust="spacingAndGlyphs" fill="rgb(184,194,209)" font-style="italic">49 of 100 network job ads named CCNA, 40 as</text>
 <text x="648.00" y="268.5" font-size="11" text-anchor="start" textLength="193.19" lengthAdjust="spacingAndGlyphs" fill="rgb(184,194,209)" font-style="italic">preferred (one site). No promotion data.</text>
-<text x="648.00" y="325.5" font-size="11" text-anchor="start" textLength="202.97" lengthAdjust="spacingAndGlyphs" fill="rgb(184,194,209)" font-style="italic">No published hire rate. Ask each program</text>
-<text x="648.00" y="340.5" font-size="11" text-anchor="start" textLength="190.13" lengthAdjust="spacingAndGlyphs" fill="rgb(184,194,209)" font-style="italic">what share of past learners were hired.</text>
-<text x="648.00" y="397.5" font-size="11" text-anchor="start" textLength="185.86" lengthAdjust="spacingAndGlyphs" fill="rgb(184,194,209)" font-style="italic">More common in the trades than in IT.</text>
-<text x="648.00" y="412.5" font-size="11" text-anchor="start" textLength="182.80" lengthAdjust="spacingAndGlyphs" fill="rgb(184,194,209)" font-style="italic">No completion or hiring figures found.</text>
-<text x="648.00" y="469.5" font-size="11" text-anchor="start" textLength="201.12" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)">BLS: network support specialists typically</text>
-<text x="648.00" y="484.5" font-size="11" text-anchor="start" textLength="137.24" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)">need an associate's degree.</text>
-<text x="648.00" y="541.5" font-size="11" text-anchor="start" textLength="230.50" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)">Amazon data center technician postings accept</text>
-<text x="648.00" y="556.5" font-size="11" text-anchor="start" textLength="207.25" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)">military IT experience in place of a degree.</text>
-<text x="648.00" y="613.5" font-size="11" text-anchor="start" textLength="207.25" lengthAdjust="spacingAndGlyphs" fill="rgb(184,194,209)" font-style="italic">Referrals: 1% of applications, 18% of hires</text>
-<text x="648.00" y="628.5" font-size="11" text-anchor="start" textLength="210.32" lengthAdjust="spacingAndGlyphs" fill="rgb(184,194,209)" font-style="italic">(Ashby, a vendor figure). No outcome data.</text>
+<text x="648.00" y="325.5" font-size="11" text-anchor="start" textLength="185.86" lengthAdjust="spacingAndGlyphs" fill="rgb(184,194,209)" font-style="italic">More common in the trades than in IT.</text>
+<text x="648.00" y="340.5" font-size="11" text-anchor="start" textLength="182.80" lengthAdjust="spacingAndGlyphs" fill="rgb(184,194,209)" font-style="italic">No completion or hiring figures found.</text>
+<text x="648.00" y="397.5" font-size="11" text-anchor="start" textLength="201.12" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)">BLS: network support specialists typically</text>
+<text x="648.00" y="412.5" font-size="11" text-anchor="start" textLength="137.24" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)">need an associate's degree.</text>
+<text x="648.00" y="469.5" font-size="11" text-anchor="start" textLength="230.50" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)">Amazon data center technician postings accept</text>
+<text x="648.00" y="484.5" font-size="11" text-anchor="start" textLength="207.25" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)">military IT experience in place of a degree.</text>
+<text x="648.00" y="541.5" font-size="11" text-anchor="start" textLength="207.25" lengthAdjust="spacingAndGlyphs" fill="rgb(184,194,209)" font-style="italic">Referrals: 1% of applications, 18% of hires</text>
+<text x="648.00" y="556.5" font-size="11" text-anchor="start" textLength="210.32" lengthAdjust="spacingAndGlyphs" fill="rgb(184,194,209)" font-style="italic">(Ashby, a vendor figure). No outcome data.</text>
 </g>
 </svg>
