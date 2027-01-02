@@ -17,7 +17,7 @@ from it, as of 2027-01-02. If the file changes, change this to match.
 
 import os
 
-W, H = 980, 518  # points. y below counts from the top.
+W, H = 980, 566  # points. y below counts from the top.
 HERE = os.path.dirname(os.path.abspath(__file__))
 
 # A whitespace border on every side, 5% of the width and of the height.
@@ -85,10 +85,20 @@ EVIDENCE = [
     (ROW0 + 0 * ROWSTEP + BH / 2, ["48% of Amazon data center technician", "postings name a high school diploma."], True),
     (ROW0 + 1 * ROWSTEP + BH / 2, ["63.1% of 2024-25 interns became full-time hires", "(NACE survey of 284 employers)."], True),
     (ROW0 + 2 * ROWSTEP + BH / 2, ["14% of moves out of contract roles ended in", "a permanent job in 2025, down from 56%."], True),
-    (ROW0 + 3 * ROWSTEP + BH / 2, ["BLS: network support specialists typically need an", "associate's degree. CCNA: 40 of 49 ads said preferred."], True),
+    (ROW0 + 3 * ROWSTEP + BH / 2, ["BLS: network support specialists typically need an", "associate's degree. CCNA: 40 of 49 ads said preferred (one site)."], True),
     (ROW0 + 4 * ROWSTEP + BH / 2, ["Electrician apprenticeships run 4 to 5 years (guides).", "61 of 66 Amazon hardware and EE ads name a degree."], True),
     (ROW0 + 5 * ROWSTEP + BH / 2, ["Amazon data center technician postings accept", "military IT experience in place of a degree."], True),
     (ROW0 + 6 * ROWSTEP + BH / 2, ["97% of Amazon SDE and 47% of SysDE postings", "mention a degree. Referrals: 18% of hires (vendor)."], True),
+]
+
+# A note under the last row. The primary evidence is the job postings of the two main companies
+# that were read (Amazon and NVIDIA), combined with the other sources that are named in
+# playlists/entry-routes.md. Update it when a source is added to or removed from that file.
+NOTE_Y = ROW0 + len(ROUTES) * ROWSTEP + 16
+NOTES = [
+    (NOTE_Y, "Sources: the Amazon and NVIDIA job postings I read (December 2026 and January 2027) are the primary evidence,"),
+    (NOTE_Y + 15, "combined with BLS, NACE, LinkedIn with the American Staffing Association, Ashby, and training guides."),
+    (NOTE_Y + 30, "Some counts come from a single site or a vendor, and are labeled. Dates and details are in playlists/entry-routes.md."),
 ]
 
 BOXES = []
@@ -110,8 +120,10 @@ ALT = ("Diagram of seven routes into an IT job, one row each, with arrows left t
        "5: an apprentice job, then a regular role. 6: a military IT role, then a civilian job. "
        "7: self-taught, which still needs some degree, then public proof of work, then a "
        "referral. "
-       "Claims with no checked source are drawn dim and in italics. The details are in "
-       "playlists/entry-routes.md.")
+       "A note at the bottom names the sources: the Amazon and NVIDIA job postings are the "
+       "primary evidence, combined with BLS, NACE, LinkedIn with the American Staffing "
+       "Association, Ashby and training guides. Some counts come from a single site or a "
+       "vendor and are labeled. The details are in playlists/entry-routes.md.")
 
 # Helvetica character widths in 1/1000 of the font size, for ASCII 32 to 126.
 HELV = [278, 278, 355, 556, 556, 889, 667, 191, 333, 333, 389, 584, 278, 333, 278, 278,
@@ -220,6 +232,8 @@ def make_pdf():
         for i, line in enumerate(ev_lines):
             put_text(line, 11, False, EV_X, ev_y + 4 + 15 * i - 7.5 * (len(ev_lines) - 1),
                      color=INK if ev_checked else MUTED, italic=not ev_checked, left=True)
+    for note_y, note_text in NOTES:
+        put_text(note_text, 11, False, 0, note_y, color=MUTED, left=True)
 
     stream = "\n".join(c).encode("ascii")
     objs = [
@@ -291,6 +305,8 @@ def make_svg():
         for i, line in enumerate(ev_lines):
             put(line, 11, False, EV_X, ev_y + 4 + 15 * i - 7.5 * (len(ev_lines) - 1),
                 color=INK if ev_checked else MUTED, italic=not ev_checked, left=True)
+    for note_y, note_text in NOTES:
+        put(note_text, 11, False, 0, note_y, color=MUTED, left=True)
     s.append("</g>")
     s.append("</svg>")
     return "\n".join(s) + "\n"
