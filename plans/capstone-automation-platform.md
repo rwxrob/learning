@@ -41,7 +41,7 @@ The NVIDIA infrastructure postings I read fit this. All 18 name Python, and 5 of
 
 | Component | What it does | Series it comes from |
 | --- | --- | --- |
-| API service | Accepts job requests and submits them to Slurm and Kubernetes | Core tools (REST, Python or Go) |
+| API service (Python) | Accepts job requests and submits them to Slurm and Kubernetes | Core tools (REST, Python) |
 | GPU agent (Python) | Reads GPU state, sets MIG layouts, runs health checks, reports upward | This plan |
 | Queue and workflows | Buffers requests and runs multi-step jobs | Queues and workflows |
 | CI/CD | Builds, tests, stores images and deploys from Git | CI/CD and GitOps |
@@ -49,9 +49,12 @@ The NVIDIA infrastructure postings I read fit this. All 18 name Python, and 5 of
 | Machine build | Builds and rebuilds the lab from code | Automation |
 | AI assistance | Skills and an MCP server that let an agent use the platform, with ask-first rules | AI assistance |
 
+## Languages
+
+Settled: the whole platform is Python, with bash for the glue. The series teaches bash and Python to write and Go to read, so the API service is in Python too. The posting names Python for services, and all 18 NVIDIA infrastructure postings I read name Python. Go stays for reading (and Go templates for Helm), not for building this.
+
 ## Open questions
 
-- Which language is the API service in, Python or Go? The posting names Python for services, and the Go-for-services idea is still open.
 - How do the GPU agent and the API service talk (an HTTP API, a queue, or both)?
 - How does the agent keep Slurm's GPU configuration and Kubernetes' device plugin in step with the MIG layout?
 - Where does a learner get a data center GPU, and what does it cost?
