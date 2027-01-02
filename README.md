@@ -99,6 +99,7 @@ To build a skill stack aimed at a specific job, see [Targeting a role](target-ro
 ## Plans
 
 - [Kubernetes cluster installer for WSL2](plans/k8s-cluster-installer.md) (proposal)
+- [From computer user to Linux operations engineer](plans/linux-to-ops-courses.md) (proposal)
 
 ## Support
 
