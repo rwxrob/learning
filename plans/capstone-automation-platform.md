@@ -51,7 +51,7 @@ The NVIDIA infrastructure postings I read fit this. All 18 name Python, and 5 of
 
 ## Languages
 
-Settled: the whole platform is Python, with bash for the glue. The series teaches bash and Python to write and Go to read, so the API service is in Python too. The posting names Python for services, and all 18 NVIDIA infrastructure postings I read name Python. Go stays for reading (and Go templates for Helm), not for building this.
+Settled: the whole platform is Python, with bash for the glue, so the API service is in Python too. The posting names Python for services, and all 18 NVIDIA infrastructure postings I read name Python. The series also teaches Go, to write and to read, in its own group just before Kubernetes, along with Go templates for Helm. Go is taught, but nothing in this capstone has to be built in it. Whether something should be is an open question in the group plan.
 
 ## Open questions
 
