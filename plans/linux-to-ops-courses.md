@@ -57,10 +57,11 @@ The times are my estimates and have not been tested with real learners. Plan to 
 | 4 | Networking, services and security basics | Explain and configure IP, DNS and TLS, run a small service and secure it with keys, a firewall and least privilege | A network diagram plus the config that builds it | 50 to 70 hours |
 | 5 | Troubleshooting, monitoring and writing | Find the cause of a failure, set up an alert, write a runbook | Five incident write-ups and a runbook a stranger can use | 60 to 80 hours |
 | 6 | Automated builds and agent configuration | Build and configure machines from code (cloud-init or Kickstart, OpenTofu, Ansible), run a basic CI/CD pipeline, keep dotfiles, and work with an AI agent under written rules and check what it produces | A dotfiles repo and a one-command build of a machine, plus a record of the agent's mistakes you caught | 80 to 120 hours |
-| 7 | Infrastructure and HPC | Read Go code and write Go templates (first, because Helm and `kubectl` output use them), then run Kubernetes clusters with a private registry, a Slurm cluster, and the GPU and storage basics under them, and read why a job waits | A small Helm chart with templates you wrote, a written read-through of a small Go program, and a small cluster that recovers from a failure, with the logs | 110 to 170 hours |
-| 8 | Getting hired | Build the evidence page, network through public work, interview and present | The capstone page and a recorded presentation | 40 to 60 hours |
+| 7 | Go programming and reading | Write small Go programs, read other people's Go code (including the tools in the next group), and write Go templates, which Helm and `kubectl` output use | A small Go command-line tool with tests, a template you wrote, and a written read-through of a small open-source Go program | 40 to 60 hours |
+| 8 | Infrastructure and HPC | Run Kubernetes clusters with a private registry, a Slurm cluster, and the GPU and storage basics under them, and read why a job waits | A small cluster that recovers from a failure, with the logs | 100 to 150 hours |
+| 9 | Getting hired | Build the evidence page, network through public work, interview and present | The capstone page and a recorded presentation | 40 to 60 hours |
 
-These come to roughly 480 to 730 hours. At ten hours a week, that is about eleven to seventeen months. That figure is only arithmetic on my estimates, so treat it as a guess to test. The estimates for groups 1, 3, 4, 6 and 7 are new guesses made after topics moved between groups, and none of them have been tested.
+These come to roughly 510 to 770 hours. At ten hours a week, that is about twelve to eighteen months. That figure is only arithmetic on my estimates, so treat it as a guess to test. The estimates for groups 1, 3, 4, 6 and 7 are new guesses made after topics moved between groups, and none of them have been tested.
 
 ### Group 1: terminal, Git and safe agent use
 
@@ -100,26 +101,32 @@ These map to the [core skills](../playlists/core-skills.md), in the order that e
 - **Group 5, troubleshooting, monitoring and writing.** Logs, `lsof` and `strace`, an alert on something real, and a runbook another person can follow.
 - **Group 6, automated builds and agent configuration.** OpenTofu creates the machines, cloud-init (Ubuntu) or Kickstart (Red Hat) sets them up, and Ansible configures them. Add a basic CI/CD pipeline, dotfiles, and AI agent configuration under written rules. It matches the Automation box on the series map.
 
-### Group 7: infrastructure and HPC
+### Group 7: Go programming and reading
 
-- **Read Go and write Go templates first.** Helm charts are Go templates, `kubectl` can print output through a Go template, and most of the tools in this group are written in Go. The goal is to read Go and edit templates, not to build in it.
-- Then containers at scale, Kubernetes, a batch scheduler such as Slurm, and storage and GPU basics. Kubernetes runs as three clusters (management, test and prod), with a private Harbor registry scanned by Trivy. Only the management cluster pulls from the internet.
+- A group of its own, placed just before Kubernetes, because most of the tools in the next group are written in Go and a learner will need to read them when something breaks.
+- **Programming:** the language basics, packages, errors, tests, and a small command-line tool.
+- **Reading:** other people's Go, such as a small open-source tool, and the source of the Go-based tools that come next, read to find out why something behaves as it does.
+- **Go templates:** Helm charts are Go templates, and `kubectl` can print its output through one. Writing one comes here so the next group can use them.
+- It isn't known yet how much of this group's time goes to programming and how much to reading. The estimate is a guess.
+
+### Group 8: infrastructure and HPC
+
+- Containers at scale, Kubernetes, a batch scheduler such as Slurm, and storage and GPU basics. Kubernetes runs as three clusters (management, test and prod), with a private Harbor registry scanned by Trivy. Only the management cluster pulls from the internet.
 - This is the group that reaches the HPC and AI infrastructure titles. See the [Kubernetes installer plan](k8s-cluster-installer.md) for one lab that fits here.
 - Slurm is a skill I'm still building myself, so I'll make this group as I learn it and say so.
 
-### Group 8: getting hired
+### Group 9: getting hired
 
 - The evidence page, professional networking, interviews and presenting. See the networking and soft skills sections of the core skills.
 
-## Languages: bash and Python
+## Languages: bash, Python and Go
 
-The series teaches two languages to write, bash and Python, and one to read, Go.
+The series teaches three languages, in this order: bash and Python first, and Go in its own group just before Kubernetes.
 
-- **bash** is the shell that everything in the terminal runs in (field guide part 13), and the glue for commands, builds and pipelines.
-- **Python** is for real tools, automation and the GPU code in the capstone. All 18 NVIDIA infrastructure postings I read name Python, and the sample role is Python services and production APIs.
-- **Go is for reading,** along with Go templates, taught just before Kubernetes. It isn't used to build the capstone.
-- **This settles the Python or Go question** for the capstone service: it's Python. Issue #32 and the capstone plan asked it, and both need the update.
-- The core skills say "Python first, then compare with Go or C". That needs to change to bash and Python.
+- **bash** is the shell that everything in the terminal runs in (field guide part 13), and the glue for commands, builds and pipelines. Taught in group 2.
+- **Python** is for real tools, automation and the GPU code in the capstone. All 18 NVIDIA infrastructure postings I read name Python, and the sample role is Python services and production APIs. Taught in group 2.
+- **Go** is taught to write and to read, in group 7, along with Go templates. Most Kubernetes-era tools are written in it, and Helm uses its templates.
+- **The capstone stays in Python,** including the API service. That settles the earlier question of Python or Go for it. Go is taught, but nothing in the capstone has to be built in it.
 - Read other people's code in every one of these, not only write your own.
 
 ## Where each stage leads
@@ -128,7 +135,7 @@ The series teaches two languages to write, bash and Python, and one to read, Go.
 | --- | --- | --- |
 | 1 to 3 | Help desk, computer support or a junior Linux systems administrator role | BLS lists computer support specialists with a median pay of $62,890 (May 2025). I haven't checked how many entry-level openings exist, or how many junior Linux administrator roles. |
 | 5 and 6 | Junior operations or infrastructure roles, as a route toward SysDE | The [titles](../playlists/titles.md) list |
-| 7 and 8 | SysDE, and then HPC or AI infrastructure engineer | NVIDIA and Amazon postings in [company titles](../playlists/company-titles.md) |
+| 8 and 9 | SysDE, and then HPC or AI infrastructure engineer | NVIDIA and Amazon postings in [company titles](../playlists/company-titles.md) |
 
 The early rungs are scarce, and most of those roles want experience, so the evidence is what stands in for it. Nothing here guarantees a job.
 
@@ -142,7 +149,8 @@ A short check at the start places a learner so they skip what they know:
 - Can you explain DNS and secure a small service? If not, start at group 4.
 - Can you diagnose a failure and write a runbook? If not, start at group 5.
 - Can you rebuild a machine from code with OpenTofu, cloud-init and Ansible? If not, start at group 6.
-- Can you read Go and write a Helm template? If not, start at group 7.
+- Can you write a small Go program, read someone else's, and write a Go template? If not, start at group 7.
+- Can you run a Kubernetes cluster and explain why a Slurm job waits? If not, start at group 8.
 
 Anyone who can't yet use a computer comfortably should finish a free or cheap computer basics course first. I'd link to one I've checked once I've looked at the options.
 
@@ -174,3 +182,5 @@ Anyone who can't yet use a computer comfortably should finish a free or cheap co
 - Do field guide parts 5 (bytes and encodings) and 10 (file forensics) stay in groups 2 and 5, or become optional?
 - Is group 1 still too big? It covers parts 0 to 3 (about 20 steps), plus the first rules for working safely with an agent.
 - Do the hours for group 6 (80 to 120) hold once Ansible, OpenTofu, cloud-init, Kickstart and CI/CD are all in it, or does it split?
+- Now that Go is taught to write, does anything in the capstone get built in it, such as the API service, or does the capstone stay all Python?
+- How much of group 7 is writing Go and how much is reading it? Is 40 to 60 hours enough for both?
