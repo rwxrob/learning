@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1166.0 743.6" width="100%" height="100%" preserveAspectRatio="xMidYMid meet" role="img" style="background-color:rgb(18,23,33)" font-family="Liberation Sans, Helvetica, Arial, DejaVu Sans, sans-serif">
+<title>How the series fit together</title>
+<desc>Diagram of layers. At the bottom is Home Lab, which starts as a terminal on the machine you have (WSL2 preferred, or a Mac), runs Incus/KVM virtual machines and Podman containers, and grows into a garage lab of refurbished PCs. Inside it sits one box: Agentic Terminal Velocity (a course where AI agents teach the terminal) and the Linux Command Line Field Guide (the reference that explains each command an agent runs), because the course needs a terminal to start. Above Home Lab is Automation (OpenTofu creates the machines, cloud-init on Ubuntu or Kickstart on Red Hat sets them up from the start, Ansible configures them). On top of Automation are Slurm (batch processing: submitting long jobs to a scheduler) and Kubernetes (built by hand with kubeadm, then with Kubespray, as three clusters: a management cluster that runs Harbor, Argo CD and monitoring and is the only one that pulls from the internet, with Trivy scanning the images in Harbor, and test and prod clusters). Above them are three series: Observability (OpenTelemetry, Prometheus, Grafana, Elasticsearch and ServiceNow, watching both Slurm and Kubernetes), CI/CD and GitOps (GitHub Actions, Harbor and Argo CD) and Queues and workflows (RabbitMQ, Kafka, Redis, Argo Workflows, Airflow and Temporal), the last two built on Kubernetes. Above those is AI assistance: agent skills, MCP servers and local LLMs. The top layer is a capstone, an HPC AI/ML automation platform, in which Python works directly with the GPUs (NVML, MIG partitioning and health checks). It was inspired by a real sample role: the Senior Automation Infrastructure Engineer posting at NVIDIA.</desc>
+<rect width="1166.0" height="743.6" fill="rgb(18,23,33)"/>
+<g transform="translate(53.0,-18.2)">
+<rect x="60" y="78" width="672" height="90" rx="10" ry="10" fill="rgb(36,79,56)" stroke="rgb(158,173,194)" stroke-width="1.5"/>
+<rect x="60" y="192" width="672" height="60" rx="10" ry="10" fill="rgb(69,51,102)" stroke="rgb(158,173,194)" stroke-width="1.5"/>
+<rect x="60" y="276" width="208" height="72" rx="10" ry="10" fill="rgb(97,66,26)" stroke="rgb(158,173,194)" stroke-width="1.5"/>
+<rect x="292" y="276" width="208" height="72" rx="10" ry="10" fill="rgb(97,66,26)" stroke="rgb(158,173,194)" stroke-width="1.5"/>
+<rect x="524" y="276" width="208" height="72" rx="10" ry="10" fill="rgb(97,66,26)" stroke="rgb(158,173,194)" stroke-width="1.5"/>
+<rect x="60" y="372" width="208" height="84" rx="10" ry="10" fill="rgb(97,66,26)" stroke="rgb(158,173,194)" stroke-width="1.5"/>
+<rect x="292" y="372" width="440" height="84" rx="10" ry="10" fill="rgb(97,66,26)" stroke="rgb(158,173,194)" stroke-width="1.5"/>
+<rect x="60" y="480" width="672" height="60" rx="10" ry="10" fill="rgb(36,79,56)" stroke="rgb(158,173,194)" stroke-width="1.5"/>
+<rect x="60" y="564" width="672" height="138" rx="10" ry="10" fill="rgb(36,79,56)" stroke="rgb(158,173,194)" stroke-width="1.5"/>
+<rect x="76" y="626" width="640" height="64" rx="10" ry="10" fill="rgb(36,64,97)" stroke="rgb(158,173,194)" stroke-width="1.5"/>
+<line x1="396.00" y1="562.00" x2="396.00" y2="551.00" stroke="rgb(209,219,235)" stroke-width="2"/>
+<polygon points="396.00,542.00 401.50,551.00 390.50,551.00" fill="rgb(209,219,235)"/>
+<line x1="164.00" y1="478.00" x2="164.00" y2="467.00" stroke="rgb(209,219,235)" stroke-width="2"/>
+<polygon points="164.00,458.00 169.50,467.00 158.50,467.00" fill="rgb(209,219,235)"/>
+<line x1="512.00" y1="478.00" x2="512.00" y2="467.00" stroke="rgb(209,219,235)" stroke-width="2"/>
+<polygon points="512.00,458.00 517.50,467.00 506.50,467.00" fill="rgb(209,219,235)"/>
+<line x1="164.00" y1="370.00" x2="164.00" y2="359.00" stroke="rgb(209,219,235)" stroke-width="2"/>
+<polygon points="164.00,350.00 169.50,359.00 158.50,359.00" fill="rgb(209,219,235)"/>
+<line x1="302.00" y1="371.00" x2="277.74" y2="356.59" stroke="rgb(209,219,235)" stroke-width="2"/>
+<polygon points="270.00,352.00 280.55,351.87 274.93,361.32" fill="rgb(209,219,235)"/>
+<line x1="396.00" y1="370.00" x2="396.00" y2="359.00" stroke="rgb(209,219,235)" stroke-width="2"/>
+<polygon points="396.00,350.00 401.50,359.00 390.50,359.00" fill="rgb(209,219,235)"/>
+<line x1="628.00" y1="370.00" x2="628.00" y2="359.00" stroke="rgb(209,219,235)" stroke-width="2"/>
+<polygon points="628.00,350.00 633.50,359.00 622.50,359.00" fill="rgb(209,219,235)"/>
+<line x1="164.00" y1="274.00" x2="164.00" y2="263.00" stroke="rgb(209,219,235)" stroke-width="2"/>
+<polygon points="164.00,254.00 169.50,263.00 158.50,263.00" fill="rgb(209,219,235)"/>
+<line x1="396.00" y1="274.00" x2="396.00" y2="263.00" stroke="rgb(209,219,235)" stroke-width="2"/>
+<polygon points="396.00,254.00 401.50,263.00 390.50,263.00" fill="rgb(209,219,235)"/>
+<line x1="628.00" y1="274.00" x2="628.00" y2="263.00" stroke="rgb(209,219,235)" stroke-width="2"/>
+<polygon points="628.00,254.00 633.50,263.00 622.50,263.00" fill="rgb(209,219,235)"/>
+<line x1="396.00" y1="190.00" x2="396.00" y2="179.00" stroke="rgb(209,219,235)" stroke-width="2"/>
+<polygon points="396.00,170.00 401.50,179.00 390.50,179.00" fill="rgb(209,219,235)"/>
+<text x="396.00" y="99" font-size="15" text-anchor="middle" textLength="325.02" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)" font-weight="bold">Capstone: an HPC AI/ML automation platform</text>
+<text x="396.00" y="116.0" font-size="11" text-anchor="middle" textLength="523.31" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)">An API service that submits work to Slurm and Kubernetes, with a queue, workflows, CI/CD and monitoring.</text>
+<text x="396.00" y="129.5" font-size="11" text-anchor="middle" textLength="392.48" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)">Python works directly with the GPUs: NVML, MIG partitioning and health checks.</text>
+<text x="396.00" y="143.0" font-size="11" text-anchor="middle" textLength="504.98" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)">Sample role that inspired this skill set: Senior Automation Infrastructure Engineer, NVIDIA (JR2025805):</text>
+<text x="396.00" y="156.5" font-size="11" text-anchor="middle" textLength="534.96" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)">Python services, production APIs and Kubernetes systems for hardware engineers, from design to production.</text>
+<text x="396.00" y="213" font-size="15" text-anchor="middle" textLength="354.31" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)" font-weight="bold">AI assistance: skills, MCP servers and local LLMs</text>
+<text x="396.00" y="230.0" font-size="11" text-anchor="middle" textLength="454.82" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)">Agent skills and MCP servers for Kubernetes, Slurm, Prometheus and Git, with ask-first rules.</text>
+<text x="396.00" y="243.5" font-size="11" text-anchor="middle" textLength="405.93" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)">Host local LLMs (Ollama, llama.cpp, vLLM) on your own GPU for the agents to use.</text>
+<text x="164.00" y="297" font-size="15" text-anchor="middle" textLength="95.04" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)" font-weight="bold">Observability</text>
+<text x="164.00" y="314.0" font-size="11" text-anchor="middle" textLength="162.62" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)">OpenTelemetry, Prometheus and</text>
+<text x="164.00" y="327.5" font-size="11" text-anchor="middle" textLength="149.76" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)">Grafana metrics; Elasticsearch</text>
+<text x="164.00" y="341.0" font-size="11" text-anchor="middle" textLength="122.25" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)">logs; ServiceNow tickets.</text>
+<text x="396.00" y="297" font-size="15" text-anchor="middle" textLength="125.85" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)" font-weight="bold">CI/CD and GitOps</text>
+<text x="396.00" y="314.0" font-size="11" text-anchor="middle" textLength="155.90" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)">GitHub Actions builds and tests,</text>
+<text x="396.00" y="327.5" font-size="11" text-anchor="middle" textLength="147.31" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)">Harbor registry stores images,</text>
+<text x="396.00" y="341.0" font-size="11" text-anchor="middle" textLength="128.37" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)">Argo CD deploys from Git.</text>
+<text x="628.00" y="297" font-size="15" text-anchor="middle" textLength="163.38" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)" font-weight="bold">Queues and workflows</text>
+<text x="628.00" y="314.0" font-size="11" text-anchor="middle" textLength="154.68" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)">Built on Kubernetes: RabbitMQ,</text>
+<text x="628.00" y="327.5" font-size="11" text-anchor="middle" textLength="148.54" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)">Kafka, Redis, Argo Workflows,</text>
+<text x="628.00" y="341.0" font-size="11" text-anchor="middle" textLength="85.57" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)">Airflow, Temporal</text>
+<text x="164.00" y="393" font-size="15" text-anchor="middle" textLength="42.51" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)" font-weight="bold">Slurm</text>
+<text x="164.00" y="410.0" font-size="11" text-anchor="middle" textLength="146.73" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)">Batch processing: submit long</text>
+<text x="164.00" y="423.5" font-size="11" text-anchor="middle" textLength="121.07" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)">jobs with sbatch, and the</text>
+<text x="164.00" y="437.0" font-size="11" text-anchor="middle" textLength="163.25" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)">scheduler queues and runs them.</text>
+<text x="164.00" y="450.5" font-size="11" text-anchor="middle" textLength="147.93" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)">Limits, GPUs, why a job waits.</text>
+<text x="512.00" y="393" font-size="15" text-anchor="middle" textLength="82.52" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)" font-weight="bold">Kubernetes</text>
+<text x="512.00" y="410.0" font-size="11" text-anchor="middle" textLength="384.55" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)">Containers and clusters: deploy, scale, and recover (Helm packages the apps).</text>
+<text x="512.00" y="423.5" font-size="11" text-anchor="middle" textLength="287.35" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)">Build clusters by hand with kubeadm, then with Kubespray.</text>
+<text x="512.00" y="437.0" font-size="11" text-anchor="middle" textLength="363.13" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)">Three clusters: management (Harbor, Argo CD, monitoring), test and prod.</text>
+<text x="512.00" y="450.5" font-size="11" text-anchor="middle" textLength="354.57" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)">Only management pulls from the internet; Harbor and Trivy scan images.</text>
+<text x="396.00" y="501" font-size="15" text-anchor="middle" textLength="415.05" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)" font-weight="bold">Automated System Builds and Configuration Management</text>
+<text x="396.00" y="518.0" font-size="11" text-anchor="middle" textLength="419.96" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)">OpenTofu (Terraform) creates the machines, cloud-init (Ubuntu) or Kickstart (Red Hat)</text>
+<text x="396.00" y="531.5" font-size="11" text-anchor="middle" textLength="476.92" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)">sets them up from the start, and Ansible configures them. Do each step by hand, then automate it.</text>
+<text x="396.00" y="585" font-size="15" text-anchor="middle" textLength="72.51" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)" font-weight="bold">Home Lab</text>
+<text x="396.00" y="602.0" font-size="11" text-anchor="middle" textLength="585.70" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)">Starts as a terminal on the machine you have (WSL2 preferred for GPU access, or a Mac), then grows into a garage lab.</text>
+<text x="396.00" y="615.5" font-size="11" text-anchor="middle" textLength="305.07" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)">Run Incus/KVM virtual machines and Podman containers on it.</text>
+<text x="396.00" y="647" font-size="15" text-anchor="middle" textLength="483.45" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)" font-weight="bold">Agentic Terminal Velocity and the Linux Command Line Field Guide</text>
+<text x="396.00" y="664.0" font-size="11" text-anchor="middle" textLength="426.17" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)">Course: AI agents teach the terminal, and you read each pipeline before you approve it.</text>
+<text x="396.00" y="677.5" font-size="11" text-anchor="middle" textLength="511.14" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)">Reference: the field guide explains each command, so you can follow the agent and write better prompts.</text>
+<text x="756.00" y="119.5" font-size="11" text-anchor="start" textLength="128.39" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)">AI Infrastructure Engineer,</text>
+<text x="756.00" y="133.5" font-size="11" text-anchor="start" textLength="205.43" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)">Senior Automation Infrastructure Engineer</text>
+<text x="756.00" y="225.5" font-size="11" text-anchor="start" textLength="190.13" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)">MLOps Engineer, AI Platform Engineer</text>
+<text x="756.00" y="287.5" font-size="11" text-anchor="start" textLength="152.21" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)">Site Reliability Engineer (SRE),</text>
+<text x="756.00" y="301.5" font-size="11" text-anchor="start" textLength="206.63" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)">DevOps Engineer, Observability Engineer,</text>
+<text x="756.00" y="315.5" font-size="11" text-anchor="start" textLength="90.49" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)">Release Engineer,</text>
+<text x="756.00" y="329.5" font-size="11" text-anchor="start" textLength="180.32" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)">Microservices Application Developer,</text>
+<text x="756.00" y="343.5" font-size="11" text-anchor="start" textLength="191.34" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)">Software Development Engineer (SDE)</text>
+<text x="756.00" y="403.5" font-size="11" text-anchor="start" textLength="111.25" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)">HPC Cluster Engineer,</text>
+<text x="756.00" y="417.5" font-size="11" text-anchor="start" textLength="130.22" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)">HPC Operations Engineer,</text>
+<text x="756.00" y="431.5" font-size="11" text-anchor="start" textLength="169.96" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)">Platform Engineer, Cloud Engineer</text>
+<text x="756.00" y="506.5" font-size="11" text-anchor="start" textLength="204.17" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)">Systems Development Engineer (SysDE),</text>
+<text x="756.00" y="520.5" font-size="11" text-anchor="start" textLength="102.72" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)">Automation Engineer</text>
+<text x="756.00" y="629.5" font-size="11" text-anchor="start" textLength="223.16" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)">IT Support Engineer, Data Center Technician,</text>
+<text x="756.00" y="643.5" font-size="11" text-anchor="start" textLength="87.42" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)">Network Engineer</text>
+</g>
+</svg>

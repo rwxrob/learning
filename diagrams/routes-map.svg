@@ -1,0 +1,116 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1078.0 622.6" width="100%" height="100%" preserveAspectRatio="xMidYMid meet" role="img" style="background-color:rgb(18,23,33)" font-family="Liberation Sans, Helvetica, Arial, DejaVu Sans, sans-serif">
+<title>Routes into IT</title>
+<desc>Diagram of seven routes into an IT job, one row each, with arrows left to right and the main evidence at the right of each row. 1: a GED or diploma, then CompTIA A+, then an IT support job. 2: a technical degree, an internship, then a full-time hire. 3: a staffing agency contract, then conversion to full time. 4: an associate degree with the CCNA, then a network job, then a branch to architect, cloud, security, automation or HPC networking. 5: an apprentice job, then a regular role. 6: a military IT role, then a civilian job. 7: self-taught, which still needs some degree, then public proof of work, then a referral. A note at the bottom names the sources: the Amazon and NVIDIA job postings are the primary evidence, combined with BLS, NACE, LinkedIn with the American Staffing Association, Ashby and training guides. Some counts come from a single site or a vendor and are labeled. The details are in playlists/entry-routes.md.</desc>
+<rect width="1078.0" height="622.6" fill="rgb(18,23,33)"/>
+<g transform="translate(49.0,28.3)">
+<rect x="0" y="10" width="184" height="62" rx="10" ry="10" fill="rgb(36,64,97)" stroke="rgb(158,173,194)" stroke-width="1.5"/>
+<rect x="212" y="10" width="184" height="62" rx="10" ry="10" fill="rgb(97,66,26)" stroke="rgb(158,173,194)" stroke-width="1.5"/>
+<rect x="424" y="10" width="184" height="62" rx="10" ry="10" fill="rgb(36,79,56)" stroke="rgb(158,173,194)" stroke-width="1.5"/>
+<rect x="0" y="82" width="184" height="62" rx="10" ry="10" fill="rgb(36,64,97)" stroke="rgb(158,173,194)" stroke-width="1.5"/>
+<rect x="212" y="82" width="184" height="62" rx="10" ry="10" fill="rgb(97,66,26)" stroke="rgb(158,173,194)" stroke-width="1.5"/>
+<rect x="424" y="82" width="184" height="62" rx="10" ry="10" fill="rgb(36,79,56)" stroke="rgb(158,173,194)" stroke-width="1.5"/>
+<rect x="0" y="154" width="184" height="62" rx="10" ry="10" fill="rgb(36,64,97)" stroke="rgb(158,173,194)" stroke-width="1.5"/>
+<rect x="212" y="154" width="396" height="62" rx="10" ry="10" fill="rgb(36,79,56)" stroke="rgb(158,173,194)" stroke-width="1.5"/>
+<rect x="0" y="226" width="184" height="62" rx="10" ry="10" fill="rgb(36,64,97)" stroke="rgb(158,173,194)" stroke-width="1.5"/>
+<rect x="212" y="226" width="184" height="62" rx="10" ry="10" fill="rgb(97,66,26)" stroke="rgb(158,173,194)" stroke-width="1.5"/>
+<rect x="424" y="226" width="184" height="62" rx="10" ry="10" fill="rgb(36,79,56)" stroke="rgb(158,173,194)" stroke-width="1.5"/>
+<rect x="0" y="298" width="184" height="62" rx="10" ry="10" fill="rgb(36,64,97)" stroke="rgb(158,173,194)" stroke-width="1.5"/>
+<rect x="212" y="298" width="396" height="62" rx="10" ry="10" fill="rgb(36,79,56)" stroke="rgb(158,173,194)" stroke-width="1.5"/>
+<rect x="0" y="370" width="184" height="62" rx="10" ry="10" fill="rgb(36,64,97)" stroke="rgb(158,173,194)" stroke-width="1.5"/>
+<rect x="212" y="370" width="396" height="62" rx="10" ry="10" fill="rgb(36,79,56)" stroke="rgb(158,173,194)" stroke-width="1.5"/>
+<rect x="0" y="442" width="184" height="62" rx="10" ry="10" fill="rgb(36,64,97)" stroke="rgb(158,173,194)" stroke-width="1.5"/>
+<rect x="212" y="442" width="184" height="62" rx="10" ry="10" fill="rgb(97,66,26)" stroke="rgb(158,173,194)" stroke-width="1.5"/>
+<rect x="424" y="442" width="184" height="62" rx="10" ry="10" fill="rgb(36,79,56)" stroke="rgb(158,173,194)" stroke-width="1.5"/>
+<line x1="186.00" y1="41.00" x2="201.00" y2="41.00" stroke="rgb(209,219,235)" stroke-width="2"/>
+<polygon points="210.00,41.00 201.00,46.50 201.00,35.50" fill="rgb(209,219,235)"/>
+<line x1="398.00" y1="41.00" x2="413.00" y2="41.00" stroke="rgb(209,219,235)" stroke-width="2"/>
+<polygon points="422.00,41.00 413.00,46.50 413.00,35.50" fill="rgb(209,219,235)"/>
+<line x1="186.00" y1="113.00" x2="201.00" y2="113.00" stroke="rgb(209,219,235)" stroke-width="2"/>
+<polygon points="210.00,113.00 201.00,118.50 201.00,107.50" fill="rgb(209,219,235)"/>
+<line x1="398.00" y1="113.00" x2="413.00" y2="113.00" stroke="rgb(209,219,235)" stroke-width="2"/>
+<polygon points="422.00,113.00 413.00,118.50 413.00,107.50" fill="rgb(209,219,235)"/>
+<line x1="186.00" y1="185.00" x2="201.00" y2="185.00" stroke="rgb(209,219,235)" stroke-width="2"/>
+<polygon points="210.00,185.00 201.00,190.50 201.00,179.50" fill="rgb(209,219,235)"/>
+<line x1="186.00" y1="257.00" x2="201.00" y2="257.00" stroke="rgb(209,219,235)" stroke-width="2"/>
+<polygon points="210.00,257.00 201.00,262.50 201.00,251.50" fill="rgb(209,219,235)"/>
+<line x1="398.00" y1="257.00" x2="413.00" y2="257.00" stroke="rgb(209,219,235)" stroke-width="2"/>
+<polygon points="422.00,257.00 413.00,262.50 413.00,251.50" fill="rgb(209,219,235)"/>
+<line x1="186.00" y1="329.00" x2="201.00" y2="329.00" stroke="rgb(209,219,235)" stroke-width="2"/>
+<polygon points="210.00,329.00 201.00,334.50 201.00,323.50" fill="rgb(209,219,235)"/>
+<line x1="186.00" y1="401.00" x2="201.00" y2="401.00" stroke="rgb(209,219,235)" stroke-width="2"/>
+<polygon points="210.00,401.00 201.00,406.50 201.00,395.50" fill="rgb(209,219,235)"/>
+<line x1="186.00" y1="473.00" x2="201.00" y2="473.00" stroke="rgb(209,219,235)" stroke-width="2"/>
+<polygon points="210.00,473.00 201.00,478.50 201.00,467.50" fill="rgb(209,219,235)"/>
+<line x1="398.00" y1="473.00" x2="413.00" y2="473.00" stroke="rgb(209,219,235)" stroke-width="2"/>
+<polygon points="422.00,473.00 413.00,478.50 413.00,467.50" fill="rgb(209,219,235)"/>
+<text x="92.00" y="31" font-size="15" text-anchor="middle" textLength="130.03" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)" font-weight="bold">1. GED or diploma</text>
+<text x="92.00" y="48.0" font-size="11" text-anchor="middle" textLength="83.14" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)">High school level</text>
+<text x="92.00" y="61.5" font-size="11" text-anchor="middle" textLength="62.98" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)">or equivalent</text>
+<text x="304.00" y="31" font-size="15" text-anchor="middle" textLength="90.42" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)" font-weight="bold">CompTIA A+</text>
+<text x="304.00" y="48.0" font-size="11" text-anchor="middle" textLength="95.36" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)">Two exams: Core 1</text>
+<text x="304.00" y="61.5" font-size="11" text-anchor="middle" textLength="54.42" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)">and Core 2</text>
+<text x="516.00" y="31" font-size="15" text-anchor="middle" textLength="100.00" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)" font-weight="bold">IT support job</text>
+<text x="516.00" y="48.0" font-size="11" text-anchor="middle" textLength="86.21" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)">Help desk or data</text>
+<text x="516.00" y="61.5" font-size="11" text-anchor="middle" textLength="83.15" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)">center technician</text>
+<text x="92.00" y="103" font-size="15" text-anchor="middle" textLength="105.05" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)" font-weight="bold">2. Tech degree</text>
+<text x="92.00" y="120.0" font-size="11" text-anchor="middle" textLength="61.14" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)">Enrolled in a</text>
+<text x="92.00" y="133.5" font-size="11" text-anchor="middle" textLength="87.42" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)">technical program</text>
+<text x="304.00" y="103" font-size="15" text-anchor="middle" textLength="72.51" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)" font-weight="bold">Internship</text>
+<text x="304.00" y="120.0" font-size="11" text-anchor="middle" textLength="97.82" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)">At a large company,</text>
+<text x="304.00" y="133.5" font-size="11" text-anchor="middle" textLength="118.62" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)">applied for a year ahead</text>
+<text x="516.00" y="103" font-size="15" text-anchor="middle" textLength="94.19" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)" font-weight="bold">Full-time hire</text>
+<text x="516.00" y="120.0" font-size="11" text-anchor="middle" textLength="67.25" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)">A return offer,</text>
+<text x="516.00" y="133.5" font-size="11" text-anchor="middle" textLength="101.49" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)">converted to full time</text>
+<text x="92.00" y="175" font-size="15" text-anchor="middle" textLength="128.37" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)" font-weight="bold">3. Staffing agency</text>
+<text x="92.00" y="192.0" font-size="11" text-anchor="middle" textLength="102.72" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)">A contract at a client,</text>
+<text x="92.00" y="205.5" font-size="11" text-anchor="middle" textLength="94.17" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)">often 3 to 6 months</text>
+<text x="410.00" y="175" font-size="15" text-anchor="middle" textLength="162.53" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)" font-weight="bold">Conversion to full time</text>
+<text x="410.00" y="192.0" font-size="11" text-anchor="middle" textLength="252.50" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)">The client decides whether to make you permanent.</text>
+<text x="92.00" y="247" font-size="15" text-anchor="middle" textLength="127.95" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)" font-weight="bold">4. Degree + CCNA</text>
+<text x="92.00" y="264.0" font-size="11" text-anchor="middle" textLength="122.28" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)">Associate degree in IT or</text>
+<text x="92.00" y="277.5" font-size="11" text-anchor="middle" textLength="132.04" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)">networking, plus the CCNA</text>
+<text x="304.00" y="247" font-size="15" text-anchor="middle" textLength="85.84" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)" font-weight="bold">Network job</text>
+<text x="304.00" y="264.0" font-size="11" text-anchor="middle" textLength="110.03" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)">NOC technician, junior</text>
+<text x="304.00" y="277.5" font-size="11" text-anchor="middle" textLength="130.22" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)">admin or network engineer</text>
+<text x="516.00" y="247" font-size="15" text-anchor="middle" textLength="51.67" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)" font-weight="bold">Branch</text>
+<text x="516.00" y="264.0" font-size="11" text-anchor="middle" textLength="122.27" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)">Architect, cloud, security,</text>
+<text x="516.00" y="277.5" font-size="11" text-anchor="middle" textLength="130.82" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)">automation, HPC networks</text>
+<text x="92.00" y="319" font-size="15" text-anchor="middle" textLength="121.69" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)" font-weight="bold">5. Apprentice job</text>
+<text x="92.00" y="336.0" font-size="11" text-anchor="middle" textLength="134.51" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)">A company or a trade, such</text>
+<text x="92.00" y="349.5" font-size="11" text-anchor="middle" textLength="117.99" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)">as electrician, trains you</text>
+<text x="410.00" y="319" font-size="15" text-anchor="middle" textLength="87.53" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)" font-weight="bold">Regular role</text>
+<text x="410.00" y="336.0" font-size="11" text-anchor="middle" textLength="240.88" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)">Finish the program, then move into a regular role.</text>
+<text x="410.00" y="349.5" font-size="11" text-anchor="middle" textLength="322.19" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)">Electricians can reach hardware and EE jobs via a technician role.</text>
+<text x="92.00" y="391" font-size="15" text-anchor="middle" textLength="118.38" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)" font-weight="bold">6. Military IT role</text>
+<text x="92.00" y="408.0" font-size="11" text-anchor="middle" textLength="102.70" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)">A communications or</text>
+<text x="92.00" y="421.5" font-size="11" text-anchor="middle" textLength="77.02" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)">IT job in service</text>
+<text x="410.00" y="391" font-size="15" text-anchor="middle" textLength="80.03" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)" font-weight="bold">Civilian job</text>
+<text x="410.00" y="408.0" font-size="11" text-anchor="middle" textLength="152.83" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)">Technician, support or security.</text>
+<text x="92.00" y="463" font-size="15" text-anchor="middle" textLength="95.01" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)" font-weight="bold">7. Self-taught</text>
+<text x="92.00" y="480.0" font-size="11" text-anchor="middle" textLength="120.44" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)">Some degree (any), plus</text>
+<text x="92.00" y="493.5" font-size="11" text-anchor="middle" textLength="104.57" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)">Linux, code and a lab</text>
+<text x="304.00" y="463" font-size="15" text-anchor="middle" textLength="145.02" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)" font-weight="bold">Public proof of work</text>
+<text x="304.00" y="480.0" font-size="11" text-anchor="middle" textLength="103.93" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)">Repos, write-ups and</text>
+<text x="304.00" y="493.5" font-size="11" text-anchor="middle" textLength="67.87" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)">incident notes</text>
+<text x="516.00" y="463" font-size="15" text-anchor="middle" textLength="66.69" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)" font-weight="bold">A referral</text>
+<text x="516.00" y="480.0" font-size="11" text-anchor="middle" textLength="104.54" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)">People who saw your</text>
+<text x="516.00" y="493.5" font-size="11" text-anchor="middle" textLength="92.31" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)">work introduce you</text>
+<text x="648.00" y="37.5" font-size="11" text-anchor="start" textLength="188.32" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)">48% of Amazon data center technician</text>
+<text x="648.00" y="52.5" font-size="11" text-anchor="start" textLength="184.03" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)">postings name a high school diploma.</text>
+<text x="648.00" y="109.5" font-size="11" text-anchor="start" textLength="233.54" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)">63.1% of 2024-25 interns became full-time hires</text>
+<text x="648.00" y="124.5" font-size="11" text-anchor="start" textLength="163.82" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)">(NACE survey of 284 employers).</text>
+<text x="648.00" y="181.5" font-size="11" text-anchor="start" textLength="214.61" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)">14% of moves out of contract roles ended in</text>
+<text x="648.00" y="196.5" font-size="11" text-anchor="start" textLength="204.22" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)">a permanent job in 2025, down from 56%.</text>
+<text x="648.00" y="253.5" font-size="11" text-anchor="start" textLength="243.94" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)">BLS: network support specialists typically need an</text>
+<text x="648.00" y="268.5" font-size="11" text-anchor="start" textLength="318.19" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)">associate's degree. CCNA: 40 of 49 ads said preferred (one site).</text>
+<text x="648.00" y="325.5" font-size="11" text-anchor="start" textLength="256.16" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)">Electrician apprenticeships run 4 to 5 years (guides).</text>
+<text x="648.00" y="340.5" font-size="11" text-anchor="start" textLength="272.10" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)">61 of 66 Amazon hardware and EE ads name a degree.</text>
+<text x="648.00" y="397.5" font-size="11" text-anchor="start" textLength="230.50" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)">Amazon data center technician postings accept</text>
+<text x="648.00" y="412.5" font-size="11" text-anchor="start" textLength="207.25" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)">military IT experience in place of a degree.</text>
+<text x="648.00" y="469.5" font-size="11" text-anchor="start" textLength="242.73" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)">97% of Amazon SDE and 47% of SysDE postings</text>
+<text x="648.00" y="484.5" font-size="11" text-anchor="start" textLength="250.66" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)">mention a degree. Referrals: 18% of hires (vendor).</text>
+<text x="0.00" y="530" font-size="11" text-anchor="start" textLength="566.15" lengthAdjust="spacingAndGlyphs" fill="rgb(184,194,209)">Sources: the Amazon and NVIDIA job postings I read (December 2026 and January 2027) are the primary evidence,</text>
+<text x="0.00" y="545" font-size="11" text-anchor="start" textLength="507.45" lengthAdjust="spacingAndGlyphs" fill="rgb(184,194,209)">combined with BLS, NACE, LinkedIn with the American Staffing Association, Ashby, and training guides.</text>
+<text x="0.00" y="560" font-size="11" text-anchor="start" textLength="567.96" lengthAdjust="spacingAndGlyphs" fill="rgb(184,194,209)">Some counts come from a single site or a vendor, and are labeled. Dates and details are in playlists/entry-routes.md.</text>
+</g>
+</svg>
