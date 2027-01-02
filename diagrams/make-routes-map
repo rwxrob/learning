@@ -17,7 +17,7 @@ from it, as of 2027-01-02. If the file changes, change this to match.
 
 import os
 
-W, H = 980, 670  # points. y below counts from the top.
+W, H = 980, 598  # points. y below counts from the top.
 HERE = os.path.dirname(os.path.abspath(__file__))
 
 # A whitespace border on every side, 5% of the width and of the height.
@@ -66,16 +66,14 @@ ROUTES = [
      ("Full-time hire", ["A return offer,", "converted to full time"])],
     [("3. Staffing agency", ["A contract at a client,", "often 3 to 6 months"]),
      ("Conversion to full time", ["The client decides whether to make you permanent."])],
-    [("4. CCNA", ["$300 exam, about", "100 to 140 hours"]),
+    [("4. Degree + CCNA", ["Associate degree in IT or", "networking, plus the CCNA"]),
      ("Network job", ["NOC technician, junior", "admin or network engineer"]),
      ("Branch", ["Architect, cloud, security,", "automation, HPC networks"])],
     [("5. Apprentice job", ["The company hires and", "trains you on real work"]),
      ("Regular role", ["Finish the program, then move into a regular role."])],
-    [("6. Associate degree", ["IT or networking,", "often with a co-op"]),
-     ("Technician or support role", ["Can be combined with the CCNA (route 4)."])],
-    [("7. Military IT role", ["A communications or", "IT job in service"]),
+    [("6. Military IT role", ["A communications or", "IT job in service"]),
      ("Civilian job", ["Technician, support or security."])],
-    [("8. Self-taught", ["Linux, code, networking", "and a home lab"]),
+    [("7. Self-taught", ["Some degree (any), plus", "Linux, code and a lab"]),
      ("Public proof of work", ["Repos, write-ups and", "incident notes"]),
      ("A referral", ["People who saw your", "work introduce you"])],
 ]
@@ -87,11 +85,10 @@ EVIDENCE = [
     (ROW0 + 0 * ROWSTEP + BH / 2, ["48% of Amazon data center technician", "postings name a high school diploma."], True),
     (ROW0 + 1 * ROWSTEP + BH / 2, ["63.1% of 2024-25 interns became full-time hires", "(NACE survey of 284 employers)."], True),
     (ROW0 + 2 * ROWSTEP + BH / 2, ["14% of moves out of contract roles ended in", "a permanent job in 2025, down from 56%."], True),
-    (ROW0 + 3 * ROWSTEP + BH / 2, ["49 of 100 network job ads named CCNA, 40 as", "preferred (one site). No promotion data."], False),
+    (ROW0 + 3 * ROWSTEP + BH / 2, ["BLS: network support specialists typically need an", "associate's degree. CCNA: 40 of 49 ads said preferred."], True),
     (ROW0 + 4 * ROWSTEP + BH / 2, ["More common in the trades than in IT.", "No completion or hiring figures found."], False),
-    (ROW0 + 5 * ROWSTEP + BH / 2, ["BLS: network support specialists typically", "need an associate's degree."], True),
-    (ROW0 + 6 * ROWSTEP + BH / 2, ["Amazon data center technician postings accept", "military IT experience in place of a degree."], True),
-    (ROW0 + 7 * ROWSTEP + BH / 2, ["Referrals: 1% of applications, 18% of hires", "(Ashby, a vendor figure). No outcome data."], False),
+    (ROW0 + 5 * ROWSTEP + BH / 2, ["Amazon data center technician postings accept", "military IT experience in place of a degree."], True),
+    (ROW0 + 6 * ROWSTEP + BH / 2, ["97% of Amazon SDE and 47% of SysDE postings", "mention a degree. Referrals: 18% of hires (vendor)."], True),
 ]
 
 BOXES = []
@@ -109,13 +106,13 @@ for n, boxes in enumerate(ROUTES):
         ARROWS.append((COLX[i] + BW + 2, y, COLX[i + 1] - 2, y, False))
 
 TITLE = "Routes into IT"
-ALT = ("Diagram of eight routes into an IT job, one row each, with arrows left to right and the "
+ALT = ("Diagram of seven routes into an IT job, one row each, with arrows left to right and the "
        "main evidence at the right of each row. 1: a GED or diploma, then CompTIA A+, then an IT "
        "support job. 2: a technical degree, an internship, then a full-time hire. 3: a staffing "
-       "agency contract, then conversion to full time. 4: the CCNA, then a network job, then a "
-       "branch to architect, cloud, security, automation or HPC networking. 5: an apprentice job, "
-       "then a regular role. 6: an associate degree, then a technician or support role. 7: a "
-       "military IT role, then a civilian job. 8: self-taught, then public proof of work, then a "
+       "agency contract, then conversion to full time. 4: an associate degree with the CCNA, then "
+       "a network job, then a branch to architect, cloud, security, automation or HPC networking. "
+       "5: an apprentice job, then a regular role. 6: a military IT role, then a civilian job. "
+       "7: self-taught, which still needs some degree, then public proof of work, then a "
        "referral. "
        "Claims with no checked source are drawn dim and in italics. At the bottom, a box says where "
        "entry-level IT jobs are. The details are in playlists/entry-routes.md.")
