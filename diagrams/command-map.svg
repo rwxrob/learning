@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 853.6 649.0" width="100%" height="100%" preserveAspectRatio="xMidYMid meet" role="img" style="background-color:rgb(18,23,33)" font-family="Liberation Sans, Helvetica, Arial, DejaVu Sans, sans-serif">
+<title>Command map: the order to learn the Linux commands</title>
+<desc>Diagram of 14 boxes, read from the bottom up. At the bottom is part 0, shell navigation and help (type, man, help, info, more, less, cat, echo, printf, xargs, pwd, cd, ls and bash). Above it are three parts: 1, files and text streams; 6, shell habits; and 7, who can do what (permissions and sudo). Part 1 leads to 2, editing files, and then 3, saving work on GitHub. Part 1 also leads to 4, text stream manipulation (grep, sed, awk, find, jq), which leads to 5, bytes and encodings, and then 10, file forensics. Part 7 leads to 8, running programs. Part 9, disks, sizes and links, sits beside 5, bytes and encodings. The row below the top holds 11, archives and packages, 10, file forensics, and 12, networks and remote work. At the top is 13, shell scripts, which builds on all of it. Each box lists its main commands and what it needs first. The order comes from the Linux Command Line Field Guide.</desc>
+<rect width="853.6" height="649.0" fill="rgb(18,23,33)"/>
+<g transform="translate(38.8,29.5)">
+<rect x="0" y="10" width="776" height="64" rx="10" ry="10" fill="rgb(36,79,56)" stroke="rgb(158,173,194)" stroke-width="1.5"/>
+<rect x="0" y="100" width="248" height="78" rx="10" ry="10" fill="rgb(69,51,102)" stroke="rgb(158,173,194)" stroke-width="1.5"/>
+<rect x="264" y="100" width="248" height="78" rx="10" ry="10" fill="rgb(69,51,102)" stroke="rgb(158,173,194)" stroke-width="1.5"/>
+<rect x="528" y="100" width="248" height="78" rx="10" ry="10" fill="rgb(69,51,102)" stroke="rgb(158,173,194)" stroke-width="1.5"/>
+<rect x="0" y="204" width="248" height="78" rx="10" ry="10" fill="rgb(36,79,56)" stroke="rgb(158,173,194)" stroke-width="1.5"/>
+<rect x="264" y="204" width="248" height="78" rx="10" ry="10" fill="rgb(97,66,26)" stroke="rgb(158,173,194)" stroke-width="1.5"/>
+<rect x="528" y="204" width="248" height="78" rx="10" ry="10" fill="rgb(97,66,26)" stroke="rgb(158,173,194)" stroke-width="1.5"/>
+<rect x="0" y="308" width="248" height="78" rx="10" ry="10" fill="rgb(36,79,56)" stroke="rgb(158,173,194)" stroke-width="1.5"/>
+<rect x="264" y="308" width="248" height="78" rx="10" ry="10" fill="rgb(36,79,56)" stroke="rgb(158,173,194)" stroke-width="1.5"/>
+<rect x="528" y="308" width="248" height="78" rx="10" ry="10" fill="rgb(97,66,26)" stroke="rgb(158,173,194)" stroke-width="1.5"/>
+<rect x="0" y="412" width="248" height="78" rx="10" ry="10" fill="rgb(36,79,56)" stroke="rgb(158,173,194)" stroke-width="1.5"/>
+<rect x="264" y="412" width="248" height="78" rx="10" ry="10" fill="rgb(97,66,26)" stroke="rgb(158,173,194)" stroke-width="1.5"/>
+<rect x="528" y="412" width="248" height="78" rx="10" ry="10" fill="rgb(97,66,26)" stroke="rgb(158,173,194)" stroke-width="1.5"/>
+<rect x="0" y="516" width="776" height="64" rx="10" ry="10" fill="rgb(36,64,97)" stroke="rgb(158,173,194)" stroke-width="1.5"/>
+<line x1="124.00" y1="514.00" x2="124.00" y2="501.00" stroke="rgb(209,219,235)" stroke-width="2"/>
+<polygon points="124.00,492.00 129.50,501.00 118.50,501.00" fill="rgb(209,219,235)"/>
+<line x1="388.00" y1="514.00" x2="388.00" y2="501.00" stroke="rgb(209,219,235)" stroke-width="2"/>
+<polygon points="388.00,492.00 393.50,501.00 382.50,501.00" fill="rgb(209,219,235)"/>
+<line x1="652.00" y1="514.00" x2="652.00" y2="501.00" stroke="rgb(209,219,235)" stroke-width="2"/>
+<polygon points="652.00,492.00 657.50,501.00 646.50,501.00" fill="rgb(209,219,235)"/>
+<line x1="124.00" y1="410.00" x2="124.00" y2="397.00" stroke="rgb(209,219,235)" stroke-width="2"/>
+<polygon points="124.00,388.00 129.50,397.00 118.50,397.00" fill="rgb(209,219,235)"/>
+<line x1="124.00" y1="306.00" x2="124.00" y2="293.00" stroke="rgb(209,219,235)" stroke-width="2"/>
+<polygon points="124.00,284.00 129.50,293.00 118.50,293.00" fill="rgb(209,219,235)"/>
+<line x1="210.00" y1="410.00" x2="275.37" y2="390.56" stroke="rgb(209,219,235)" stroke-width="2"/>
+<polygon points="284.00,388.00 276.94,395.84 273.81,385.29" fill="rgb(209,219,235)"/>
+<line x1="388.00" y1="306.00" x2="388.00" y2="293.00" stroke="rgb(209,219,235)" stroke-width="2"/>
+<polygon points="388.00,284.00 393.50,293.00 382.50,293.00" fill="rgb(209,219,235)"/>
+<line x1="652.00" y1="410.00" x2="652.00" y2="397.00" stroke="rgb(209,219,235)" stroke-width="2"/>
+<polygon points="652.00,388.00 657.50,397.00 646.50,397.00" fill="rgb(209,219,235)"/>
+<line x1="388.00" y1="202.00" x2="388.00" y2="189.00" stroke="rgb(209,219,235)" stroke-width="2"/>
+<polygon points="388.00,180.00 393.50,189.00 382.50,189.00" fill="rgb(209,219,235)"/>
+<line x1="124.00" y1="98.00" x2="124.00" y2="85.00" stroke="rgb(209,219,235)" stroke-width="2"/>
+<polygon points="124.00,76.00 129.50,85.00 118.50,85.00" fill="rgb(209,219,235)"/>
+<line x1="388.00" y1="98.00" x2="388.00" y2="85.00" stroke="rgb(209,219,235)" stroke-width="2"/>
+<polygon points="388.00,76.00 393.50,85.00 382.50,85.00" fill="rgb(209,219,235)"/>
+<line x1="652.00" y1="98.00" x2="652.00" y2="85.00" stroke="rgb(209,219,235)" stroke-width="2"/>
+<polygon points="652.00,76.00 657.50,85.00 646.50,85.00" fill="rgb(209,219,235)"/>
+<text x="388.00" y="31" font-size="15" text-anchor="middle" textLength="114.22" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)" font-weight="bold">13. Shell scripts</text>
+<text x="388.00" y="48.0" font-size="11" text-anchor="middle" textLength="306.94" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)">Shebang, if, while, for, case, functions, getopts, trap and make.</text>
+<text x="388.00" y="61.5" font-size="11" text-anchor="middle" textLength="273.88" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)">Needs: all of it. A script is just commands saved in a file.</text>
+<text x="124.00" y="121" font-size="15" text-anchor="middle" textLength="191.76" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)" font-weight="bold">11. Archives and packages</text>
+<text x="124.00" y="138.0" font-size="11" text-anchor="middle" textLength="132.08" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)">gzip, tar, zip, apt, dpkg, dnf</text>
+<text x="124.00" y="151.5" font-size="11" text-anchor="middle" textLength="138.18" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)">Needs: files, pipes and sudo</text>
+<text x="388.00" y="121" font-size="15" text-anchor="middle" textLength="121.72" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)" font-weight="bold">10. File forensics</text>
+<text x="388.00" y="138.0" font-size="11" text-anchor="middle" textLength="163.25" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)">stat, exiftool, ldd, lsof, strace, gdb</text>
+<text x="388.00" y="151.5" font-size="11" text-anchor="middle" textLength="161.39" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)">Needs: bytes, permissions, ps, ln</text>
+<text x="652.00" y="121" font-size="15" text-anchor="middle" textLength="216.74" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)" font-weight="bold">12. Networks and remote work</text>
+<text x="652.00" y="138.0" font-size="11" text-anchor="middle" textLength="144.88" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)">ping, ip, curl, ssh, rsync, tmux</text>
+<text x="652.00" y="151.5" font-size="11" text-anchor="middle" textLength="130.24" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)">Needs: text tools and sudo</text>
+<text x="124.00" y="225" font-size="15" text-anchor="middle" textLength="181.71" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)" font-weight="bold">3. Saving work on GitHub</text>
+<text x="124.00" y="242.0" font-size="11" text-anchor="middle" textLength="133.89" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)">git: status, add, commit, log</text>
+<text x="124.00" y="255.5" font-size="11" text-anchor="middle" textLength="141.24" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)">gh: sign in, repo, pull request</text>
+<text x="124.00" y="269.0" font-size="11" text-anchor="middle" textLength="92.93" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)">Needs: editing files</text>
+<text x="388.00" y="225" font-size="15" text-anchor="middle" textLength="167.55" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)" font-weight="bold">5. Bytes and encodings</text>
+<text x="388.00" y="242.0" font-size="11" text-anchor="middle" textLength="157.11" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)">ASCII, xxd, Unicode and UTF-8,</text>
+<text x="388.00" y="255.5" font-size="11" text-anchor="middle" textLength="169.36" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)">iconv, base64, strings, sha256sum</text>
+<text x="388.00" y="269.0" font-size="11" text-anchor="middle" textLength="128.38" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)">Needs: text streams, printf</text>
+<text x="652.00" y="225" font-size="15" text-anchor="middle" textLength="170.93" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)" font-weight="bold">9. Disks, sizes and links</text>
+<text x="652.00" y="242.0" font-size="11" text-anchor="middle" textLength="136.96" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)">df, du, ncdu, ln, lsblk, mount</text>
+<text x="652.00" y="255.5" font-size="11" text-anchor="middle" textLength="150.99" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)">(fdisk, mkfs, dd: last, with care)</text>
+<text x="652.00" y="269.0" font-size="11" text-anchor="middle" textLength="111.88" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)">Needs: files, sort, sudo</text>
+<text x="124.00" y="329" font-size="15" text-anchor="middle" textLength="101.70" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)" font-weight="bold">2. Editing files</text>
+<text x="124.00" y="346.0" font-size="11" text-anchor="middle" textLength="145.47" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)">nano, vim, job control (Ctrl-Z),</text>
+<text x="124.00" y="359.5" font-size="11" text-anchor="middle" textLength="91.71" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)">jobs, fg, bg, kill %1</text>
+<text x="124.00" y="373.0" font-size="11" text-anchor="middle" textLength="57.46" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)">Needs: files</text>
+<text x="388.00" y="329" font-size="15" text-anchor="middle" textLength="198.39" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)" font-weight="bold">4. Text stream manipulation</text>
+<text x="388.00" y="346.0" font-size="11" text-anchor="middle" textLength="133.90" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)">grep, fzf, cut, diff, sed, awk,</text>
+<text x="388.00" y="359.5" font-size="11" text-anchor="middle" textLength="150.39" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)">find, rg, jq, regular expressions</text>
+<text x="388.00" y="373.0" font-size="11" text-anchor="middle" textLength="108.22" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)">Needs: files and pipes</text>
+<text x="652.00" y="329" font-size="15" text-anchor="middle" textLength="150.85" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)" font-weight="bold">8. Running programs</text>
+<text x="652.00" y="346.0" font-size="11" text-anchor="middle" textLength="79.49" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)">ps, kill, top, htop</text>
+<text x="652.00" y="359.5" font-size="11" text-anchor="middle" textLength="147.33" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)">Needs: pipes and permissions</text>
+<text x="124.00" y="433" font-size="15" text-anchor="middle" textLength="174.24" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)" font-weight="bold">1. Files and text streams</text>
+<text x="124.00" y="450.0" font-size="11" text-anchor="middle" textLength="140.59" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)">mkdir, touch, mv, cp, rm, file,</text>
+<text x="124.00" y="463.5" font-size="11" text-anchor="middle" textLength="140.62" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)">head, tail, sort, uniq, wc, tree</text>
+<text x="124.00" y="477.0" font-size="11" text-anchor="middle" textLength="88.04" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)">Needs: navigation</text>
+<text x="388.00" y="433" font-size="15" text-anchor="middle" textLength="100.88" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)" font-weight="bold">6. Shell habits</text>
+<text x="388.00" y="450.0" font-size="11" text-anchor="middle" textLength="130.80" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)">alias, history (Ctrl-R), date,</text>
+<text x="388.00" y="463.5" font-size="11" text-anchor="middle" textLength="114.94" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)">printenv, export, source</text>
+<text x="388.00" y="477.0" font-size="11" text-anchor="middle" textLength="81.92" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)">Needs: variables</text>
+<text x="652.00" y="433" font-size="15" text-anchor="middle" textLength="140.03" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)" font-weight="bold">7. Who can do what</text>
+<text x="652.00" y="450.0" font-size="11" text-anchor="middle" textLength="163.23" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)">permissions, id, chmod, sudo, su,</text>
+<text x="652.00" y="463.5" font-size="11" text-anchor="middle" textLength="113.71" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)">chown, umask, passwd</text>
+<text x="652.00" y="477.0" font-size="11" text-anchor="middle" textLength="55.01" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)">Needs: ls -l</text>
+<text x="388.00" y="537" font-size="15" text-anchor="middle" textLength="197.56" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)" font-weight="bold">0. Shell navigation and help</text>
+<text x="388.00" y="554.0" font-size="11" text-anchor="middle" textLength="379.69" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)">type, man, help, info, more, less, cat, echo, printf, xargs, pwd, cd, ls and bash.</text>
+<text x="388.00" y="567.5" font-size="11" text-anchor="middle" textLength="362.56" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)">Also: tab completion, cd -, redirection and pipelines, variables and quoting.</text>
+</g>
+</svg>

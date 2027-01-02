@@ -1,0 +1,295 @@
+#!/usr/bin/env python3
+"""Draw the command map as a vector PDF and an SVG, from one layout.
+
+Uses only the Python standard library. Run it from anywhere:
+
+    diagrams/make-command-map
+
+It writes command-map.pdf and command-map.svg next to this script. The PDF uses
+the built-in Helvetica fonts, so nothing is embedded and nothing is a bitmap.
+To change the map, edit BOXES and ARROWS below and run it again.
+
+This is a companion to the series map (make-series-map). It draws the order to learn the
+Linux commands in, taken from learning-order.md in the Linux Command Line Field Guide
+(rwxrob/linux-command-line-field-guide), as it stood on 2027-01-02. That file is the source
+of truth. If the order there changes, change BOXES here to match.
+"""
+
+import os
+
+W, H = 776, 590  # points. y below counts from the top.
+HERE = os.path.dirname(os.path.abspath(__file__))
+
+# A whitespace border on every side, 5% of the width and of the height.
+PAD = 0.05
+TOP = 0  # nothing is trimmed from the top on this map
+HP = H - TOP
+PAD_X, PAD_Y = round(W * PAD, 2), round(HP * PAD, 2)
+CW, CH = round(W + 2 * PAD_X, 2), round(HP + 2 * PAD_Y, 2)
+
+BG = (0.07, 0.09, 0.13)
+START = (0.14, 0.25, 0.38)   # blue: where everyone starts
+FIRST = (0.14, 0.31, 0.22)   # green: parts 1 to 4 and the scripts at the end
+DAILY = (0.38, 0.26, 0.10)   # brown: parts 5 to 9, everyday skills
+DEEPER = (0.27, 0.20, 0.40)  # purple: parts 10 to 12, deeper work
+INK = (0.94, 0.95, 0.97)
+LINE = (0.62, 0.68, 0.76)
+ARROW = (0.82, 0.86, 0.92)
+
+# Three columns of boxes, bottom to top, each one a part of the learning order. The commands are
+# the ones the learning order rates Core or Useful, not every command in the part. "Needs" says
+# what the part builds on, because one arrow cannot show a part that builds on several others.
+CX = (0, 264, 528)  # left edge of each column
+BW = 248            # width of one box
+RY = {5: 10, 4: 100, 3: 204, 2: 308, 1: 412, 0: 516}  # top of each row
+BH = 78
+
+
+def box(col, row, fill, title, lines):
+    return (CX[col], RY[row], BW, BH, fill, title, lines)
+
+
+BOXES = [
+    (0, RY[5], 776, 64, FIRST, "13. Shell scripts",
+     ["Shebang, if, while, for, case, functions, getopts, trap and make.",
+      "Needs: all of it. A script is just commands saved in a file."]),
+    box(0, 4, DEEPER, "11. Archives and packages",
+        ["gzip, tar, zip, apt, dpkg, dnf", "Needs: files, pipes and sudo"]),
+    box(1, 4, DEEPER, "10. File forensics",
+        ["stat, exiftool, ldd, lsof, strace, gdb", "Needs: bytes, permissions, ps, ln"]),
+    box(2, 4, DEEPER, "12. Networks and remote work",
+        ["ping, ip, curl, ssh, rsync, tmux", "Needs: text tools and sudo"]),
+    box(0, 3, FIRST, "3. Saving work on GitHub",
+        ["git: status, add, commit, log", "gh: sign in, repo, pull request", "Needs: editing files"]),
+    box(1, 3, DAILY, "5. Bytes and encodings",
+        ["ASCII, xxd, Unicode and UTF-8,", "iconv, base64, strings, sha256sum", "Needs: text streams, printf"]),
+    box(2, 3, DAILY, "9. Disks, sizes and links",
+        ["df, du, ncdu, ln, lsblk, mount", "(fdisk, mkfs, dd: last, with care)", "Needs: files, sort, sudo"]),
+    box(0, 2, FIRST, "2. Editing files",
+        ["nano, vim, job control (Ctrl-Z),", "jobs, fg, bg, kill %1", "Needs: files"]),
+    box(1, 2, FIRST, "4. Text stream manipulation",
+        ["grep, fzf, cut, diff, sed, awk,", "find, rg, jq, regular expressions", "Needs: files and pipes"]),
+    box(2, 2, DAILY, "8. Running programs",
+        ["ps, kill, top, htop", "Needs: pipes and permissions"]),
+    box(0, 1, FIRST, "1. Files and text streams",
+        ["mkdir, touch, mv, cp, rm, file,", "head, tail, sort, uniq, wc, tree", "Needs: navigation"]),
+    box(1, 1, DAILY, "6. Shell habits",
+        ["alias, history (Ctrl-R), date,", "printenv, export, source", "Needs: variables"]),
+    box(2, 1, DAILY, "7. Who can do what",
+        ["permissions, id, chmod, sudo, su,", "chown, umask, passwd", "Needs: ls -l"]),
+    (0, RY[0], 776, 64, START, "0. Shell navigation and help",
+     ["type, man, help, info, more, less, cat, echo, printf, xargs, pwd, cd, ls and bash.",
+      "Also: tab completion, cd -, redirection and pipelines, variables and quoting."]),
+]
+
+
+def up(x, row_from, row_to):
+    """A straight arrow from the top of a box in one row to the bottom of the box above."""
+    return (x, RY[row_from] - 2, x, RY[row_to] + (64 if row_to in (0, 5) else BH) + 2, False)
+
+
+ARROWS = [
+    up(CX[0] + BW / 2, 0, 1), up(CX[1] + BW / 2, 0, 1), up(CX[2] + BW / 2, 0, 1),  # navigation -> part 1, 6, 7
+    up(CX[0] + BW / 2, 1, 2),  # 1 -> 2
+    up(CX[0] + BW / 2, 2, 3),  # 2 -> 3
+    (210, RY[1] - 2, 284, RY[2] + BH + 2, False),  # 1 -> 4, on a slant
+    up(CX[1] + BW / 2, 2, 3),  # 4 -> 5
+    up(CX[2] + BW / 2, 1, 2),  # 7 -> 8
+    up(CX[1] + BW / 2, 3, 4),  # 5 -> 10
+    up(CX[0] + BW / 2, 4, 5), up(CX[1] + BW / 2, 4, 5), up(CX[2] + BW / 2, 4, 5),  # -> scripts
+]
+
+TITLE = "Command map: the order to learn the Linux commands"
+ALT = ("Diagram of 14 boxes, read from the bottom up. At the bottom is part 0, shell navigation "
+       "and help (type, man, help, info, more, less, cat, echo, printf, xargs, pwd, cd, ls and "
+       "bash). Above it are three parts: 1, files and text streams; 6, shell habits; and 7, who "
+       "can do what (permissions and sudo). Part 1 leads to 2, editing files, and then 3, saving "
+       "work on GitHub. Part 1 also leads to 4, text stream manipulation (grep, sed, awk, find, "
+       "jq), which leads to 5, bytes and encodings, and then 10, file forensics. Part 7 leads to "
+       "8, running programs. Part 9, disks, sizes and links, sits beside 5, bytes and encodings. "
+       "The row below the top holds 11, archives and packages, 10, file forensics, and 12, "
+       "networks and remote work. At the top is 13, shell scripts, which builds on all of it. "
+       "Each box lists its main commands and what it needs first. The order comes from the "
+       "Linux Command Line Field Guide.")
+
+# Helvetica character widths in 1/1000 of the font size, for ASCII 32 to 126.
+HELV = [278, 278, 355, 556, 556, 889, 667, 191, 333, 333, 389, 584, 278, 333, 278, 278,
+        556, 556, 556, 556, 556, 556, 556, 556, 556, 556, 278, 278, 584, 584, 584, 556,
+        1015, 667, 667, 722, 722, 667, 611, 778, 722, 278, 500, 667, 556, 833, 722, 778,
+        667, 778, 722, 667, 611, 722, 667, 944, 667, 667, 611, 278, 278, 278, 469, 556,
+        333, 556, 556, 500, 556, 556, 278, 556, 556, 222, 222, 500, 222, 833, 556, 556,
+        556, 556, 333, 500, 278, 556, 500, 722, 500, 500, 500, 334, 260, 334, 584]
+HELV_BOLD = [278, 333, 474, 556, 556, 889, 722, 238, 333, 333, 389, 584, 278, 333, 278, 278,
+             556, 556, 556, 556, 556, 556, 556, 556, 556, 556, 333, 333, 584, 584, 584, 611,
+             975, 722, 722, 722, 722, 667, 611, 778, 722, 278, 556, 722, 611, 833, 722, 778,
+             667, 778, 722, 667, 611, 722, 667, 944, 667, 667, 611, 333, 278, 333, 584, 556,
+             333, 556, 611, 556, 611, 556, 333, 611, 611, 278, 278, 556, 278, 889, 611, 611,
+             611, 611, 389, 556, 333, 611, 556, 778, 556, 556, 500, 389, 280, 389, 584]
+
+
+def text_width(text, size, bold):
+    table = HELV_BOLD if bold else HELV
+    return sum(table[ord(c) - 32] for c in text) * size / 1000.0
+
+
+def pdf_text(s):
+    return s.replace("\\", "\\\\").replace("(", "\\(").replace(")", "\\)")
+
+
+def svg_text(s):
+    return s.replace("&", "&amp;").replace("<", "&lt;").replace(">", "&gt;")
+
+
+def arrow_parts(x1, y1, x2, y2, both):
+    """Return the line's two ends (pulled back from the heads) and the head triangles."""
+    dx, dy = x2 - x1, y2 - y1
+    length = (dx * dx + dy * dy) ** 0.5
+    ux, uy = dx / length, dy / length
+    head, half = 9.0, 5.5
+    heads = []
+
+    def triangle(tip_x, tip_y, ax, ay):
+        bx, by = tip_x - ax * head, tip_y - ay * head
+        px, py = -ay * half, ax * half
+        return [(tip_x, tip_y), (bx + px, by + py), (bx - px, by - py)]
+
+    heads.append(triangle(x2, y2, ux, uy))
+    lx2, ly2 = x2 - ux * head, y2 - uy * head
+    lx1, ly1 = x1, y1
+    if both:
+        heads.append(triangle(x1, y1, -ux, -uy))
+        lx1, ly1 = x1 + ux * head, y1 + uy * head
+    return (lx1, ly1, lx2, ly2), heads
+
+
+def layout_text(box):
+    """Yield (text, size, bold, center_x, baseline_y) for one box, y from the top."""
+    x, y, w, h, _fill, title, lines = box
+    cx = x + w / 2.0
+    out = [(title, 15, True, cx, y + 21)]
+    first = y + 38
+    for i, line in enumerate(lines):
+        out.append((line, 11, False, cx, first + 13.5 * i))
+    return out
+
+
+def make_pdf():
+    c = []
+
+    def rrect(x, y, w, h, r=10):
+        x0, x1, yt, yb = x, x + w, H - y, H - (y + h)
+        k = r * 0.5523
+        c.append(
+            f"{x0 + r:.2f} {yb:.2f} m {x1 - r:.2f} {yb:.2f} l "
+            f"{x1 - r + k:.2f} {yb:.2f} {x1:.2f} {yb + r - k:.2f} {x1:.2f} {yb + r:.2f} c "
+            f"{x1:.2f} {yt - r:.2f} l "
+            f"{x1:.2f} {yt - r + k:.2f} {x1 - r + k:.2f} {yt:.2f} {x1 - r:.2f} {yt:.2f} c "
+            f"{x0 + r:.2f} {yt:.2f} l "
+            f"{x0 + r - k:.2f} {yt:.2f} {x0:.2f} {yt - r + k:.2f} {x0:.2f} {yt - r:.2f} c "
+            f"{x0:.2f} {yb + r:.2f} l "
+            f"{x0:.2f} {yb + r - k:.2f} {x0 + r - k:.2f} {yb:.2f} {x0 + r:.2f} {yb:.2f} c h")
+
+    def put_text(s, size, bold, cx, baseline, color=INK, italic=False, left=False):
+        font = "F2" if bold else ("F3" if italic else "F1")
+        width = text_width(s, size, bold)
+        x = cx if left else cx - width / 2
+        c.append(f"{color[0]} {color[1]} {color[2]} rg")
+        c.append(f"BT /{font} {size} Tf 1 0 0 1 {x:.2f} {H - baseline:.2f} Tm "
+                 f"({pdf_text(s)}) Tj ET")
+
+    c.append(f"{BG[0]} {BG[1]} {BG[2]} rg 0 0 {CW} {CH} re f")
+    c.append(f"1 0 0 1 {PAD_X} {PAD_Y} cm")  # move everything in by the border
+    c.append(f"{LINE[0]} {LINE[1]} {LINE[2]} RG 1.5 w")
+    for box in BOXES:
+        x, y, w, h, fill = box[:5]
+        c.append(f"{fill[0]} {fill[1]} {fill[2]} rg")
+        rrect(x, y, w, h)
+        c.append("B")
+    c.append(f"{ARROW[0]} {ARROW[1]} {ARROW[2]} RG {ARROW[0]} {ARROW[1]} {ARROW[2]} rg 2 w")
+    for x1, y1, x2, y2, both in ARROWS:
+        (lx1, ly1, lx2, ly2), heads = arrow_parts(x1, y1, x2, y2, both)
+        c.append(f"{lx1:.2f} {H - ly1:.2f} m {lx2:.2f} {H - ly2:.2f} l S")
+        for tri in heads:
+            (ax, ay), (bx, by), (cx_, cy_) = tri
+            c.append(f"{ax:.2f} {H - ay:.2f} m {bx:.2f} {H - by:.2f} l {cx_:.2f} {H - cy_:.2f} l h f")
+    for box in BOXES:
+        for s, size, bold, cx, base in layout_text(box):
+            put_text(s, size, bold, cx, base)
+
+    stream = "\n".join(c).encode("ascii")
+    objs = [
+        b"<< /Type /Catalog /Pages 2 0 R >>",
+        b"<< /Type /Pages /Kids [3 0 R] /Count 1 >>",
+        (f"<< /Type /Page /Parent 2 0 R /MediaBox [0 0 {CW} {CH}] /Contents 4 0 R "
+         "/Resources << /Font << /F1 5 0 R /F2 6 0 R /F3 7 0 R >> >> >>").encode("ascii"),
+        b"<< /Length %d >>\nstream\n" % len(stream) + stream + b"\nendstream",
+        b"<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>",
+        b"<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >>",
+        b"<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Oblique /Encoding /WinAnsiEncoding >>",
+        b"<< /Title (" + pdf_text(TITLE).encode("ascii") + b") >>",
+    ]
+    out = bytearray(b"%PDF-1.4\n")
+    offsets = []
+    for i, body in enumerate(objs, 1):
+        offsets.append(len(out))
+        out += b"%d 0 obj\n" % i + body + b"\nendobj\n"
+    xref = len(out)
+    out += b"xref\n0 %d\n0000000000 65535 f \n" % (len(objs) + 1)
+    for off in offsets:
+        out += b"%010d 00000 n \n" % off
+    out += (b"trailer\n<< /Size %d /Root 1 0 R /Info 8 0 R >>\nstartxref\n%d\n%%%%EOF\n"
+            % (len(objs) + 1, xref))
+    return bytes(out)
+
+
+def make_svg():
+    def rgb(col):
+        return "rgb(%d,%d,%d)" % tuple(round(v * 255) for v in col)
+
+    s = [f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {CW} {CH}" '
+         # Filling the window (100% by 100%) and keeping the aspect ratio centers the diagram
+         # in a browser and scales it to fit. The viewBox still gives it its shape.
+         f'width="100%" height="100%" preserveAspectRatio="xMidYMid meet" role="img" '
+         # The background style on the root element paints the whole browser window when the
+         # SVG is opened on its own, so the page around the diagram is dark too, not white.
+         f'style="background-color:{rgb(BG)}" '
+         f'font-family="Liberation Sans, Helvetica, Arial, DejaVu Sans, sans-serif">',
+         f"<title>{svg_text(TITLE)}</title>", f"<desc>{svg_text(ALT)}</desc>",
+         f'<rect width="{CW}" height="{CH}" fill="{rgb(BG)}"/>',
+         f'<g transform="translate({PAD_X},{round(PAD_Y - TOP, 2)})">']  # everything else sits inside the border
+    for x, y, w, h, fill, *_ in BOXES:
+        s.append(f'<rect x="{x}" y="{y}" width="{w}" height="{h}" rx="10" ry="10" '
+                 f'fill="{rgb(fill)}" stroke="{rgb(LINE)}" stroke-width="1.5"/>')
+    for x1, y1, x2, y2, both in ARROWS:
+        (lx1, ly1, lx2, ly2), heads = arrow_parts(x1, y1, x2, y2, both)
+        s.append(f'<line x1="{lx1:.2f}" y1="{ly1:.2f}" x2="{lx2:.2f}" y2="{ly2:.2f}" '
+                 f'stroke="{rgb(ARROW)}" stroke-width="2"/>')
+        for tri in heads:
+            pts = " ".join(f"{px:.2f},{py:.2f}" for px, py in tri)
+            s.append(f'<polygon points="{pts}" fill="{rgb(ARROW)}"/>')
+
+    def put(text, size, bold, cx, base, color=INK, italic=False, left=False):
+        # textLength pins each line to the width it has in Helvetica, so the text still
+        # fits its box when the viewer falls back to a wider font.
+        width = text_width(text, size, bold)
+        weight = ' font-weight="bold"' if bold else ""
+        style = ' font-style="italic"' if italic else ""
+        anchor = "start" if left else "middle"
+        s.append(f'<text x="{cx:.2f}" y="{base}" font-size="{size}" text-anchor="{anchor}" '
+                 f'textLength="{width:.2f}" lengthAdjust="spacingAndGlyphs" '
+                 f'fill="{rgb(color)}"{weight}{style}>{svg_text(text)}</text>')
+
+    for box in BOXES:
+        for text, size, bold, cx, base in layout_text(box):
+            put(text, size, bold, cx, base)
+    s.append("</g>")
+    s.append("</svg>")
+    return "\n".join(s) + "\n"
+
+
+if __name__ == "__main__":
+    with open(os.path.join(HERE, "command-map.pdf"), "wb") as f:
+        f.write(make_pdf())
+    with open(os.path.join(HERE, "command-map.svg"), "w", encoding="ascii") as f:
+        f.write(make_svg())
+    print("wrote command-map.pdf and command-map.svg in", HERE)
