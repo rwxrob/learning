@@ -1,0 +1,320 @@
+#!/usr/bin/env python3
+"""Draw the entry routes map as a vector PDF and an SVG, from one layout.
+
+Uses only the Python standard library. Run it from anywhere:
+
+    diagrams/make-routes-map
+
+It writes routes-map.pdf and routes-map.svg next to this script. The PDF uses
+the built-in Helvetica fonts, so nothing is embedded and nothing is a bitmap.
+To change the map, edit ROUTES, EVIDENCE and the bottom box below and run it again.
+
+This is a companion to the series map (make-series-map) and the command map
+(make-command-map). It draws the routes into IT from playlists/entry-routes.md. That file
+is the source of truth, with the evidence, the dates and the doubts. The counts here are
+from it, as of 2027-01-02. If the file changes, change this to match.
+"""
+
+import os
+
+W, H = 980, 566  # points. y below counts from the top.
+HERE = os.path.dirname(os.path.abspath(__file__))
+
+# A whitespace border on every side, 5% of the width and of the height.
+PAD = 0.05
+TOP = 0  # nothing is trimmed from the top on this map
+HP = H - TOP
+PAD_X, PAD_Y = round(W * PAD, 2), round(HP * PAD, 2)
+CW, CH = round(W + 2 * PAD_X, 2), round(HP + 2 * PAD_Y, 2)
+
+BG = (0.07, 0.09, 0.13)
+START = (0.14, 0.25, 0.38)   # blue: where the route starts
+STEP = (0.38, 0.26, 0.10)    # brown: the middle steps
+LAND = (0.14, 0.31, 0.22)    # green: where the route lands
+INK = (0.94, 0.95, 0.97)
+MUTED = (0.72, 0.76, 0.82)   # unverified claims are drawn in this color, in italics
+LINE = (0.62, 0.68, 0.76)
+ARROW = (0.82, 0.86, 0.92)
+
+# One row per route, in the order of playlists/entry-routes.md. Three boxes in a row, or two
+# when the last one is wide. Each box: title, then lines of detail.
+BW, GAP = 184, 28
+COLX = (0, BW + GAP, 2 * (BW + GAP))  # left edge of each of the three columns
+BH = 62
+ROW0, ROWSTEP = 10, 72
+EV_X = 3 * BW + 2 * GAP + 40  # left edge of the evidence text
+
+
+def route(n, boxes):
+    y = ROW0 + n * ROWSTEP
+    out = []
+    for i, (title, lines) in enumerate(boxes):
+        wide = i == len(boxes) - 1 and len(boxes) == 2
+        w = 2 * BW + GAP if wide else BW
+        fill = START if i == 0 else (LAND if i == len(boxes) - 1 else STEP)
+        out.append((COLX[i], y, w, BH, fill, title, lines))
+    return out
+
+
+ROUTES = [
+    [("1. GED or diploma", ["High school level", "or equivalent"]),
+     ("CompTIA A+", ["Two exams: Core 1", "and Core 2"]),
+     ("IT support job", ["Help desk or data", "center technician"])],
+    [("2. Tech degree", ["Enrolled in a", "technical program"]),
+     ("Internship", ["At a large company,", "applied for a year ahead"]),
+     ("Full-time hire", ["A return offer,", "converted to full time"])],
+    [("3. Staffing agency", ["A contract at a client,", "often 3 to 6 months"]),
+     ("Conversion to full time", ["The client decides whether to make you permanent."])],
+    [("4. Degree + CCNA", ["Associate degree in IT or", "networking, plus the CCNA"]),
+     ("Network job", ["NOC technician, junior", "admin or network engineer"]),
+     ("Branch", ["Architect, cloud, security,", "automation, HPC networks"])],
+    [("5. Apprentice job", ["A company or a trade, such", "as electrician, trains you"]),
+     ("Regular role", ["Finish the program, then move into a regular role.",
+                       "Electricians can reach hardware and EE jobs via a technician role."])],
+    [("6. Military IT role", ["A communications or", "IT job in service"]),
+     ("Civilian job", ["Technician, support or security."])],
+    [("7. Self-taught", ["Some degree (any), plus", "Linux, code and a lab"]),
+     ("Public proof of work", ["Repos, write-ups and", "incident notes"]),
+     ("A referral", ["People who saw your", "work introduce you"])],
+]
+
+# The main evidence for each route, at the right of its row. The last value says whether the
+# number was checked against a source (True, drawn normally) or is missing or from a vendor
+# (False, drawn dim and in italics).
+EVIDENCE = [
+    (ROW0 + 0 * ROWSTEP + BH / 2, ["48% of Amazon data center technician", "postings name a high school diploma."], True),
+    (ROW0 + 1 * ROWSTEP + BH / 2, ["63.1% of 2024-25 interns became full-time hires", "(NACE survey of 284 employers)."], True),
+    (ROW0 + 2 * ROWSTEP + BH / 2, ["14% of moves out of contract roles ended in", "a permanent job in 2025, down from 56%."], True),
+    (ROW0 + 3 * ROWSTEP + BH / 2, ["BLS: network support specialists typically need an", "associate's degree. CCNA: 40 of 49 ads said preferred (one site)."], True),
+    (ROW0 + 4 * ROWSTEP + BH / 2, ["Electrician apprenticeships run 4 to 5 years (guides).", "61 of 66 Amazon hardware and EE ads name a degree."], True),
+    (ROW0 + 5 * ROWSTEP + BH / 2, ["Amazon data center technician postings accept", "military IT experience in place of a degree."], True),
+    (ROW0 + 6 * ROWSTEP + BH / 2, ["97% of Amazon SDE and 47% of SysDE postings", "mention a degree. Referrals: 18% of hires (vendor)."], True),
+]
+
+# A note under the last row. The primary evidence is the job postings of the two main companies
+# that were read (Amazon and NVIDIA), combined with the other sources that are named in
+# playlists/entry-routes.md. Update it when a source is added to or removed from that file.
+NOTE_Y = ROW0 + len(ROUTES) * ROWSTEP + 16
+NOTES = [
+    (NOTE_Y, "Sources: the Amazon and NVIDIA job postings I read (December 2026 and January 2027) are the primary evidence,"),
+    (NOTE_Y + 15, "combined with BLS, NACE, LinkedIn with the American Staffing Association, Ashby, and training guides."),
+    (NOTE_Y + 30, "Some counts come from a single site or a vendor, and are labeled. Dates and details are in playlists/entry-routes.md."),
+]
+
+BOXES = []
+for n, boxes in enumerate(ROUTES):
+    BOXES.extend(route(n, boxes))
+
+ARROWS = []
+for n, boxes in enumerate(ROUTES):
+    y = ROW0 + n * ROWSTEP + BH / 2
+    for i in range(len(boxes) - 1):
+        ARROWS.append((COLX[i] + BW + 2, y, COLX[i + 1] - 2, y, False))
+
+TITLE = "Routes into IT"
+ALT = ("Diagram of seven routes into an IT job, one row each, with arrows left to right and the "
+       "main evidence at the right of each row. 1: a GED or diploma, then CompTIA A+, then an IT "
+       "support job. 2: a technical degree, an internship, then a full-time hire. 3: a staffing "
+       "agency contract, then conversion to full time. 4: an associate degree with the CCNA, then "
+       "a network job, then a branch to architect, cloud, security, automation or HPC networking. "
+       "5: an apprentice job, then a regular role. 6: a military IT role, then a civilian job. "
+       "7: self-taught, which still needs some degree, then public proof of work, then a "
+       "referral. "
+       "A note at the bottom names the sources: the Amazon and NVIDIA job postings are the "
+       "primary evidence, combined with BLS, NACE, LinkedIn with the American Staffing "
+       "Association, Ashby and training guides. Some counts come from a single site or a "
+       "vendor and are labeled. The details are in playlists/entry-routes.md.")
+
+# Helvetica character widths in 1/1000 of the font size, for ASCII 32 to 126.
+HELV = [278, 278, 355, 556, 556, 889, 667, 191, 333, 333, 389, 584, 278, 333, 278, 278,
+        556, 556, 556, 556, 556, 556, 556, 556, 556, 556, 278, 278, 584, 584, 584, 556,
+        1015, 667, 667, 722, 722, 667, 611, 778, 722, 278, 500, 667, 556, 833, 722, 778,
+        667, 778, 722, 667, 611, 722, 667, 944, 667, 667, 611, 278, 278, 278, 469, 556,
+        333, 556, 556, 500, 556, 556, 278, 556, 556, 222, 222, 500, 222, 833, 556, 556,
+        556, 556, 333, 500, 278, 556, 500, 722, 500, 500, 500, 334, 260, 334, 584]
+HELV_BOLD = [278, 333, 474, 556, 556, 889, 722, 238, 333, 333, 389, 584, 278, 333, 278, 278,
+             556, 556, 556, 556, 556, 556, 556, 556, 556, 556, 333, 333, 584, 584, 584, 611,
+             975, 722, 722, 722, 722, 667, 611, 778, 722, 278, 556, 722, 611, 833, 722, 778,
+             667, 778, 722, 667, 611, 722, 667, 944, 667, 667, 611, 333, 278, 333, 584, 556,
+             333, 556, 611, 556, 611, 556, 333, 611, 611, 278, 278, 556, 278, 889, 611, 611,
+             611, 611, 389, 556, 333, 611, 556, 778, 556, 556, 500, 389, 280, 389, 584]
+
+
+def text_width(text, size, bold):
+    table = HELV_BOLD if bold else HELV
+    return sum(table[ord(c) - 32] for c in text) * size / 1000.0
+
+
+def pdf_text(s):
+    return s.replace("\\", "\\\\").replace("(", "\\(").replace(")", "\\)")
+
+
+def svg_text(s):
+    return s.replace("&", "&amp;").replace("<", "&lt;").replace(">", "&gt;")
+
+
+def arrow_parts(x1, y1, x2, y2, both):
+    """Return the line's two ends (pulled back from the heads) and the head triangles."""
+    dx, dy = x2 - x1, y2 - y1
+    length = (dx * dx + dy * dy) ** 0.5
+    ux, uy = dx / length, dy / length
+    head, half = 9.0, 5.5
+    heads = []
+
+    def triangle(tip_x, tip_y, ax, ay):
+        bx, by = tip_x - ax * head, tip_y - ay * head
+        px, py = -ay * half, ax * half
+        return [(tip_x, tip_y), (bx + px, by + py), (bx - px, by - py)]
+
+    heads.append(triangle(x2, y2, ux, uy))
+    lx2, ly2 = x2 - ux * head, y2 - uy * head
+    lx1, ly1 = x1, y1
+    if both:
+        heads.append(triangle(x1, y1, -ux, -uy))
+        lx1, ly1 = x1 + ux * head, y1 + uy * head
+    return (lx1, ly1, lx2, ly2), heads
+
+
+def layout_text(box):
+    """Yield (text, size, bold, center_x, baseline_y) for one box, y from the top."""
+    x, y, w, h, _fill, title, lines = box
+    cx = x + w / 2.0
+    out = [(title, 15, True, cx, y + 21)]
+    first = y + 38
+    for i, line in enumerate(lines):
+        out.append((line, 11, False, cx, first + 13.5 * i))
+    return out
+
+
+def make_pdf():
+    c = []
+
+    def rrect(x, y, w, h, r=10):
+        x0, x1, yt, yb = x, x + w, H - y, H - (y + h)
+        k = r * 0.5523
+        c.append(
+            f"{x0 + r:.2f} {yb:.2f} m {x1 - r:.2f} {yb:.2f} l "
+            f"{x1 - r + k:.2f} {yb:.2f} {x1:.2f} {yb + r - k:.2f} {x1:.2f} {yb + r:.2f} c "
+            f"{x1:.2f} {yt - r:.2f} l "
+            f"{x1:.2f} {yt - r + k:.2f} {x1 - r + k:.2f} {yt:.2f} {x1 - r:.2f} {yt:.2f} c "
+            f"{x0 + r:.2f} {yt:.2f} l "
+            f"{x0 + r - k:.2f} {yt:.2f} {x0:.2f} {yt - r + k:.2f} {x0:.2f} {yt - r:.2f} c "
+            f"{x0:.2f} {yb + r:.2f} l "
+            f"{x0:.2f} {yb + r - k:.2f} {x0 + r - k:.2f} {yb:.2f} {x0 + r:.2f} {yb:.2f} c h")
+
+    def put_text(s, size, bold, cx, baseline, color=INK, italic=False, left=False):
+        font = "F2" if bold else ("F3" if italic else "F1")
+        width = text_width(s, size, bold)
+        x = cx if left else cx - width / 2
+        c.append(f"{color[0]} {color[1]} {color[2]} rg")
+        c.append(f"BT /{font} {size} Tf 1 0 0 1 {x:.2f} {H - baseline:.2f} Tm "
+                 f"({pdf_text(s)}) Tj ET")
+
+    c.append(f"{BG[0]} {BG[1]} {BG[2]} rg 0 0 {CW} {CH} re f")
+    c.append(f"1 0 0 1 {PAD_X} {PAD_Y} cm")  # move everything in by the border
+    c.append(f"{LINE[0]} {LINE[1]} {LINE[2]} RG 1.5 w")
+    for box in BOXES:
+        x, y, w, h, fill = box[:5]
+        c.append(f"{fill[0]} {fill[1]} {fill[2]} rg")
+        rrect(x, y, w, h)
+        c.append("B")
+    c.append(f"{ARROW[0]} {ARROW[1]} {ARROW[2]} RG {ARROW[0]} {ARROW[1]} {ARROW[2]} rg 2 w")
+    for x1, y1, x2, y2, both in ARROWS:
+        (lx1, ly1, lx2, ly2), heads = arrow_parts(x1, y1, x2, y2, both)
+        c.append(f"{lx1:.2f} {H - ly1:.2f} m {lx2:.2f} {H - ly2:.2f} l S")
+        for tri in heads:
+            (ax, ay), (bx, by), (cx_, cy_) = tri
+            c.append(f"{ax:.2f} {H - ay:.2f} m {bx:.2f} {H - by:.2f} l {cx_:.2f} {H - cy_:.2f} l h f")
+    for box in BOXES:
+        for s, size, bold, cx, base in layout_text(box):
+            put_text(s, size, bold, cx, base)
+    for ev_y, ev_lines, ev_checked in EVIDENCE:
+        for i, line in enumerate(ev_lines):
+            put_text(line, 11, False, EV_X, ev_y + 4 + 15 * i - 7.5 * (len(ev_lines) - 1),
+                     color=INK if ev_checked else MUTED, italic=not ev_checked, left=True)
+    for note_y, note_text in NOTES:
+        put_text(note_text, 11, False, 0, note_y, color=MUTED, left=True)
+
+    stream = "\n".join(c).encode("ascii")
+    objs = [
+        b"<< /Type /Catalog /Pages 2 0 R >>",
+        b"<< /Type /Pages /Kids [3 0 R] /Count 1 >>",
+        (f"<< /Type /Page /Parent 2 0 R /MediaBox [0 0 {CW} {CH}] /Contents 4 0 R "
+         "/Resources << /Font << /F1 5 0 R /F2 6 0 R /F3 7 0 R >> >> >>").encode("ascii"),
+        b"<< /Length %d >>\nstream\n" % len(stream) + stream + b"\nendstream",
+        b"<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>",
+        b"<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >>",
+        b"<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Oblique /Encoding /WinAnsiEncoding >>",
+        b"<< /Title (" + pdf_text(TITLE).encode("ascii") + b") >>",
+    ]
+    out = bytearray(b"%PDF-1.4\n")
+    offsets = []
+    for i, body in enumerate(objs, 1):
+        offsets.append(len(out))
+        out += b"%d 0 obj\n" % i + body + b"\nendobj\n"
+    xref = len(out)
+    out += b"xref\n0 %d\n0000000000 65535 f \n" % (len(objs) + 1)
+    for off in offsets:
+        out += b"%010d 00000 n \n" % off
+    out += (b"trailer\n<< /Size %d /Root 1 0 R /Info 8 0 R >>\nstartxref\n%d\n%%%%EOF\n"
+            % (len(objs) + 1, xref))
+    return bytes(out)
+
+
+def make_svg():
+    def rgb(col):
+        return "rgb(%d,%d,%d)" % tuple(round(v * 255) for v in col)
+
+    s = [f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {CW} {CH}" '
+         # Filling the window (100% by 100%) and keeping the aspect ratio centers the diagram
+         # in a browser and scales it to fit. The viewBox still gives it its shape.
+         f'width="100%" height="100%" preserveAspectRatio="xMidYMid meet" role="img" '
+         # The background style on the root element paints the whole browser window when the
+         # SVG is opened on its own, so the page around the diagram is dark too, not white.
+         f'style="background-color:{rgb(BG)}" '
+         f'font-family="Liberation Sans, Helvetica, Arial, DejaVu Sans, sans-serif">',
+         f"<title>{svg_text(TITLE)}</title>", f"<desc>{svg_text(ALT)}</desc>",
+         f'<rect width="{CW}" height="{CH}" fill="{rgb(BG)}"/>',
+         f'<g transform="translate({PAD_X},{round(PAD_Y - TOP, 2)})">']  # everything else sits inside the border
+    for x, y, w, h, fill, *_ in BOXES:
+        s.append(f'<rect x="{x}" y="{y}" width="{w}" height="{h}" rx="10" ry="10" '
+                 f'fill="{rgb(fill)}" stroke="{rgb(LINE)}" stroke-width="1.5"/>')
+    for x1, y1, x2, y2, both in ARROWS:
+        (lx1, ly1, lx2, ly2), heads = arrow_parts(x1, y1, x2, y2, both)
+        s.append(f'<line x1="{lx1:.2f}" y1="{ly1:.2f}" x2="{lx2:.2f}" y2="{ly2:.2f}" '
+                 f'stroke="{rgb(ARROW)}" stroke-width="2"/>')
+        for tri in heads:
+            pts = " ".join(f"{px:.2f},{py:.2f}" for px, py in tri)
+            s.append(f'<polygon points="{pts}" fill="{rgb(ARROW)}"/>')
+
+    def put(text, size, bold, cx, base, color=INK, italic=False, left=False):
+        # textLength pins each line to the width it has in Helvetica, so the text still
+        # fits its box when the viewer falls back to a wider font.
+        width = text_width(text, size, bold)
+        weight = ' font-weight="bold"' if bold else ""
+        style = ' font-style="italic"' if italic else ""
+        anchor = "start" if left else "middle"
+        s.append(f'<text x="{cx:.2f}" y="{base}" font-size="{size}" text-anchor="{anchor}" '
+                 f'textLength="{width:.2f}" lengthAdjust="spacingAndGlyphs" '
+                 f'fill="{rgb(color)}"{weight}{style}>{svg_text(text)}</text>')
+
+    for box in BOXES:
+        for text, size, bold, cx, base in layout_text(box):
+            put(text, size, bold, cx, base)
+    for ev_y, ev_lines, ev_checked in EVIDENCE:
+        for i, line in enumerate(ev_lines):
+            put(line, 11, False, EV_X, ev_y + 4 + 15 * i - 7.5 * (len(ev_lines) - 1),
+                color=INK if ev_checked else MUTED, italic=not ev_checked, left=True)
+    for note_y, note_text in NOTES:
+        put(note_text, 11, False, 0, note_y, color=MUTED, left=True)
+    s.append("</g>")
+    s.append("</svg>")
+    return "\n".join(s) + "\n"
+
+
+if __name__ == "__main__":
+    with open(os.path.join(HERE, "routes-map.pdf"), "wb") as f:
+        f.write(make_pdf())
+    with open(os.path.join(HERE, "routes-map.svg"), "w", encoding="ascii") as f:
+        f.write(make_svg())
+    print("wrote routes-map.pdf and routes-map.svg in", HERE)
