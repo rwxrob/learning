@@ -1,6 +1,6 @@
 # Routes into IT
 
-Routes into an IT job: the three routes asked about first, the CCNA route into network engineering, and five more I found along the way (sections 5 to 9). Each has the evidence I found and what is not known. See the [career ladder](sysde-path.md) for where each route lands.
+Routes into an IT job: the three routes asked about first, the CCNA route into network engineering, and four more I found along the way (sections 5 to 8). Each has the evidence I found and what is not known. See the [career ladder](sysde-path.md) for where each route lands. Paid bootcamps and job-placement training programs are left out on purpose. See [Left out on purpose](#left-out-on-purpose).
 
 > Counts are from Amazon's and NVIDIA's public job sites on 2026-12-30, and from the BLS Occupational Outlook Handbook. Postings are not openings, and none of this is outcome data for the people who took each route.
 
@@ -88,31 +88,9 @@ Routes into an IT job: the three routes asked about first, the CCNA route into n
 - One site read 100 US network job ads and found 49 naming CCNA, 40 of them as "preferred". It read 40 help desk ads and none named it.
 - BLS projects network and computer systems administrators to decline 4% by 2035, and network support to grow about 1%.
 - Most pay and conversion claims come from training sites that sell CCNA courses, so check BLS directly.
-- The CCNA can also be combined with an associate degree. See the note in section 7.
+- The CCNA can also be combined with an associate degree. See the note in section 6.
 
-## 5. Free or low-cost training with employer pipelines
-
-**The steps**
-
-1. Join a training program such as Per Scholas, Year Up United, NPower or Apprenti.
-2. Earn the certifications it prepares you for, usually CompTIA A+ and the Google IT Support certificate.
-3. Move into a placement, internship or entry-level support job through the program's employer partners.
-
-**What the evidence says**
-
-- Per Scholas lists tuition-free IT support courses of about 15 weeks that prepare learners for CompTIA A+ and the Google IT Support certificate. Some are healthcare-focused or cybersecurity courses (Security+).
-- One first cohort of a Los Angeles County cybersecurity apprenticeship built with Per Scholas had a 96% completion rate, and 86% earned a CompTIA certification. That figure is from a LinkedIn post about a case study, not the study itself.
-- One alumnus story went from Per Scholas to a one-year Google IT apprenticeship to a full-time corporate engineering role. It's one person's story.
-- Apprenti runs 2 to 5 months of class and then one year of work at an employer, and says employers don't have to keep you after the year.
-- Year Up United is for young adults, with an age range that I saw stated two ways (about 18 to 26, and 18 to 29). Check the program page.
-
-**What is not known or is a risk**
-
-- Eligibility varies by age, city and income, and some programs pick interviewees by lottery.
-- I found no published rate for how many participants get hired. Ask each program what share of past participants were hired.
-- Watch for bootcamp ads that say "pay nothing until you're hired" or "guaranteed job".
-
-## 6. An employer apprenticeship
+## 5. An employer apprenticeship
 
 **The steps**
 
@@ -129,7 +107,7 @@ Routes into an IT job: the three routes asked about first, the CCNA route into n
 - Apprenticeships are more common in the trades than in IT.
 - I have no completion or hiring figures.
 
-## 7. A community college associate degree
+## 6. A community college associate degree
 
 **The steps**
 
@@ -159,7 +137,7 @@ Many community colleges are Cisco Networking Academy partners and teach the CCNA
 - **Check in each program:** that it's a Cisco Networking Academy partner and which CCNA version it teaches (the current exam can be taken until February 2, 2027, and version 2.0 starts February 3, 2027), whether it includes an exam voucher or discount, whether labs use any physical equipment, the cost, and whether credits transfer.
 - **Not known:** I haven't checked financial aid or credit transfer, and I found no outcome data for people who took this combination.
 
-## 8. Military experience
+## 7. Military experience
 
 **The steps**
 
@@ -175,7 +153,7 @@ Many community colleges are Cisco Networking Academy partners and teach the CCNA
 
 - It only applies to people who serve, and I have no data on how veterans move into these roles.
 
-## 9. Self-taught, with public evidence and a network
+## 8. Self-taught, with public evidence and a network
 
 **The steps**
 
@@ -196,7 +174,7 @@ Many community colleges are Cisco Networking Academy partners and teach the CCNA
 
 ## Note: a cybersecurity degree with certifications included (WGU), plus OSCP
 
-This note combines route 7's idea of a degree with a certification stack, for people aiming at cybersecurity.
+This note combines route 6's idea of a degree with a certification stack, for people aiming at cybersecurity.
 
 **What WGU says it includes**
 
@@ -229,6 +207,10 @@ This note combines route 7's idea of a degree with a certification stack, for pe
 
 - I found no employment outcome numbers for WGU graduates that I would rely on. The figures quoted for employed-in-field and employer satisfaction come from WGU and a review that cites WGU, so treat them as marketing.
 - I haven't checked whether WGU grants credit for OSCP.
+
+## Left out on purpose
+
+**Bootcamps and job-placement training programs.** An earlier draft had a route for free or low-cost training programs with employer partners, such as Per Scholas, Year Up United, NPower and Apprenti. I took it out. I found no published rate for how many participants get hired, the outcome figures I did find came from marketing or social posts, and many programs and bootcamps in this space make promises that can't be checked. Be wary of any ad that says "guaranteed job", "pay nothing until you're hired" or "income share". If you still look at one, ask what share of past participants were hired, and don't pay until you get that number in writing.
 
 ## Limits
 
