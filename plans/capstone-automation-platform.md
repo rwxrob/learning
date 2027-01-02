@@ -8,7 +8,7 @@ A capstone project that ties the series together: an HPC AI/ML automation platfo
 
 ## Architectural assumption: Python works directly with the GPUs
 
-The platform has a layer that talks straight to the GPUs, and this plan's examples write that layer in Python. A learner may write it in Go instead (see Languages). It covers:
+The ML-related version of the platform has a layer that talks straight to the GPUs, and that layer is written in Python. (A capstone that isn't ML-related doesn't need this layer. See Languages.) It covers:
 
 - **Inventory and health:** reading GPU state through NVML (NVIDIA's management library) and running health checks.
 - **MIG partitioning:** creating and destroying Multi-Instance GPU (MIG) instances, so one physical GPU can be split into isolated slices.
@@ -25,8 +25,8 @@ The NVIDIA infrastructure postings I read fit this. All 18 name Python, and 5 of
 
 **What this does not settle**
 
-- It's a choice, not a requirement. NVIDIA publishes NVML bindings for both languages: `nvidia-ml-py` on PyPI, from NVIDIA Corporation, and `NVIDIA/go-nvml` in NVIDIA's GitHub organization (updated on 2026-12-30). An unofficial example creates MIG instances with the Go ones. Using Python in this plan's examples is about the postings, the PyTorch ecosystem and the learner's likely tools.
-- I believe the Python NVML bindings (`nvidia-ml-py`, also known as `pynvml`) expose the MIG functions, but I haven't checked.
+- It's a choice, not a requirement. The ML-related version uses Python because of the postings, the PyTorch ecosystem and the learner's likely tools.
+- I believe the Python NVML bindings (`nvidia-ml-py`, also known as `pynvml`, published on PyPI by NVIDIA Corporation) expose the MIG functions, but I haven't checked.
 
 ## The hardware catch
 
@@ -41,8 +41,8 @@ The NVIDIA infrastructure postings I read fit this. All 18 name Python, and 5 of
 
 | Component | What it does | Series it comes from |
 | --- | --- | --- |
-| API service (Python or Go) | Accepts job requests and submits them to Slurm and Kubernetes | Core tools (REST, Python or Go) |
-| GPU agent (Python or Go) | Reads GPU state, sets MIG layouts, runs health checks, reports upward | This plan |
+| API service (Python, or Go if not ML-related) | Accepts job requests and submits them to Slurm and Kubernetes | Core tools (REST, Python or Go) |
+| GPU agent (Python, ML-related version only) | Reads GPU state, sets MIG layouts, runs health checks, reports upward | This plan |
 | Queue and workflows | Buffers requests and runs multi-step jobs | Queues and workflows |
 | CI/CD | Builds, tests, stores images and deploys from Git | CI/CD and GitOps |
 | Observability | Metrics, logs, tickets and alerts | Observability |
@@ -51,16 +51,16 @@ The NVIDIA infrastructure postings I read fit this. All 18 name Python, and 5 of
 
 ## Languages
 
-Settled: the capstone can be written in Python or in Go, and the learner chooses. bash is used for the glue in either case. The series teaches both languages.
+Settled: the capstone can be ML-related or not, and the language follows from that. bash is used for the glue in either case.
 
-- **For Python:** the posting names Python for services, all 18 NVIDIA infrastructure postings I read name Python, and the GPU workloads are PyTorch and similar. This plan's examples use Python.
-- **For Go:** Kubernetes and most of the tools the platform talks to are written in Go, and NVIDIA publishes its own Go bindings for NVML. A Go program also builds to a single binary, which is easy to copy to a GPU node. That last point is my general knowledge, not something I checked here.
-- A learner can mix them, for example a Go GPU agent with a Python API service, as long as the pieces talk over a documented interface.
+- **ML-related: Python.** This is the version this plan describes. The posting names Python for services, all 18 NVIDIA infrastructure postings I read name Python, and the GPU workloads are PyTorch and similar. The GPU layer talks to the GPUs through Python, so there's no need for Go bindings to NVML.
+- **Not ML-related: Python or Go,** the learner's choice. The GPU agent and the MIG layer aren't needed. The rest still applies: the API service, the queue and workflows, CI/CD, monitoring, and the machine build. Go is a fair fit here because Kubernetes and most of the tools around it are written in it, and a Go program builds to a single binary. That last point is my general knowledge, not something I checked here.
+- A learner can mix the two languages in either version, as long as the pieces talk over a documented interface.
 
 ## Open questions
 
-- Do the Python and Go NVML bindings both expose the MIG functions? I haven't checked either.
 - How do the GPU agent and the API service talk (an HTTP API, a queue, or both)? This matters more if a learner mixes Python and Go, because the interface is then the only thing the two share.
+- What is a good non-ML capstone, one with the same platform pieces and no GPUs? The current plan only describes the ML-related one.
 - How does the agent keep Slurm's GPU configuration and Kubernetes' device plugin in step with the MIG layout?
 - Where does a learner get a data center GPU, and what does it cost?
 - What does a failure drill look like for the GPU layer (a GPU falling off the bus, a failed MIG creation)?
