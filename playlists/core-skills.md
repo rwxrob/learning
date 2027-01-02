@@ -44,10 +44,10 @@ Each project below ends with three lines:
 - **Verify:** a stranger follows the notes on a fresh VM and gets the same result.
 - **Value:** hours to a working machine, and the number of steps that need judgment.
 
-### Two languages, used well
+### Three languages, used well
 
-- **Learn:** bash and Python, to write. Bash first, because it is the shell you already use, then Python for anything bigger. Then learn to read Go, and Go templates for Helm, just before Kubernetes. Read other people's code in all three, not only write your own.
-- **Project:** a command-line tool in bash and another in Python, each solving a real chore, with tests.
+- **Learn:** bash and Python first. Bash first, because it is the shell you already use, then Python for anything bigger. Then Go, to write and to read, with Go templates for Helm, as a group of its own just before Kubernetes. Read other people's code in all three, not only write your own.
+- **Project:** a command-line tool in bash and another in Python, each solving a real chore, with tests. Later, a small Go command-line tool with tests.
 - **Show:** a repo with a README, tests and a release.
 - **Claim:** I can write, test and ship working software that other people can use.
 - **Verify:** the tests run and pass from a clean checkout, and the release installs.
