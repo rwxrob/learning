@@ -17,7 +17,7 @@ from it, as of 2027-01-02. If the file changes, change this to match.
 
 import os
 
-W, H = 980, 598  # points. y below counts from the top.
+W, H = 980, 518  # points. y below counts from the top.
 HERE = os.path.dirname(os.path.abspath(__file__))
 
 # A whitespace border on every side, 5% of the width and of the height.
@@ -31,7 +31,6 @@ BG = (0.07, 0.09, 0.13)
 START = (0.14, 0.25, 0.38)   # blue: where the route starts
 STEP = (0.38, 0.26, 0.10)    # brown: the middle steps
 LAND = (0.14, 0.31, 0.22)    # green: where the route lands
-WHERE = (0.27, 0.20, 0.40)   # purple: where the jobs are
 INK = (0.94, 0.95, 0.97)
 MUTED = (0.72, 0.76, 0.82)   # unverified claims are drawn in this color, in italics
 LINE = (0.62, 0.68, 0.76)
@@ -94,10 +93,6 @@ EVIDENCE = [
 BOXES = []
 for n, boxes in enumerate(ROUTES):
     BOXES.extend(route(n, boxes))
-WHERE_Y = ROW0 + len(ROUTES) * ROWSTEP + 6
-BOXES.append((0, WHERE_Y, W, 64, WHERE, "Where entry-level IT jobs are",
-              ["Managed service providers and outsourcing firms employ about 20% to 21% of computer support specialists (BLS).",
-               "Also schools, government, finance and telecom network operations centers (not checked)."]))
 
 ARROWS = []
 for n, boxes in enumerate(ROUTES):
@@ -114,8 +109,8 @@ ALT = ("Diagram of seven routes into an IT job, one row each, with arrows left t
        "5: an apprentice job, then a regular role. 6: a military IT role, then a civilian job. "
        "7: self-taught, which still needs some degree, then public proof of work, then a "
        "referral. "
-       "Claims with no checked source are drawn dim and in italics. At the bottom, a box says where "
-       "entry-level IT jobs are. The details are in playlists/entry-routes.md.")
+       "Claims with no checked source are drawn dim and in italics. The details are in "
+       "playlists/entry-routes.md.")
 
 # Helvetica character widths in 1/1000 of the font size, for ASCII 32 to 126.
 HELV = [278, 278, 355, 556, 556, 889, 667, 191, 333, 333, 389, 584, 278, 333, 278, 278,

@@ -1,8 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1078.0 657.8" width="100%" height="100%" preserveAspectRatio="xMidYMid meet" role="img" style="background-color:rgb(18,23,33)" font-family="Liberation Sans, Helvetica, Arial, DejaVu Sans, sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1078.0 569.8" width="100%" height="100%" preserveAspectRatio="xMidYMid meet" role="img" style="background-color:rgb(18,23,33)" font-family="Liberation Sans, Helvetica, Arial, DejaVu Sans, sans-serif">
 <title>Routes into IT</title>
-<desc>Diagram of seven routes into an IT job, one row each, with arrows left to right and the main evidence at the right of each row. 1: a GED or diploma, then CompTIA A+, then an IT support job. 2: a technical degree, an internship, then a full-time hire. 3: a staffing agency contract, then conversion to full time. 4: an associate degree with the CCNA, then a network job, then a branch to architect, cloud, security, automation or HPC networking. 5: an apprentice job, then a regular role. 6: a military IT role, then a civilian job. 7: self-taught, which still needs some degree, then public proof of work, then a referral. Claims with no checked source are drawn dim and in italics. At the bottom, a box says where entry-level IT jobs are. The details are in playlists/entry-routes.md.</desc>
-<rect width="1078.0" height="657.8" fill="rgb(18,23,33)"/>
-<g transform="translate(49.0,29.9)">
+<desc>Diagram of seven routes into an IT job, one row each, with arrows left to right and the main evidence at the right of each row. 1: a GED or diploma, then CompTIA A+, then an IT support job. 2: a technical degree, an internship, then a full-time hire. 3: a staffing agency contract, then conversion to full time. 4: an associate degree with the CCNA, then a network job, then a branch to architect, cloud, security, automation or HPC networking. 5: an apprentice job, then a regular role. 6: a military IT role, then a civilian job. 7: self-taught, which still needs some degree, then public proof of work, then a referral. Claims with no checked source are drawn dim and in italics. The details are in playlists/entry-routes.md.</desc>
+<rect width="1078.0" height="569.8" fill="rgb(18,23,33)"/>
+<g transform="translate(49.0,25.9)">
 <rect x="0" y="10" width="184" height="62" rx="10" ry="10" fill="rgb(36,64,97)" stroke="rgb(158,173,194)" stroke-width="1.5"/>
 <rect x="212" y="10" width="184" height="62" rx="10" ry="10" fill="rgb(97,66,26)" stroke="rgb(158,173,194)" stroke-width="1.5"/>
 <rect x="424" y="10" width="184" height="62" rx="10" ry="10" fill="rgb(36,79,56)" stroke="rgb(158,173,194)" stroke-width="1.5"/>
@@ -21,7 +21,6 @@
 <rect x="0" y="442" width="184" height="62" rx="10" ry="10" fill="rgb(36,64,97)" stroke="rgb(158,173,194)" stroke-width="1.5"/>
 <rect x="212" y="442" width="184" height="62" rx="10" ry="10" fill="rgb(97,66,26)" stroke="rgb(158,173,194)" stroke-width="1.5"/>
 <rect x="424" y="442" width="184" height="62" rx="10" ry="10" fill="rgb(36,79,56)" stroke="rgb(158,173,194)" stroke-width="1.5"/>
-<rect x="0" y="520" width="980" height="64" rx="10" ry="10" fill="rgb(69,51,102)" stroke="rgb(158,173,194)" stroke-width="1.5"/>
 <line x1="186.00" y1="41.00" x2="201.00" y2="41.00" stroke="rgb(209,219,235)" stroke-width="2"/>
 <polygon points="210.00,41.00 201.00,46.50 201.00,35.50" fill="rgb(209,219,235)"/>
 <line x1="398.00" y1="41.00" x2="413.00" y2="41.00" stroke="rgb(209,219,235)" stroke-width="2"/>
@@ -95,9 +94,6 @@
 <text x="516.00" y="463" font-size="15" text-anchor="middle" textLength="66.69" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)" font-weight="bold">A referral</text>
 <text x="516.00" y="480.0" font-size="11" text-anchor="middle" textLength="104.54" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)">People who saw your</text>
 <text x="516.00" y="493.5" font-size="11" text-anchor="middle" textLength="92.31" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)">work introduce you</text>
-<text x="490.00" y="541" font-size="15" text-anchor="middle" textLength="204.24" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)" font-weight="bold">Where entry-level IT jobs are</text>
-<text x="490.00" y="558.0" font-size="11" text-anchor="middle" textLength="560.62" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)">Managed service providers and outsourcing firms employ about 20% to 21% of computer support specialists (BLS).</text>
-<text x="490.00" y="571.5" font-size="11" text-anchor="middle" textLength="438.36" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)">Also schools, government, finance and telecom network operations centers (not checked).</text>
 <text x="648.00" y="37.5" font-size="11" text-anchor="start" textLength="188.32" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)">48% of Amazon data center technician</text>
 <text x="648.00" y="52.5" font-size="11" text-anchor="start" textLength="184.03" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)">postings name a high school diploma.</text>
 <text x="648.00" y="109.5" font-size="11" text-anchor="start" textLength="233.54" lengthAdjust="spacingAndGlyphs" fill="rgb(240,242,247)">63.1% of 2024-25 interns became full-time hires</text>
