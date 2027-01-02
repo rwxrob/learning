@@ -51,17 +51,18 @@ The times are my estimates and have not been tested with real learners. Plan to 
 
 | # | Video series group | The learner can afterward | Evidence to show | Estimate |
 | --- | --- | --- | --- | --- |
-| 1 | Agentic Terminal Velocity, with the Linux Command Line Field Guide | Work in a terminal, read and edit text files, find things, understand permissions, processes and packages, and read what an AI agent's command pipeline will do before approving it | The setup notes for a Linux machine that a stranger can follow, plus explanations of pipelines an agent proposed | 40 to 60 hours |
-| 2 | Scripting and Git | Write small scripts, use Git and GitHub, make a pull request | A public repo with a working tool, tests and a README | 60 to 100 hours |
-| 3 | Networking and services | Explain and configure IP, DNS and TLS, run a small service and secure it | A network diagram plus the config that builds it | 40 to 60 hours |
-| 4 | Troubleshooting, monitoring and writing | Find the cause of a failure, set up an alert, write a runbook | Five incident write-ups and a runbook a stranger can use | 60 to 80 hours |
-| 5 | Automation and AI-assisted work | Make a setup repeatable, work with an AI agent under written rules, and check what it produces | A dotfiles repo and a one-command build, plus a record of the agent's mistakes you caught | 60 to 80 hours |
-| 6 | Infrastructure and HPC | Run containers, a Kubernetes cluster and a Slurm cluster, and read why a job waits | A small cluster that recovers from a failure, with the logs | 100 to 150 hours |
-| 7 | Getting hired | Build the evidence page, network through public work, interview and present | The capstone page and a recorded presentation | 40 to 60 hours |
+| 1 | Terminal, Git and safe agent use (Agentic Terminal Velocity, with the Linux Command Line Field Guide) | Work in a terminal, make and edit files, save work in Git and GitHub, read what an AI agent's command pipeline will do before approving it, and follow written rules for working with an agent | A public repo of setup notes for a Linux machine that a stranger can follow, with a commit history, plus explanations of pipelines an agent proposed | 30 to 50 hours |
+| 2 | Text tools, bash and Python | Filter and reshape text with `grep`, `sed`, `awk` and `jq`, write bash scripts, write small Python programs, and share them through Git | A public repo with a bash tool and a Python tool, each with tests and a README | 60 to 100 hours |
+| 3 | Home lab, machines and containers | Set up a Linux machine or virtual machine, manage users, permissions, processes, disks and packages, log in over SSH, and run a container | A lab notebook and a script that rebuilds a virtual machine | 50 to 80 hours |
+| 4 | Networking, services and security basics | Explain and configure IP, DNS and TLS, run a small service and secure it with keys, a firewall and least privilege | A network diagram plus the config that builds it | 50 to 70 hours |
+| 5 | Troubleshooting, monitoring and writing | Find the cause of a failure, set up an alert, write a runbook | Five incident write-ups and a runbook a stranger can use | 60 to 80 hours |
+| 6 | Automated builds and agent configuration | Build and configure machines from code (cloud-init or Kickstart, OpenTofu, Ansible), run a basic CI/CD pipeline, keep dotfiles, and work with an AI agent under written rules and check what it produces | A dotfiles repo and a one-command build of a machine, plus a record of the agent's mistakes you caught | 80 to 120 hours |
+| 7 | Infrastructure and HPC | Read Go code and write Go templates (first, because Helm and `kubectl` output use them), then run Kubernetes clusters with a private registry, a Slurm cluster, and the GPU and storage basics under them, and read why a job waits | A small Helm chart with templates you wrote, a written read-through of a small Go program, and a small cluster that recovers from a failure, with the logs | 110 to 170 hours |
+| 8 | Getting hired | Build the evidence page, network through public work, interview and present | The capstone page and a recorded presentation | 40 to 60 hours |
 
-These come to roughly 400 to 590 hours. At ten hours a week, that is about ten to fourteen months. That figure is only arithmetic on my estimates, so treat it as a guess to test.
+These come to roughly 480 to 730 hours. At ten hours a week, that is about eleven to seventeen months. That figure is only arithmetic on my estimates, so treat it as a guess to test. The estimates for groups 1, 3, 4, 6 and 7 are new guesses made after topics moved between groups, and none of them have been tested.
 
-### Group 1: Agentic Terminal Velocity and the field guide
+### Group 1: terminal, Git and safe agent use
 
 Group 1 is two things I'm already building, used together:
 
@@ -73,30 +74,61 @@ Why this works as group 1:
 - A learner starts with the habit that matters most for the job: reading what a command will do before running it, whether they or an agent wrote it.
 - It teaches the Linux terminal and how to supervise an agent at the same time. That covers the fourth item in the list of things I may add.
 - The field guide stays useful after the series, as a lookup.
+- It also teaches Git and GitHub right after editing (field guide part 3), so the evidence for this group is a public repo from the start, and the first rules for working with an agent safely come with it: keep secrets out of prompts, read the diff, and ask first.
 
 Where it stands, as I read the repos: Agentic Terminal Velocity says it's being built from scratch, with its previous site, PDF and EPUB removed, and the field guide covers only the first commands. So group 1 isn't ready, and the first work is to finish enough of both for a learner to complete it.
 
-### Groups 2 to 5
+### Where the field guide's parts land
 
-These map directly to the [core skills](../playlists/core-skills.md): one language, Git, automation, networking, troubleshooting, monitoring, writing, reviewing AI output, configuring AI agents, and dotfiles. Group 1 comes first, so a learner isn't asked to program in the same month they first open a terminal.
+The field guide's [learning order](https://github.com/rwxrob/linux-command-line-field-guide/blob/main/learning-order.md) has 13 numbered parts plus part 0, shell navigation and help. Here is where each one is taught. The order is still a planning list, so it may change.
 
-### Group 6: infrastructure and HPC
+| Group | Field guide parts |
+| --- | --- |
+| 1 | 0 shell navigation and help, 1 files and text streams, 2 editing files, 3 saving work on GitHub |
+| 2 | 4 text stream manipulation, 5 bytes and encodings, 6 shell habits, 13 shell scripts |
+| 3 | 7 who can do what, 8 running programs, 9 disks, sizes and links, 11 archives and packages, and from part 12 `ssh`, `rsync` and `tmux` |
+| 4 | From part 12: `ping`, `ip` and `curl` |
+| 5 | 10 file forensics (`stat`, `lsof`, `strace` and the rest), used for troubleshooting |
 
-- Containers, Kubernetes, a batch scheduler such as Slurm, infrastructure as code and CI/CD, and storage and GPU basics.
+### Groups 2 to 6
+
+These map to the [core skills](../playlists/core-skills.md), in the order that each one needs the one before it.
+
+- **Group 2, text tools, bash and Python.** Filter text first, then write bash scripts for the chores, and Python for anything bigger. See the languages section below.
+- **Group 3, home lab, machines and containers.** The lab starts on the machine the learner has (WSL2 preferred, or a Mac), then adds Incus/KVM virtual machines and Podman containers. It matches the Home Lab box on the [series map](../diagrams/series-map.svg) and the [garage lab plan](garage-linux-hardware-lab.md). SSH comes here because every later machine is reached over it.
+- **Group 4, networking, services and security basics.** Run a small service in a container or a virtual machine, then secure it: SSH keys, a firewall and least privilege. This is also where the learner first needs DNS and TLS.
+- **Group 5, troubleshooting, monitoring and writing.** Logs, `lsof` and `strace`, an alert on something real, and a runbook another person can follow.
+- **Group 6, automated builds and agent configuration.** OpenTofu creates the machines, cloud-init (Ubuntu) or Kickstart (Red Hat) sets them up, and Ansible configures them. Add a basic CI/CD pipeline, dotfiles, and AI agent configuration under written rules. It matches the Automation box on the series map.
+
+### Group 7: infrastructure and HPC
+
+- **Read Go and write Go templates first.** Helm charts are Go templates, `kubectl` can print output through a Go template, and most of the tools in this group are written in Go. The goal is to read Go and edit templates, not to build in it.
+- Then containers at scale, Kubernetes, a batch scheduler such as Slurm, and storage and GPU basics. Kubernetes runs as three clusters (management, test and prod), with a private Harbor registry scanned by Trivy. Only the management cluster pulls from the internet.
 - This is the group that reaches the HPC and AI infrastructure titles. See the [Kubernetes installer plan](k8s-cluster-installer.md) for one lab that fits here.
 - Slurm is a skill I'm still building myself, so I'll make this group as I learn it and say so.
 
-### Group 7: getting hired
+### Group 8: getting hired
 
 - The evidence page, professional networking, interviews and presenting. See the networking and soft skills sections of the core skills.
+
+## Languages: bash and Python
+
+The series teaches two languages to write, bash and Python, and one to read, Go.
+
+- **bash** is the shell that everything in the terminal runs in (field guide part 13), and the glue for commands, builds and pipelines.
+- **Python** is for real tools, automation and the GPU code in the capstone. All 18 NVIDIA infrastructure postings I read name Python, and the sample role is Python services and production APIs.
+- **Go is for reading,** along with Go templates, taught just before Kubernetes. It isn't used to build the capstone.
+- **This settles the Python or Go question** for the capstone service: it's Python. Issue #32 and the capstone plan asked it, and both need the update.
+- The core skills say "Python first, then compare with Go or C". That needs to change to bash and Python.
+- Read other people's code in every one of these, not only write your own.
 
 ## Where each stage leads
 
 | After group | What a learner might apply for | Evidence from this repo |
 | --- | --- | --- |
-| 1 and 2 | Help desk or computer support | BLS lists computer support specialists with a median pay of $62,890 (May 2025). I haven't checked how many entry-level openings exist. |
-| 4 and 5 | Junior operations or infrastructure roles, as a route toward SysDE | The [titles](../playlists/titles.md) list |
-| 6 and 7 | SysDE, and then HPC or AI infrastructure engineer | NVIDIA and Amazon postings in [company titles](../playlists/company-titles.md) |
+| 1 to 3 | Help desk, computer support or a junior Linux systems administrator role | BLS lists computer support specialists with a median pay of $62,890 (May 2025). I haven't checked how many entry-level openings exist, or how many junior Linux administrator roles. |
+| 5 and 6 | Junior operations or infrastructure roles, as a route toward SysDE | The [titles](../playlists/titles.md) list |
+| 7 and 8 | SysDE, and then HPC or AI infrastructure engineer | NVIDIA and Amazon postings in [company titles](../playlists/company-titles.md) |
 
 The early rungs are scarce, and most of those roles want experience, so the evidence is what stands in for it. Nothing here guarantees a job.
 
@@ -104,10 +136,13 @@ The early rungs are scarce, and most of those roles want experience, so the evid
 
 A short check at the start places a learner so they skip what they know:
 
-- Can you move around a terminal and edit a file? If not, start at group 1.
-- Can you write a short script and use Git? If not, start at group 2.
-- Can you explain DNS and secure a small service? If not, start at group 3.
-- Can you diagnose a failure and write a runbook? If not, start at group 4.
+- Can you move around a terminal, edit a file and save your work in Git? If not, start at group 1.
+- Can you filter text with `grep` and `sed` and write a short bash and Python script? If not, start at group 2.
+- Can you set up a Linux virtual machine, log in over SSH and run a container? If not, start at group 3.
+- Can you explain DNS and secure a small service? If not, start at group 4.
+- Can you diagnose a failure and write a runbook? If not, start at group 5.
+- Can you rebuild a machine from code with OpenTofu, cloud-init and Ansible? If not, start at group 6.
+- Can you read Go and write a Helm template? If not, start at group 7.
 
 Anyone who can't yet use a computer comfortably should finish a free or cheap computer basics course first. I'd link to one I've checked once I've looked at the options.
 
@@ -136,3 +171,6 @@ Anyone who can't yet use a computer comfortably should finish a free or cheap co
 - Which groups are free forever, and which have a paid tier?
 - The two group 1 repos use different licenses (Agentic Terminal Velocity's prose is non-commercial and no-derivatives, and the field guide is attribution and share-alike). How does that fit with a paid tier that sells feedback and evidence review, not the material itself?
 - Should security and software development tracks follow the operations path, or stay out of scope?
+- Do field guide parts 5 (bytes and encodings) and 10 (file forensics) stay in groups 2 and 5, or become optional?
+- Is group 1 still too big? It covers parts 0 to 3 (about 20 steps), plus the first rules for working safely with an agent.
+- Do the hours for group 6 (80 to 120) hold once Ansible, OpenTofu, cloud-init, Kickstart and CI/CD are all in it, or does it split?
